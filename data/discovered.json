@@ -1,26 +1,201 @@
 {
- "generated": "2026-11-28T13:04:10+00:00",
+ "generated": "2026-11-29T13:30:30+00:00",
  "sources": {
   "Opportunity Desk": "ok (+20)",
-  "Opportunities for Africans": "ok (+60)",
+  "Opportunities for Africans": "ok (+59)",
   "Scholars4Dev": "ok (+5)",
-  "Opportunities Corners": "ok (+37)",
-  "ProFellow": "failed: HTTPError",
-  "Opportunities for Youth": "ok (+3)",
-  "After School Africa": "ok (+25)",
-  "Opportunities Feed": "failed: HTTPError",
-  "Opportunities Radar": "ok (+28)",
-  "Opportunities Circle": "failed: HTTPError",
+  "Opportunities Corners": "ok (+38)",
+  "ProFellow": "ok (+57)",
+  "Opportunities for Youth": "ok (+8)",
+  "After School Africa": "ok (+27)",
+  "Opportunities Feed": "ok (+32)",
+  "Opportunities Radar": "ok (+29)",
+  "Opportunities Circle": "ok (+18)",
   "Opportunities Nexus": "ok (+15)",
-  "Oya Opportunities": "ok (+38)",
+  "Oya Opportunities": "ok (+39)",
   "Persmind": "ok (+2)",
   "Mladiinfo": "ok (+116)",
-  "Scholarship Region": "ok (+16)",
-  "Greatyop": "failed: HTTPError",
-  "fundsforNGOs": "failed: HTTPError",
+  "Scholarship Region": "ok (+14)",
+  "Greatyop": "ok (+90)",
+  "fundsforNGOs": "failed: TimeoutError",
   "&Purpose": "ok (+50)"
  },
  "items": [
+  {
+   "title": "The Innocent Chukwuma Social Impact Chair and Fellowship (ICSICF) 2027 for young Nigerians.",
+   "excerpt": "Application Deadline: 8 January 2027. Applications are now open for the 2027 Innocent Chukwuma Social Impact Chair and Fellowship. The ICSI Fellowship is a capacity-building programme that supports young Nigerians…",
+   "link": "https://www.opportunitiesforafricans.com/the-innocent-chukwuma-social-impact-chair-and-fellowship-icsicf-2027-for-young-nigerians/",
+   "date": "2026-11-29",
+   "source": "Opportunities for Africans"
+  },
+  {
+   "title": "The Mono Fellowship Programme 2027 for early-career Nigerian professionals (Monthly stipend available)",
+   "excerpt": "Application Deadline: December 30, 2026 Applications are now open for the 2027 Mono Fellowship Programme. Mono Fellowship is a six-month programme for early-career talent to build their skills, work on…",
+   "link": "https://www.opportunitiesforafricans.com/the-mono-fellowship-programme-2027/",
+   "date": "2026-11-29",
+   "source": "Opportunities for Africans"
+  },
+  {
+   "title": "Law AI Summer Fellowship 2027 in UK (Fully Funded)",
+   "excerpt": "Applications are now open for the fully funded Law AI Summer Fellowship 2027, held in Cambridge, UK, and welcoming applicants from around the world. The fellowship has a duration of 10 weeks and includes a mandatory in-person week in Cambridge, UK, from 5 to 9 July 2027. The Institute for Law & AI will cover all the […]",
+   "link": "https://opportunitiescorners.com/law-ai-summer-fellowship-2027-in-uk/",
+   "date": "2026-11-29",
+   "source": "Opportunities Corners"
+  },
+  {
+   "title": "UNIQLO Global Management Program 2027",
+   "excerpt": "The UNIQLO Global Management Program 2027 is a short business immersion for university students interested in…",
+   "link": "https://opportunitiesfeed.com/2026/11/29/uniqlo-global-management-program/",
+   "date": "2026-11-29",
+   "source": "Opportunities Feed"
+  },
+  {
+   "title": "University of Minnesota Carlson Business Analytics and AI Master’s Scholarships Guarantee Funding for Eligible Admitted Applicants by 15 January",
+   "excerpt": "University of Minnesota Carlson Business Analytics and AI Master’s Scholarships offer a guaranteed financial award to…",
+   "link": "https://opportunitiesfeed.com/2026/11/29/carlson-business-analytics/",
+   "date": "2026-11-29",
+   "source": "Opportunities Feed"
+  },
+  {
+   "title": "University of Cambridge CRASSH Visiting Fellowships 2027 Applications for 2028",
+   "excerpt": "The University of Cambridge CRASSH Visiting Fellowships are inviting applications up to 22 January 2027 at…",
+   "link": "https://opportunitiesfeed.com/2026/11/29/crassh-visiting-fellowships/",
+   "date": "2026-11-29",
+   "source": "Opportunities Feed"
+  },
+  {
+   "title": "Queen Elizabeth Commonwealth Scholarships 2027 (Fully-funded): Cycle 1 Applications Open",
+   "excerpt": "The Queen Elizabeth Commonwealth Scholarships 2027 have opened a new application window: Cycle 1 for 2027–28…",
+   "link": "https://opportunitiesfeed.com/2026/11/29/commonwealth-scholarships-cycle1/",
+   "date": "2026-11-29",
+   "source": "Opportunities Feed"
+  },
+  {
+   "title": "Funded Volunteering for ALL Training Course in Norway 2027 | Apply for Bergen Youth Training",
+   "excerpt": "The Volunteering for ALL Training Course in Norway 2027 will bring together youth work professionals interested…",
+   "link": "https://opportunitiesfeed.com/2026/11/29/volunteering-for-all-training/",
+   "date": "2026-11-29",
+   "source": "Opportunities Feed"
+  },
+  {
+   "title": "University of Birmingham’s High Fliers Master’s Scholarship Gives Eligible International Students an Automatic £5,000 Tuition Discount",
+   "excerpt": "The High Fliers Master’s Scholarship at the University of Birmingham provides a £5,000 tuition reduction for…",
+   "link": "https://opportunitiesfeed.com/2026/11/29/birmingham-high-fliers-scholarship/",
+   "date": "2026-11-29",
+   "source": "Opportunities Feed"
+  },
+  {
+   "title": "Japanese Women’s Leadership Initiative Fellowship 2027 Covers Housing, Leadership Tuition and Two Years of Mentorship",
+   "excerpt": "The Japanese Women’s Leadership Initiative Fellowship 2027 (JWLI Fellowship) is accepting applications from women leaders working…",
+   "link": "https://opportunitiesfeed.com/2026/11/29/jwli-fellowship-2027/",
+   "date": "2026-11-29",
+   "source": "Opportunities Feed"
+  },
+  {
+   "title": "MCW Global Young Leaders Fellowship 2027 Covers Economy Flights, Accommodation and Meals",
+   "excerpt": "The MCW Global Young Leaders Fellowship 2027 invites eligible young adults to develop a community improvement…",
+   "link": "https://opportunitiesfeed.com/2026/11/29/mcw-young-leaders-fellowship/",
+   "date": "2026-11-29",
+   "source": "Opportunities Feed"
+  },
+  {
+   "title": "EY’s Two-Year Enterprise Applications Graduate Programme Includes 13th Salary and SAP or Microsoft Certification",
+   "excerpt": "EY’s Enterprise Applications Graduate Programme in Cyprus is an opportunity for recent graduates to enter technology…",
+   "link": "https://opportunitiesfeed.com/2026/11/29/ey-enterprise-applications/",
+   "date": "2026-11-29",
+   "source": "Opportunities Feed"
+  },
+  {
+   "title": "US Holocaust Memorial Museum Digital Humanities Fellowship Provides $5,000 Monthly Plus Round-Trip Travel Support",
+   "excerpt": "The US Holocaust Memorial Museum Digital Humanities Fellowship is inviting applications for a nine-month placement beginning…",
+   "link": "https://opportunitiesfeed.com/2026/11/29/digital-humanities-fellowship/",
+   "date": "2026-11-29",
+   "source": "Opportunities Feed"
+  },
+  {
+   "title": "Friends of Pakistan Fellowship 2027 (Funded)",
+   "excerpt": "The Friends of Pakistan Fellowship 2027 is accepting applications from leaders of organisations working to improve…",
+   "link": "https://opportunitiesfeed.com/2026/11/29/friends-of-pakistan-fellowship/",
+   "date": "2026-11-29",
+   "source": "Opportunities Feed"
+  },
+  {
+   "title": "UNDP Internship 2026: Climate Communications Social Media Intern – Monthly Stipend Available",
+   "excerpt": "The UNDP Climate Communications Social Media Internship is accepting applications under job reference 38317, with a…",
+   "link": "https://opportunitiesfeed.com/2026/11/29/undp-climate-communications/",
+   "date": "2026-11-29",
+   "source": "Opportunities Feed"
+  },
+  {
+   "title": "Center for Jewish History Fellowships Provide Up to US$61,000 for Ten Months",
+   "excerpt": "The Center for Jewish History Fellowships invite applications for academic awards beginning in September 2027. The…",
+   "link": "https://opportunitiesfeed.com/2026/11/29/jewish-history-fellowships/",
+   "date": "2026-11-29",
+   "source": "Opportunities Feed"
+  },
+  {
+   "title": "University of Warwick Chancellor’s Scholarships Cover Full Tuition, 3.5 Years of Living Support and a £5,000 Research Grant",
+   "excerpt": "The University of Warwick Chancellor’s Scholarships for 2027 provide successful doctoral applicants with full tuition support,…",
+   "link": "https://opportunitiesfeed.com/2026/11/29/warwick-chancellors-scholarships/",
+   "date": "2026-11-29",
+   "source": "Opportunities Feed"
+  },
+  {
+   "title": "RIPS Summer Internship 2027 in USA (Fully Funded)",
+   "excerpt": "The RIPS Summer Internship 2027 in Los Angeles is accepting applications for a residential research experience…",
+   "link": "https://opportunitiesfeed.com/2026/11/29/rips-summer-internship-2027/",
+   "date": "2026-11-29",
+   "source": "Opportunities Feed"
+  },
+  {
+   "title": "Environmental Defense Fund Climate Corps Fellowship 2027 Pays At Least $1,400 Weekly for 10–12 Weeks",
+   "excerpt": "The Climate Corps Fellowship 2027 offers a paid summer experience to eligible graduate students who can…",
+   "link": "https://opportunitiesfeed.com/2026/11/29/climate-corps-fellowship-2027/",
+   "date": "2026-11-29",
+   "source": "Opportunities Feed"
+  },
+  {
+   "title": "RIPS Summer Internship 2027 in USA (Fully Funded)",
+   "excerpt": "An exciting summer internship opportunity in the United States not to be missed! Applications are now open for the RIPS Summer Internship 2027. This fully funded internship is offered by the Institute for Pure & Applied Mathematics (IPAM) at the University of California, Los Angeles. The summer programme is designed for undergraduate students and recent graduates in mathematics, […]",
+   "link": "https://opportunitiesradar.com/rips-summer-internship-2027/",
+   "date": "2026-11-29",
+   "source": "Opportunities Radar"
+  },
+  {
+   "title": "Global Youth Impact Summit 2027 in Paris, France (Fully Funded)",
+   "excerpt": "Want a transformative experience in Europe through a fully funded conference? Here is an exciting opportunity. CGAD is pleased to announce the call for applications for the 2nd edition of its flagship Global Youth Impact Summit 2027, taking place in Paris, France! Organized by the Council for Global Affairs and Development (CGAD), this international summit invites applications from young […]",
+   "link": "https://opportunitiesradar.com/global-youth-impact-summit-2027/",
+   "date": "2026-11-29",
+   "source": "Opportunities Radar"
+  },
+  {
+   "title": "Santa Fe Institute UCR Program 2027 | Fully Funded",
+   "excerpt": "Good news for international students looking for fully funded programs. Santa Fe Institute UCR Program 2027 is currently accepting applications. This program is open to undergraduate students from around the world who meet the eligibility requirements. The SFI Undergraduate Complexity Research (UCR) Program offers an exciting opportunity. This competitive 10-week residential research program will ",
+   "link": "https://www.opportunitiescircle.com/santa-fe-institute-ucr-program/",
+   "date": "2026-11-29",
+   "source": "Opportunities Circle"
+  },
+  {
+   "title": "Queen Elizabeth Commonwealth Scholarships 2027 | Fully Funded",
+   "excerpt": "Applications are open for the most-awaited Queen Elizabeth Commonwealth Scholarships, which are now accepting applications for 2027 (Cycle 1). The Commonwealth Scholarship 2027 is an excellent chance to study abroad and experience a new country and culture, broaden your network by studying with students from different countries, and expand your school of thought. The international […]",
+   "link": "https://www.opportunitiescircle.com/queen-elizabeth-commonwealth-scholarships/",
+   "date": "2026-11-29",
+   "source": "Opportunities Circle"
+  },
+  {
+   "title": "Queen Elizabeth Commonwealth Scholarships 2027–2028 | Fully Funded Master’s Scholarships",
+   "excerpt": "Queen Elizabeth Commonwealth Scholarships 2027–2028 | Fully Funded Master’s Scholarships Are you a graduate from a Commonwealth country looking to pursue a fully funded master’s degree abroad? The Queen Elizabeth Commonwealth Scholarships (QECS) 2027–2028 offer an excellent opportunity to study at selected universities in low- and middle-income Commonwealth countries while gaining international ac",
+   "link": "https://oyaop.com/opportunity/scholarships-and-fellowships/queen-elizabeth-commonwealth-scholarships-2027-2028-fully-funded-masters-scholarships/",
+   "date": "2026-11-29",
+   "source": "Oya Opportunities"
+  },
+  {
+   "title": "EU–India Young Leaders Exchange Programme 2026–2027 | Apply for an International Leadership Exchange",
+   "excerpt": "EU–India Young Leaders Exchange Programme 2026–2027 | Apply for an International Leadership Exchange Are you a young professional, entrepreneur, researcher, policymaker, or emerging leader interested in international affairs and global policy? The EU–India Young Leaders Exchange Programme 2026–2027 offers an opportunity to connect with emerging leaders from Europe and India, engage with policymake",
+   "link": "https://oyaop.com/opportunity/exchange-programs/eu-india-young-leaders-exchange-programme-2026-2027-apply-for-an-international-leadership-exchange/",
+   "date": "2026-11-29",
+   "source": "Oya Opportunities"
+  },
   {
    "title": "RIPS Summer Internship 2027 in USA (Fully Funded)",
    "excerpt": "The applications are now open for the RIPS Summer Internship 2027 in the USA. This fully funded internship will take place at the University of California, UCLA, Los Angeles. RIPS stands for Research in Industrial Projects for Students. This internship in the USA is open to undergraduates, recent graduates, and international students. The objective of the […]",
@@ -41,6 +216,104 @@
    "link": "https://oyaop.com/opportunity/scholarships-and-fellowships/10-scholarships-in-canada-for-2027-fully-funded/",
    "date": "2026-11-28",
    "source": "Oya Opportunities"
+  },
+  {
+   "title": "Harry Frank Guggenheim African Fellow Awards 2027-2028 ($10,000 grant)",
+   "excerpt": "Deadline: January 15, 2027 Applications are open for the Harry Frank Guggenheim African Fellow Awards 2027-2028. The Harry Frank Guggenheim African Fellow Awards (formerly the Harry Frank Guggenheim Young African Scholars) recognize African doctoral candidates studying aspects of violence on or directly related to the African continent. The Foundation welcomes proposals for the African Fellow",
+   "link": "https://opportunitydesk.org/2026/11/28/harry-frank-guggenheim-african-fellow-awards-2027-2028/",
+   "date": "2026-11-28",
+   "source": "Opportunity Desk"
+  },
+  {
+   "title": "Heidelberg Laureate Forum 2027 in Germany (Fully Funded)",
+   "excerpt": "Applications are now open for the 14th Heidelberg Laureate Forum 2027 in Germany. A fully funded annual forum in Heidelberg from September 12 to 17, 2027. Undergraduate, Master’s, graduate, PhD, and postdoctoral applicants from all around the world are eligible to apply. The 14th Heidelberg Laureate Forum will bring together approximately 200 young researchers from around […]",
+   "link": "https://opportunitiescorners.com/heidelberg-laureate-forum-2027/",
+   "date": "2026-11-28",
+   "source": "Opportunities Corners"
+  },
+  {
+   "title": "JPMorgan Chase ReEntry Program 2027 — 15-Week Paid Fellowship for Returning Professionals",
+   "excerpt": "Apply for the JPMorgan Chase ReEntry Program 2027, a 15-week paid fellowship designed for professionals returning to work after a career break. Deadline is not specified.",
+   "link": "https://www.afterschoolafrica.com/123871/jpmorgan-chase-reentry-program/",
+   "date": "2026-11-28",
+   "source": "After School Africa"
+  },
+  {
+   "title": "UNICEF Internship Programme Offers Monthly Stipends for Innovation Data and Knowledge Interns",
+   "excerpt": "UNICEF innovation internship applications include a full-time six-month in-person vacancy for eligible students and recent graduates…",
+   "link": "https://opportunitiesfeed.com/2026/11/28/unicef-innovation-internship/",
+   "date": "2026-11-28",
+   "source": "Opportunities Feed"
+  },
+  {
+   "title": "St. Jude Pediatric Oncology Education Internship Pairs Students With Cancer Research Mentors",
+   "excerpt": "St. Jude Children’s Research Hospital has opened applications for the 2027 Pediatric Oncology Education (POE) summer…",
+   "link": "https://opportunitiesfeed.com/2026/11/28/pediatric-oncology-education-27/",
+   "date": "2026-11-28",
+   "source": "Opportunities Feed"
+  },
+  {
+   "title": "AAAS Mass Media Fellowship 2027: How to Budget the $10,000 Summer Stipend",
+   "excerpt": "The AAAS Mass Media Fellowship 2027 offers a summer stipend of US$10,000 to successful applicants undertaking…",
+   "link": "https://opportunitiesfeed.com/2026/11/28/aaas-mass-media-fellowship-2027/",
+   "date": "2026-11-28",
+   "source": "Opportunities Feed"
+  },
+  {
+   "title": "Stanford JSK Journalism Fellowship 2027–28: December 2 Deadline and Financial Planning Guide",
+   "excerpt": "Stanford JSK Journalism Fellowship 2027–28 offers selected journalism professionals a stipend of $135,000 over nine months,…",
+   "link": "https://opportunitiesfeed.com/2026/11/28/jsk-journalism-fellowship/",
+   "date": "2026-11-28",
+   "source": "Opportunities Feed"
+  },
+  {
+   "title": "Google Research Internship Offers Paid Research Experience for PhD Students",
+   "excerpt": "The Google Research Internship 2027 vacancy for PhD students advertises a paid, full-time internship lasting 12…",
+   "link": "https://opportunitiesfeed.com/2026/11/28/google-research-internship-2027/",
+   "date": "2026-11-28",
+   "source": "Opportunities Feed"
+  },
+  {
+   "title": "Stanford Engineering SURF Offers Funded Research Training With Housing, Meals and Travel",
+   "excerpt": "The Stanford Engineering SURF programme (Summer Undergraduate Research Fellowship) is open for its 2027 intake. The…",
+   "link": "https://opportunitiesfeed.com/2026/11/28/stanford-engineering-surf/",
+   "date": "2026-11-28",
+   "source": "Opportunities Feed"
+  },
+  {
+   "title": "Virginia Center for the Creative Arts Offers Fully Funded 2027 Artist Residencies",
+   "excerpt": "VCCA artist residencies for fall 2027 include a selection of fully funded awards for writers, visual…",
+   "link": "https://opportunitiesfeed.com/2026/11/28/vcca-artist-residencies/",
+   "date": "2026-11-28",
+   "source": "Opportunities Feed"
+  },
+  {
+   "title": "NIST Summer Undergraduate Research Fellowship Offers Stipends of $6,390–$7,810",
+   "excerpt": "NIST SURF, the National Institute of Standards and Technology Summer Undergraduate Research Fellowship, advertises stipend support…",
+   "link": "https://opportunitiesfeed.com/2026/11/28/nist-surf-campus-comparison/",
+   "date": "2026-11-28",
+   "source": "Opportunities Feed"
+  },
+  {
+   "title": "Caltech WAVE Fellows Programme Offers an $8,354 Research Award and Housing Support",
+   "excerpt": "The Caltech WAVE Fellows Programme offers eligible undergraduate students a summer research award of $8,354 for…",
+   "link": "https://opportunitiesfeed.com/2026/11/28/caltech-wave-fellows-programme/",
+   "date": "2026-11-28",
+   "source": "Opportunities Feed"
+  },
+  {
+   "title": "Erasmus Mundus EMLE Scholarship 2027-28 | Fully Funded",
+   "excerpt": "An exciting scholarship opportunity not to be missed! Applications are now open for the Erasmus Mundus EMLE Scholarship for the 2027-28 academic year. Erasmus Mundus EMLE, also known as the European Master in Law & Economics, is a prestigious international master’s programme for talented students interested in the intersection of law and economics. Funded by the European […]",
+   "link": "https://opportunitiesradar.com/erasmus-mundus-emle-scholarship-2027/",
+   "date": "2026-11-28",
+   "source": "Opportunities Radar"
+  },
+  {
+   "title": "AIT Scholarships 2027 | Study in Thailand",
+   "excerpt": "The AIT Scholarships for international students offer a unique chance to Master’s and Doctoral students. The Asian Institute of Technology gives them an opportunity to become eligible for generous financial aid. This Asian Institute of Technology postgraduate scholarship in Thailand is available for a number of fields and helps make quality education more accessible to […]",
+   "link": "https://www.opportunitiescircle.com/ait-scholarships-in-thailand/",
+   "date": "2026-11-28",
+   "source": "Opportunities Circle"
   },
   {
    "title": "Queen Elizabeth Commonwealth Scholarships 2027 – Fully Funded Master’s Scholarships in 8 Commonwealth Countries | Apply Now",
@@ -463,6 +736,20 @@
    "source": "Scholarship Region"
   },
   {
+   "title": "AI Diffusion Pathways for Agriculture 2027: Apply for the Six-Month AI Agritech Programme in Africa",
+   "excerpt": "The AI Diffusion Pathways for Agriculture (AIDPA) 2027 programme is an international opportunity designed to support agritech ventures developing artificial intelligence (AI)-powered solutions for the agricultural sector. Led by the AI Hub for Sustainable Development, in collaboration with the Italian Ministry of Enterprises and Made in Italy (MIMIT) and the United Nations Development Programme (U",
+   "link": "https://opportunitiesforyouth.org/2026/11/27/ai-diffusion-pathways-for-agriculture-2027-apply-for-the-six-month-ai-agritech-programme-in-africa/",
+   "date": "2026-11-27",
+   "source": "Opportunities for Youth"
+  },
+  {
+   "title": "Amnesty International USA Board of Directors Mentorship Program 2027: An Exclusive Opportunity for Young Human Rights Advocates to Gain Boardroom Leadership Experience",
+   "excerpt": "Are you a young human rights activist passionate about social justice, organisational leadership, governance, and making a difference in society? The Amnesty International USA (AIUSA) Board of Directors Mentorship Program 2027 offers an exciting opportunity to learn directly from experienced board members of one of the world’s most recognised human rights organisations. The programme is […]",
+   "link": "https://opportunitiesforyouth.org/2026/11/27/amnesty-international-usa-board-of-directors-mentorship-program-2027-an-exclusive-opportunity-for-young-human-rights-advocates-to-gain-boardroom-leadership-experience/",
+   "date": "2026-11-27",
+   "source": "Opportunities for Youth"
+  },
+  {
    "title": "The International Agency for Research on Cancer (IARC) Summer School 2027 for researchers and health professionals (Travel scholarships available to Lyon, France)",
    "excerpt": "Application Deadline: 10 January 2027 (12:00 midday CET). Applications are now open for the 2027 International Agency for Research on Cancer (IARC) Summer School. The IARC Summer School is designed…",
    "link": "https://www.opportunitiesforafricans.com/the-international-agency-for-research-on-cancer-iarc-summer-school-2027/",
@@ -811,6 +1098,27 @@
    "link": "https://www2.fundsforngos.org/articles-searching-grants-and-donors/8-corporate-foundations-that-give-cash-grants-to-nonprofits-across-borders/",
    "date": "2026-11-26",
    "source": "fundsforNGOs"
+  },
+  {
+   "title": "SIPRI Internship 2027 in Sweden | Fully Detailed Guide to the Director’s Office Internship in Stockholm",
+   "excerpt": "The Stockholm International Peace Research Institute (SIPRI) Internship 2027 in Sweden is offering an opportunity for university students interested in international relations, peace and security, political science, development studies, communications and organizational management. The institute is inviting applications for an internship position within its Director’s Office, based in Stockholm, S",
+   "link": "https://opportunitiesforyouth.org/2026/11/26/sipri-internship-2027-in-sweden-fully-detailed-guide-to-the-directors-office-internship-in-stockholm/",
+   "date": "2026-11-26",
+   "source": "Opportunities for Youth"
+  },
+  {
+   "title": "EU–India Young Leaders Exchange Programme 2026–27: Applications Open for 20 Emerging Leaders from Europe and India",
+   "excerpt": "The European Union Delegation to India has announced the EU–India Young Leaders Exchange Programme 2026–27, inviting young professionals and emerging leaders from the European Union and India to apply for a cross-border leadership and policy exchange. The programme will bring together 20 young leaders: 10 citizens of EU Member States and 10 Indian citizens. Through […]",
+   "link": "https://opportunitiesforyouth.org/2026/11/26/eu-india-young-leaders-exchange-programme-2026-27-applications-open-for-20-emerging-leaders-from-europe-and-india/",
+   "date": "2026-11-26",
+   "source": "Opportunities for Youth"
+  },
+  {
+   "title": "ARUA Early Career Research Fellowship Programme 2027 (Cohort 3): Six-Month Research Fellowship for African Researchers",
+   "excerpt": "The African Research Universities Alliance (ARUA), in partnership with the Mastercard Foundation, is inviting applications for the ARUA Early Career Research Fellowship Programme 2027 (Cohort 3). The programme is designed to strengthen the research capacity, productivity and global competitiveness of early-career African researchers by providing a structured period of focused research, mentorship ",
+   "link": "https://opportunitiesforyouth.org/2026/11/26/arua-early-career-research-fellowship-programme-2027-cohort-3-six-month-research-fellowship-for-african-researchers/",
+   "date": "2026-11-26",
+   "source": "Opportunities for Youth"
   },
   {
    "title": "African Union Development Agency Energize Africa Health Fellows Program 2027",
@@ -1348,6 +1656,20 @@
    "title": "Microsoft Datacenter Academy 2026: Free IT Training, Hands-On Datacenter Experience, Mentorship, Internships, Scholarships and Career Opportunities",
    "excerpt": "Are you looking to build a career in IT, cloud computing, datacenter operations, networking, hardware infrastructure, or digital technology but lack the practical experience or resources to get started? The Microsoft Datacenter Academy (DCA) offers a pathway for students and aspiring IT professionals to develop technical skills, gain hands-on experience, connect with industry professionals, and […",
    "link": "https://opportunitiesforyouth.org/2026/11/25/microsoft-datacenter-academy-2026-free-it-training-hands-on-datacenter-experience-mentorship-internships-scholarships-and-career-opportunities/",
+   "date": "2026-11-25",
+   "source": "Opportunities for Youth"
+  },
+  {
+   "title": "eBay Data Science & Analytics Internship 2027 in the USA: Summer Internship Opportunity for Master’s Students in San Jose, California",
+   "excerpt": "Are you a master’s student interested in data science, analytics, machine learning, product analytics, customer insights, or generative artificial intelligence? The eBay Data Science & Analytics Internship for Summer 2027 offers an opportunity to gain practical industry experience while working on real-world data challenges at one of the world’s leading e-commerce companies. eBay is recruiting […]",
+   "link": "https://opportunitiesforyouth.org/2026/11/25/ebay-data-science-analytics-internship-2027-in-the-usa-summer-internship-opportunity-for-masters-students-in-san-jose-california/",
+   "date": "2026-11-25",
+   "source": "Opportunities for Youth"
+  },
+  {
+   "title": "Ida B. Wells Society 2027 Investigative Reporting Fellowship: Applications Now Open for Journalists Seeking Advanced Investigative Reporting Training",
+   "excerpt": "The Ida B. Wells Society for Investigative Reporting has officially opened applications for its 2027 Investigative Reporting Fellowship, offering an exciting professional development opportunity for experienced journalists who want to strengthen their investigative reporting skills, develop impactful journalism projects, and receive expert guidance from some of the most accomplished reporters and ",
+   "link": "https://opportunitiesforyouth.org/2026/11/25/ida-b-wells-society-2027-investigative-reporting-fellowship-applications-now-open-for-journalists-seeking-advanced-investigative-reporting-training/",
    "date": "2026-11-25",
    "source": "Opportunities for Youth"
   },
@@ -14419,20 +14741,6 @@
    "link": "https://opportunitiesnexus.com/harvard-mba-scholarship-2027/",
    "date": "2026-08-01",
    "source": "Opportunities Nexus"
-  },
-  {
-   "title": "Transfyr AI Fellowship 2026/2027 ($125K + Benefits + Compute / Other Resources)",
-   "excerpt": "Apply by August 15, 2026 for the Transfyr AI Fellowship 2026–2027, a one-year paid research fellowship for graduate students, recent PhDs, and postdoctoral researchers worldwide.",
-   "link": "https://www.afterschoolafrica.com/119375/transfyr-ai-fellowship/",
-   "date": "2026-07-31",
-   "source": "After School Africa"
-  },
-  {
-   "title": "Merck Stimulating Innovative Research Grant Program 2026",
-   "excerpt": "[vc_row type=”in_container” full_screen_row_position=”middle” column_margin=”default” column_direction=”default” column_direction_tablet=”default” column_direction_phone=”default” scene_position=”center” scale_desktop=”0.8″ text_color=”dark” text_align=”left” row_border_radius=”none” row_border_radius_applies=”bg” zindex=”auto” overflow=”hidden” advanced_gradient_angle=”0″ overlay_strength=”0.3″ g",
-   "link": "https://andpurpose.world/merck-stimulating-innovative-research-grant-program-2026/",
-   "date": "2026-07-31",
-   "source": "&Purpose"
   }
  ]
 }
