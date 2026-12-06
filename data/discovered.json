@@ -1,26 +1,117 @@
 {
- "generated": "2026-12-05T13:27:21+00:00",
+ "generated": "2026-12-06T13:36:03+00:00",
  "sources": {
-  "Opportunity Desk": "ok (+22)",
+  "Opportunity Desk": "ok (+18)",
   "Opportunities for Africans": "ok (+57)",
   "Scholars4Dev": "ok (+5)",
-  "Opportunities Corners": "ok (+37)",
-  "ProFellow": "ok (+57)",
-  "Opportunities for Youth": "ok (+4)",
-  "After School Africa": "ok (+35)",
-  "Opportunities Feed": "ok (+7)",
-  "Opportunities Radar": "ok (+24)",
-  "Opportunities Circle": "ok (+22)",
-  "Opportunities Nexus": "ok (+19)",
+  "Opportunities Corners": "ok (+35)",
+  "ProFellow": "ok (+58)",
+  "Opportunities for Youth": "ok (+27)",
+  "After School Africa": "ok (+27)",
+  "Opportunities Feed": "ok (+14)",
+  "Opportunities Radar": "ok (+27)",
+  "Opportunities Circle": "ok (+18)",
+  "Opportunities Nexus": "ok (+21)",
   "Oya Opportunities": "ok (+38)",
   "Persmind": "ok (+2)",
   "Mladiinfo": "ok (+116)",
-  "Scholarship Region": "ok (+17)",
+  "Scholarship Region": "failed: JSONDecodeError",
   "Greatyop": "ok (+90)",
-  "fundsforNGOs": "ok (+26)",
+  "fundsforNGOs": "failed: HTTPError",
   "&Purpose": "ok (+51)"
  },
  "items": [
+  {
+   "title": "OECD Internship 2027 in France | Paid Internship in Europe",
+   "excerpt": "Are you looking for a paid internship in Europe? The OECD Internship 2027 in France is an excellent opportunity for students with diverse backgrounds to pursue internships in an international setting. This internship in France is an initiative of the Organization for Economic Co-operation and Development (OECD) that aims to attract talented and driven students to […]",
+   "link": "https://www.opportunitiescircle.com/oecd-internship-in-france/",
+   "date": "2026-12-06",
+   "source": "Opportunities Circle"
+  },
+  {
+   "title": "Woven Toyota Japan Internship 2027 (Fully Funded)",
+   "excerpt": "Applications are open for the Woven Toyota Japan Internship 2027. It is a Fully Funded International Internship in Japan for International and Japanese students. The Internship is open to currently enrolled Bachelor’s, Master’s, and PhD students from all around the world. The Duration of the Internship is 3 Months. Participants will work at Woven Toyota […]",
+   "link": "https://opportunitiescorners.com/woven-toyota-japan-internship-2027/",
+   "date": "2026-12-06",
+   "source": "Opportunities Corners"
+  },
+  {
+   "title": "Fully Funded University of Oxford DPhil Studentship in Public Policy 2027: Research Organisational Learning and Adult Social Care Improvement",
+   "excerpt": "Introduction Are you a postgraduate researcher with a strong quantitative research background and a passion for public policy, organisational learning, public administration, social policy, and evidence-based service improvement? The University of Oxford is inviting applications for a funded DPhil studentship in Public Policy focusing on the role of external inspection in shaping organisational le",
+   "link": "https://opportunitiesforyouth.org/2026/12/06/fully-funded-university-of-oxford-dphil-studentship-in-public-policy-2027-research-organisational-learning-and-adult-social-care-improvement/",
+   "date": "2026-12-06",
+   "source": "Opportunities for Youth"
+  },
+  {
+   "title": "Cambridge Trust Trailblazer Scholarship 2027/28 for Global South PhD Students – University of Cambridge, UK",
+   "excerpt": "Review Cambridge Trust doctoral funding, eligibility, ordinary humanities research pathways and course-specific deadlines for 2027/28.",
+   "link": "https://opportunitiesfeed.com/2026/12/06/cambridge-trust-trailblazer-scholarship-2027/",
+   "date": "2026-12-06",
+   "source": "Opportunities Feed"
+  },
+  {
+   "title": "University of Oxford Nuffield College PhD Scholarship 2027/28: Fully Funded DPhil in Global Governance and Human Security",
+   "excerpt": "Review the fully funded Oxford History DPhil award for research on the 1990s, eligibility and 7 January 2027 deadline.",
+   "link": "https://opportunitiesfeed.com/2026/12/06/nuffield-college-phd-scholarship-2027-oxford-history/",
+   "date": "2026-12-06",
+   "source": "Opportunities Feed"
+  },
+  {
+   "title": "EDISS Erasmus Mundus Scholarship 2027–2029 – Fully Funded Master’s Scholarships in Europe for International Students",
+   "excerpt": "Compare EDISS Erasmus Mundus funding, academic requirements and the 12 January 2027 scholarship deadline for the two-year joint master’s degree.",
+   "link": "https://opportunitiesfeed.com/2026/12/06/ediss-erasmus-mundus-scholarship-2027/",
+   "date": "2026-12-06",
+   "source": "Opportunities Feed"
+  },
+  {
+   "title": "DAAD EPOS Scholarship 2027: Fully Funded MSc Agricultural Economics at the University of Hohenheim, Germany",
+   "excerpt": "Review tuition, living and travel support, work experience, master’s admission criteria and the annual December deadline for DAAD EPOS funding.",
+   "link": "https://opportunitiesfeed.com/2026/12/06/daad-epos-scholarship-agricultural-economics-hohenheim-2027/",
+   "date": "2026-12-06",
+   "source": "Opportunities Feed"
+  },
+  {
+   "title": "University of Antwerp Advanced Master in Development Studies 2027: Study in Belgium and Explore Scholarship Opportunities",
+   "excerpt": "Compare Antwerp’s three advanced master’s programmes, ICP Connect scholarship criteria and 2027 application dates before submitting a free application.",
+   "link": "https://opportunitiesfeed.com/2026/12/06/university-of-antwerp-advanced-master-2027/",
+   "date": "2026-12-06",
+   "source": "Opportunities Feed"
+  },
+  {
+   "title": "Humboldt Residency Program 2027 in Germany (Fully Funded)",
+   "excerpt": "Explore four civil-society and creative practitioner places in the funded Humboldt Residency 2027, residency dates and 14 December deadline.",
+   "link": "https://opportunitiesfeed.com/2026/12/06/humboldt-residency-program-2027-creative-practitioners/",
+   "date": "2026-12-06",
+   "source": "Opportunities Feed"
+  },
+  {
+   "title": "The EU-Funded SYNAPSE Youth Facilitators Programme 2027 for young Africans (Training and facilitation allowance available)",
+   "excerpt": "Apply for 200 online youth facilitator places, training allowance, connectivity support and certification before 15 January 2027.",
+   "link": "https://opportunitiesfeed.com/2026/12/06/synapse-youth-facilitators-programme-2027/",
+   "date": "2026-12-06",
+   "source": "Opportunities Feed"
+  },
+  {
+   "title": "Google Engineering Internships 2027 – Worldwide Openings (Paid)",
+   "excerpt": "Aspiring engineering and technical students, do you want to gain practical work experience at one of the world’s leading technology companies? If so, Google has something amazing to offer! Applications are now open for the Google Engineering Internships 2027. Through its official “Google Careers” portal, Google is offering multiple engineering internship opportunities for students and […]",
+   "link": "https://opportunitiesradar.com/google-engineering-internships-2027/",
+   "date": "2026-12-06",
+   "source": "Opportunities Radar"
+  },
+  {
+   "title": "EU Civil Society Fellowships 2027 Funded by European Union",
+   "excerpt": "To all young leaders and professionals working on community projects, civic engagement, or digital solutions that can make a positive impact on societies, we are excited to share an opportunity with you! Applications are now open for the EU Civil Society Fellowships 2027, a prestigious fellowship program funded by the European Union and delivered through the Eastern Partnership Civil […]",
+   "link": "https://opportunitiesradar.com/eu-civil-society-fellowships-2027/",
+   "date": "2026-12-06",
+   "source": "Opportunities Radar"
+  },
+  {
+   "title": "Global Undergraduate Exchange Program 2027 in USA | Global UGRAD",
+   "excerpt": "Applications are open for the Global Undergraduate Exchange Program 2027 in the USA. Global UGRAD is a one-semester non-degree academic study exchange program in the United States for a broad group of emerging student leaders. This exchange scholarship is entirely funded by the U.S. Department of State’s Bureau of Educational and Cultural Affairs and attempts […]",
+   "link": "https://www.opportunitiescircle.com/global-undergraduate-exchange-program-2027-in-usa-global-ugrad/",
+   "date": "2026-12-06",
+   "source": "Opportunities Circle"
+  },
   {
    "title": "Humboldt Residency Program 2027 in Germany (Fully Funded)",
    "excerpt": "Applications are now open for the fully funded Humboldt Residency Program 2027 in Germany, an international and interdisciplinary residency organised by the Alexander von Humboldt Foundation. The programme brings together researchers, creative professionals, writers, artists, and civil society practitioners from different backgrounds to explore global challenges and develop innovative ideas. Parti",
@@ -46,6 +137,62 @@
    "title": "KTH Scholarship 2027 in Sweden (Fully Funded)",
    "excerpt": "KTH Scholarship 2027 in Sweden | Fully Funded Master’s Scholarship for International Students Are you planning to pursue a master’s degree in Europe with a fully funded scholarship? The KTH Scholarship 2027 in Sweden is an excellent opportunity for talented international students seeking financial support to study at one of Europe’s leading technical universities. Offered […]",
    "link": "https://oyaop.com/opportunity/scholarships-and-fellowships/kth-scholarship-2027-in-sweden-fully-funded/",
+   "date": "2026-12-05",
+   "source": "Oya Opportunities"
+  },
+  {
+   "title": "The Coronation Fund Managers Graduate Programmes 2027 for South African graduates.",
+   "excerpt": "Application Deadline: 31 January 2027. Applications are now open for the 2027 Coronation Fund Managers Graduate Programme. Coronation Fund Managers is inviting applications from suitably qualified graduates for two development…",
+   "link": "https://www.opportunitiesforafricans.com/the-coronation-fund-managers-graduate-programmes-2027-for-south-african-graduates/",
+   "date": "2026-12-05",
+   "source": "Opportunities for Africans"
+  },
+  {
+   "title": "Upcoming Fellowship Deadlines: Apply in December 2026",
+   "excerpt": "Ready to take the next step in your career? December brings exciting opportunities to secure funding, gain international experience, advance your research, and develop your…",
+   "link": "https://www.profellow.com/announcements/upcoming-fellowship-deadlines-apply-in-december-2026/",
+   "date": "2026-12-05",
+   "source": "ProFellow"
+  },
+  {
+   "title": "Study in Europe with 23 Fully Funded Scholarships: Erasmus Mundus GLOBED Master’s in Education Policies for Global Development 2027–2029",
+   "excerpt": "Are you passionate about education, international development, social justice and creating meaningful change through global education policies? The Erasmus Mundus Joint Master in Education Policies for Global Development (GLOBED) is offering an exciting opportunity for international graduates to pursue an advanced postgraduate degree across four leading European universities, with 23 fully funded ",
+   "link": "https://opportunitiesforyouth.org/2026/12/05/study-in-europe-with-23-fully-funded-scholarships-erasmus-mundus-globed-masters-in-education-policies-for-global-development-2027-2029/",
+   "date": "2026-12-05",
+   "source": "Opportunities for Youth"
+  },
+  {
+   "title": "WIPO Young Experts Program 2027–2028: Eligibility, Benefits and How to Apply",
+   "excerpt": "Key Details Program: WIPO Young Experts Program (YEP), 2027–2028 cohort Location: Geneva, Switzerland Duration: 24 months Monthly stipend: CHF 5,000 Application deadline: December 17, 2026 Program start date: May 1, 2027 Age requirement: No more than 30 years old when applying Relevant experience: At least two years The WIPO Young Experts Program (YEP) supports early-career […]",
+   "link": "https://opportunitiesforyouth.org/2026/12/05/wipo-young-experts-program-2027-2028-eligibility-benefits-and-how-to-apply/",
+   "date": "2026-12-05",
+   "source": "Opportunities for Youth"
+  },
+  {
+   "title": "Humboldt Residency Programme 2027 in Germany – Fully Funded",
+   "excerpt": "Applications are open for the Humboldt Residency Programme 2027, a fully funded residency program in Germany offered by the Alexander von Humboldt Foundation. It brings together creative professionals, researchers, and civil society practitioners from around the world to work on important global issues. The 2027 cohort of the Humboldt Residency Program focuses on the theme […]",
+   "link": "https://opportunitiesradar.com/humboldt-residency-programme-2027/",
+   "date": "2026-12-05",
+   "source": "Opportunities Radar"
+  },
+  {
+   "title": "Woven by Toyota Internship 2027 in Japan – Multiple Positions (Paid)",
+   "excerpt": "Want practical work experience at a leading technology company creating new mobility solutions? Here is an exciting opportunity. Applications are now open for the Woven by Toyota Internship 2027 in Japan. Woven by Toyota offers a full-time, paid internship for talented students enrolled in undergraduate, master’s, or PhD programs in relevant fields at recognized institutions. The […]",
+   "link": "https://opportunitiesradar.com/woven-by-toyota-internship-2027/",
+   "date": "2026-12-05",
+   "source": "Opportunities Radar"
+  },
+  {
+   "title": "Italian Government Scholarship 2027-28 (MAECI) | €10,800 to Study in Italy",
+   "excerpt": "Italian Government Scholarship (MAECI) 2027-28: the 2026-27 call paid €10,800 for nine months plus health insurance for master’s, PhD, AFAM and research in Italy, with age limits of 28, 30 and 40. The 2027-28 call is not published yet; the last deadline was 26 March 2026, 14:00 Italian time (13:00 GMT). Apply only on studyinitaly.esteri.it.",
+   "link": "https://opportunitiesnexus.com/italian-government-scholarship/",
+   "date": "2026-12-05",
+   "source": "Opportunities Nexus"
+  },
+  {
+   "title": "Commonwealth Shared Scholarships 2027 in the UK | Fully Funded",
+   "excerpt": "The Commonwealth Shared Scholarships 2027 offer an excellent opportunity for talented students from eligible Commonwealth countries to pursue a fully funded master’s degree in the United Kingdom. Funded by the UK Foreign, Commonwealth and Development Office (FCDO), the programme supports outstanding students who are committed to contributing to the development of their home countries. The […]",
+   "link": "https://oyaop.com/opportunity/scholarships-and-fellowships/commonwealth-shared-scholarships-2027-in-the-uk-fully-funded/",
    "date": "2026-12-05",
    "source": "Oya Opportunities"
   },
@@ -624,6 +771,62 @@
    "source": "Opportunities for Africans"
   },
   {
+   "title": "NASA Internship Programs 2027: Paid Internship Opportunities for University Students in Science, Technology, Engineering, and Other Fields",
+   "excerpt": "Are you a university student looking for an opportunity to gain practical work experience, develop professional skills, and contribute to some of the world’s most exciting scientific and technological projects? Would you like to work alongside leading scientists, engineers, researchers, and other professionals at the National Aeronautics and Space Administration (NASA)? The National Aeronautics an",
+   "link": "https://opportunitiesforyouth.org/2026/12/03/nasa-internship-programs-2027-paid-internship-opportunities-for-university-students-in-science-technology-engineering-and-other-fields/",
+   "date": "2026-12-03",
+   "source": "Opportunities for Youth"
+  },
+  {
+   "title": "World Food Programme (WFP) Partnerships Internship 2026 in London, UK: 8-Month Paid Internship with a Monthly Stipend of Up to US$1,000",
+   "excerpt": "The United Nations World Food Programme (WFP) is inviting applications for its Partnerships Internship within the WFP London Office, offering students and recent graduates an opportunity to gain practical experience in international development, humanitarian assistance, public partnerships, international relations and development policy. Based in London, United Kingdom, this eight-month, in-person",
+   "link": "https://opportunitiesforyouth.org/2026/12/03/world-food-programme-wfp-partnerships-internship-2026-in-london-uk-8-month-paid-internship-with-a-monthly-stipend-of-up-to-us1000/",
+   "date": "2026-12-03",
+   "source": "Opportunities for Youth"
+  },
+  {
+   "title": "Washington Center for Equitable Growth Announces $30,000 Research Grants for Early Career Scholars – Apply by January 25, 2027",
+   "excerpt": "The Washington Center for Equitable Growth has announced its 2027 Early Career Research Grants, inviting eligible early career scholars at universities across the United States to apply for funding of $30,000 to support research examining the relationship between economic inequality and economic growth. Through this Request for Proposals (RFP), the Washington Center for Equitable Growth […]",
+   "link": "https://opportunitiesforyouth.org/2026/12/03/washington-center-for-equitable-growth-announces-30000-research-grants-for-early-career-scholars-apply-by-january-25-2027/",
+   "date": "2026-12-03",
+   "source": "Opportunities for Youth"
+  },
+  {
+   "title": "Arctic Youth Dialogue 2027 in Iceland: Fully Funded Opportunity for Young People Aged 18–35 to Shape the Future of the Arctic",
+   "excerpt": "Young people passionate about climate action, environmental sustainability, Indigenous rights, international cooperation, and youth participation in policymaking have an exciting opportunity to engage with global discussions through the Arctic Youth Dialogue 2027. The initiative, supported by the European Union and implemented through the Youth Together for Arctic Futures project, is inviting appl",
+   "link": "https://opportunitiesforyouth.org/2026/12/03/arctic-youth-dialogue-2027-in-iceland-fully-funded-opportunity-for-young-people-aged-18-35-to-shape-the-future-of-the-arctic/",
+   "date": "2026-12-03",
+   "source": "Opportunities for Youth"
+  },
+  {
+   "title": "WTO Announces 2027 Internship Opportunities in Switzerland: Apply for Intellectual Property, Government Procurement, Competition Policy and Procurement Internship",
+   "excerpt": "WTO Announces 2027 Internship Opportunities in Switzerland: Apply for Intellectual Property, Government Procurement, Competition Policy and Procurement Internships The World Trade Organization (WTO) has announced exciting internship opportunities for postgraduate students seeking to gain international professional experience, strengthen their research and analytical skills, and develop a deeper un",
+   "link": "https://opportunitiesforyouth.org/2026/12/03/wto-announces-2027-internship-opportunities-in-switzerland-apply-for-intellectual-property-government-procurement-competition-policy-and-procurement-internship/",
+   "date": "2026-12-03",
+   "source": "Opportunities for Youth"
+  },
+  {
+   "title": "Fully Funded Ghent University Doctoral Scholarships 2027 for Global South Students in Belgium: 48-Month PhD Funding Opportunity",
+   "excerpt": "Ghent University in Belgium is inviting applications for its prestigious Special Research Fund (BOF) Doctoral Scholarships for Candidates from the Global South 2027. This competitive funding opportunity is designed to support promising doctoral researchers from eligible developing countries who wish to pursue international research collaborations and obtain a PhD degree through a unique partnershi",
+   "link": "https://opportunitiesforyouth.org/2026/12/03/fully-funded-ghent-university-doctoral-scholarships-2027-for-global-south-students-in-belgium-48-month-phd-funding-opportunity/",
+   "date": "2026-12-03",
+   "source": "Opportunities for Youth"
+  },
+  {
+   "title": "WHO Call for Early-Career Professionals in Sexual and Reproductive Health and Rights 2026: Opportunity for Young Professionals Aged 18–30 to Join HRP Advisory Bodies",
+   "excerpt": "The World Health Organization (WHO), through the UNDP/UNFPA/UNICEF/WHO/World Bank Special Programme of Research, Development and Research Training in Human Reproduction (HRP), has announced a new opportunity for early-career professionals interested in sexual and reproductive health and rights (SRHR). The initiative will introduce two designated seats for young professionals aged between 18 and 30",
+   "link": "https://opportunitiesforyouth.org/2026/12/03/who-call-for-early-career-professionals-in-sexual-and-reproductive-health-and-rights-2026-opportunity-for-young-professionals-aged-18-30-to-join-hrp-advisory-bodies/",
+   "date": "2026-12-03",
+   "source": "Opportunities for Youth"
+  },
+  {
+   "title": "Columbia Journalism School Opens 2027–2028 Graduate Admissions: Apply for Graduate Journalism Programmes at Columbia University in New York",
+   "excerpt": "Introduction Aspiring journalists, media professionals, and individuals looking to advance their careers in journalism and communications have an exciting opportunity to explore graduate-level education at one of the world’s leading academic institutions. Columbia Journalism School, part of Columbia University in New York, has officially opened its 2027–2028 graduate admissions application portal.",
+   "link": "https://opportunitiesforyouth.org/2026/12/03/columbia-journalism-school-opens-2027-2028-graduate-admissions-apply-for-graduate-journalism-programmes-at-columbia-university-in-new-york/",
+   "date": "2026-12-03",
+   "source": "Opportunities for Youth"
+  },
+  {
    "title": "NNPC Limited / TotalEnergies International Scholarship (TIS) 2027–2028 Masters for Nigerians to Study in France",
    "excerpt": "The NNPC TotalEnergies International Fully Funded Master’s Degree Scholarship is for young Nigerian scholars looking to study for their master’s degree programs in management science, engineering, and geosciences (oil and gas-related) in universities in France. Application Deadline & Key Dates: Tell Me About The Program: The NNPC Limited / TotalEnergies International Scholarship (TIS) is a … Read ",
    "link": "https://www.afterschoolafrica.com/92130/totalenergies-international-fully-funded-masters-degree-scholarship/",
@@ -1021,6 +1224,90 @@
    "link": "https://www.scholarshipregion.com/lawai-summer-fellowship-2027-usa/",
    "date": "2026-12-02",
    "source": "Scholarship Region"
+  },
+  {
+   "title": "Harvard Growth Lab Policy Research Fellowship 2027: Paid One-Year Research Opportunity in Economic Development and Public Policy at Harvard University, USA",
+   "excerpt": "The Harvard Growth Lab Policy Research Fellowship is an opportunity for qualified economists, policy researchers, development specialists, and data analysts to contribute to applied economic research at Harvard University in Cambridge, Massachusetts, USA. Offered through the Growth Lab, the Policy Research Fellowship provides an opportunity to work on research addressing economic growth, structura",
+   "link": "https://opportunitiesforyouth.org/2026/12/02/harvard-growth-lab-policy-research-fellowship-2027-paid-one-year-research-opportunity-in-economic-development-and-public-policy-at-harvard-university-usa/",
+   "date": "2026-12-02",
+   "source": "Opportunities for Youth"
+  },
+  {
+   "title": "Allstate Foundation Internships 2027 in the USA | Fully Remote Summer Internships in Foundation Operations and Social Impact Strategy",
+   "excerpt": "The Allstate Foundation is inviting applications for its Summer 2027 Internship Programme in the United States, offering students an opportunity to gain practical experience in corporate philanthropy, nonprofit partnerships, community development, social-impact research and foundation operations. The internship programme is designed for students who want to understand how corporate foundations con",
+   "link": "https://opportunitiesforyouth.org/2026/12/02/allstate-foundation-internships-2027/",
+   "date": "2026-12-02",
+   "source": "Opportunities for Youth"
+  },
+  {
+   "title": "Grand Union DTP Fully Funded PhD Studentship 2027: Research Surplus Food Redistribution and Build Sustainable Community Food Networks in the UK",
+   "excerpt": "Are you interested in pursuing a PhD in food sustainability, food security, supply chain management, business and management, or community development? The Grand Union Doctoral Training Partnership (Grand Union DTP), in collaboration with The Open University Business School and Leighton Linslade Helpers, is offering an exciting doctoral research opportunity titled “Towards Self-Sustaining Surplus ",
+   "link": "https://opportunitiesforyouth.org/2026/12/02/grand-union-dtp-fully-funded-phd-studentship-2027-research-surplus-food-redistribution-and-build-sustainable-community-food-networks-in-the-uk/",
+   "date": "2026-12-02",
+   "source": "Opportunities for Youth"
+  },
+  {
+   "title": "PhD Fellowship in Energy and Climate Economics 2027 at University of Barcelona, Spain | €20,000 Annual Salary | Fully Funded Research Opportunity",
+   "excerpt": "The University of Barcelona School of Economics, in collaboration with the Institut d’Economia de Barcelona (IEB), is inviting applications for its PhD Fellowship in Energy and Climate Economics 2027 in Spain. This is an excellent opportunity for qualified graduates with a strong academic background in economics who wish to pursue doctoral research in energy economics, […]",
+   "link": "https://opportunitiesforyouth.org/2026/12/02/phd-fellowship-in-energy-and-climate-economics-2027-at-university-of-barcelona-spain-e20000-annual-salary-fully-funded-research-opportunity/",
+   "date": "2026-12-02",
+   "source": "Opportunities for Youth"
+  },
+  {
+   "title": "Library of Congress Junior Fellows Program 2027: Paid 10-Week Remote Internship in the United States – Applications Now Open!",
+   "excerpt": "Are you a university student or recent graduate looking for an opportunity to gain professional experience with one of the world’s largest and most renowned libraries? The Library of Congress Junior Fellows Program 2027 is inviting applications for its paid summer internship, offering eligible candidates the opportunity to work on research, digital collections, historical archives, […]",
+   "link": "https://opportunitiesforyouth.org/2026/12/02/library-of-congress-junior-fellows-program-2027-paid-10-week-remote-internship-in-the-united-states-applications-now-open/",
+   "date": "2026-12-02",
+   "source": "Opportunities for Youth"
+  },
+  {
+   "title": "Airbnb and American Farmland Trust Launch $10,000 Farm to Stay Grant: Funding for Farmers to Expand Agritourism and Farm-Based Tourism",
+   "excerpt": "Airbnb and American Farmland Trust (AFT) have partnered to launch the Farm to Stay Grant Program, a new national funding opportunity designed to help small and mid-sized farmers and ranchers diversify their income through agritourism, farm stays, and agricultural visitor experiences. Administered through American Farmland Trust’s Brighter Future Fund and funded by Airbnb, the initiative […]",
+   "link": "https://opportunitiesforyouth.org/2026/12/02/airbnb-and-american-farmland-trust-launch-10000-farm-to-stay-grant-funding-for-farmers-to-expand-agritourism-and-farm-based-tourism/",
+   "date": "2026-12-02",
+   "source": "Opportunities for Youth"
+  },
+  {
+   "title": "Bayer Foundation Women Entrepreneurs Award 2027: Win €25,000 in Funding and Join a Six-Month Global Accelerator for Women Entrepreneurs",
+   "excerpt": "The Bayer Foundation Women Entrepreneurs Award 2027 is inviting applications from women founders, co-founders, and senior business leaders across Africa, Asia, Latin America, and the Middle East who are building innovative businesses addressing critical health and food security challenges. The award offers an opportunity for 15 selected women-led enterprises to participate in a six-month business ",
+   "link": "https://opportunitiesforyouth.org/2026/12/02/bayer-foundation-women-entrepreneurs-award-2027-win-e25000-in-funding-and-join-a-six-month-global-accelerator-for-women-entrepreneurs/",
+   "date": "2026-12-02",
+   "source": "Opportunities for Youth"
+  },
+  {
+   "title": "Research Grant Opportunity: US$10,000 Funding and Professional Development for Female Early-Career Researchers in Early Childhood Development and the Future of Work in Africa",
+   "excerpt": "Overview: Research Grants and Capacity-Building Programme for Female Researchers Female early-career researchers across Africa have an exciting opportunity to advance their academic careers, contribute to evidence-based policymaking, and strengthen research on early childhood development (ECD) and the future of work through a new competitive research grant programme offered by the Resource and Env",
+   "link": "https://opportunitiesforyouth.org/2026/12/02/research-grant-opportunity-us10000-funding-and-professional-development-for-female-early-career-researchers-in-early-childhood-development-and-the-future-of-work-in-africa/",
+   "date": "2026-12-02",
+   "source": "Opportunities for Youth"
+  },
+  {
+   "title": "Global Sports Mentoring Program (GSMP) 2027: Apply for a Five-Week U.S. Exchange Programme in Adaptive Sports, Leadership Development and International Mentorship",
+   "excerpt": "Introduction The Global Sports Mentoring Program (GSMP): Sport for Community is an international professional development and exchange opportunity designed to strengthen leadership, promote inclusive sports development, and build professional partnerships within the global adaptive sports sector. Organised through the U.S. Mission in Saudi Arabia, the programme offers selected participants an oppo",
+   "link": "https://opportunitiesforyouth.org/2026/12/02/global-sports-mentoring-program-gsmp-2027-apply-for-a-five-week-u-s-exchange-programme-in-adaptive-sports-leadership-development-and-international-mentorship/",
+   "date": "2026-12-02",
+   "source": "Opportunities for Youth"
+  },
+  {
+   "title": "UK Parliament Youth Engagement Programme 2026–2027: Schools Invited to Help Shape Future Parliamentary Inquiries",
+   "excerpt": "Schools and colleges across the United Kingdom have an exciting opportunity to help young people influence the issues discussed by Parliament through the UK Parliament House of Lords Public Services Committee Youth Engagement Programme 2026–2027. The programme, organised by the House of Lords Public Services Committee in collaboration with the UK Parliament’s Public Engagement Team, […]",
+   "link": "https://opportunitiesforyouth.org/2026/12/02/uk-parliament-youth-engagement-programme-2026-2027-schools-invited-to-help-shape-future-parliamentary-inquiries/",
+   "date": "2026-12-02",
+   "source": "Opportunities for Youth"
+  },
+  {
+   "title": "WIIS Poland – Northrop Grumman Young Leaders in Security Mentoring Programme 2026–2027: Fully Funded Opportunity for Women in International Security",
+   "excerpt": "Women interested in building careers in international security, defence, peace studies, cybersecurity and related fields have an opportunity to develop their professional skills, expand their networks and gain practical industry insights through the WIIS Poland – Northrop Grumman Young Leaders in Security Mentoring Programme 2026–2027. Organised by Women In International Security (WIIS) Poland wit",
+   "link": "https://opportunitiesforyouth.org/2026/12/02/wiis-poland-northrop-grumman-young-leaders-in-security-mentoring-programme-2026-2027-fully-funded-opportunity-for-women-in-international-security/",
+   "date": "2026-12-02",
+   "source": "Opportunities for Youth"
+  },
+  {
+   "title": "Young Leaders Summer Academy 2027 in Germany: Fully Funded Opportunity for Early-Career Researchers, Diplomats, Journalists and Professionals",
+   "excerpt": "The Young Leaders Summer Academy (YLSA) 2027 is inviting applications from emerging leaders, early-career researchers, diplomats, journalists and professionals from the Middle East and Europe for an international summer academy focusing on Climate Change and Security. The programme will take place from 13–16 June 2027 in Hamburg, Germany, bringing together young professionals from different backgr",
+   "link": "https://opportunitiesforyouth.org/2026/12/02/young-leaders-summer-academy-2027-in-germany-fully-funded-opportunity-for-early-career-researchers-diplomats-journalists-and-professionals/",
+   "date": "2026-12-02",
+   "source": "Opportunities for Youth"
   },
   {
    "title": "UNESCO-Equatorial Guinea Fellowship Programme for Young Women Scientists in Africa 2027 (up to $50,000)",
@@ -15912,13 +16199,6 @@
    "source": "Oya Opportunities"
   },
   {
-   "title": "OECD Internship 2027 in France | Paid Internship in Europe",
-   "excerpt": "Are you looking for a paid internship in Europe? The OECD Internship 2027 in France is an excellent opportunity for students with diverse backgrounds to pursue internships in an international setting. This internship in France is an initiative of the Organization for Economic Co-operation and Development (OECD) that aims to attract talented and driven students to […]",
-   "link": "https://www.opportunitiescircle.com/oecd-internship-in-france/",
-   "date": "2026-08-31",
-   "source": "Opportunities Circle"
-  },
-  {
    "title": "SINGA Scholarship 2027 | Fully Funded PhD in Singapore | Singapore International Graduate Award",
    "excerpt": "Apply for the SINGA Scholarship 2027 (Singapore International Graduate Award) — fully funded, bond-free PhD in Singapore. S$2,700–S$3,200/month stipend + full tuition + airfare + settling-in allowance. Open to all international graduates. Deadline: 1 December 2026 (August 2027 intake). Apply at a-star.edu.sg/SINGA.",
    "link": "https://opportunitiesnexus.com/singa-scholarship-2027/",
@@ -16378,27 +16658,6 @@
    "excerpt": "The Institute of Science Tokyo (formerly Tokyo Tech) is now accepting applications for its International Graduate Program (IGP(C)) for April 2027 enrollment. The Science Tokyo IGP(C) Scholarship is for international students who want to pursue a master’s, doctoral, or integrated doctoral education program, all taught entirely in English. You do not need to know Japanese […]",
    "link": "https://greatyop.com/science-tokyo-igpc-scholarship/",
    "date": "2026-08-08",
-   "source": "Greatyop"
-  },
-  {
-   "title": "David Sainsbury International MSc Scholarships 2026/27 for Global Plant Health at UEA",
-   "excerpt": "Apply for the David Sainsbury International MSc Scholarships for the University of East Anglia’s MSc in Global Plant Health. Full scholarships are available for eligible applicants from DAC-listed least-developed, low-income, and lower-middle-income countries, while 50% fee scholarships are open to other applicants.",
-   "link": "https://www.afterschoolafrica.com/119791/david-sainsbury-international-msc-scholarships/",
-   "date": "2026-08-07",
-   "source": "After School Africa"
-  },
-  {
-   "title": "Girls Who Invest Scholars Program 2027 for U.S. Undergraduates",
-   "excerpt": "Apply for the Girls Who Invest Scholars Program 2027, a tuition-free training program for first-year and sophomore undergraduates in the United States. Priority deadline is September 15, with a final deadline of October 15.",
-   "link": "https://www.afterschoolafrica.com/119786/girls-who-invest-scholars-program/",
-   "date": "2026-08-07",
-   "source": "After School Africa"
-  },
-  {
-   "title": "Slovak Republic Scholarship for Talented Students",
-   "excerpt": "The Slovak Republic is now accepting applications for its Talented Foreign Students scholarship for the 2026/2027 academic year. This is not a bilateral exchange program but a direct scholarship for international students who want to study bachelor’s or master’s degrees in Slovakia. Selected candidates for the Slovak Republic Scholarship for Talented Students can get up […]",
-   "link": "https://greatyop.com/slovak-republic-scholarship-talented-students/",
-   "date": "2026-08-07",
    "source": "Greatyop"
   }
  ]
