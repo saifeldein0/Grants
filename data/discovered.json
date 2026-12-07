@@ -1,26 +1,320 @@
 {
- "generated": "2026-12-06T13:36:03+00:00",
+ "generated": "2026-12-07T15:27:28+00:00",
  "sources": {
   "Opportunity Desk": "ok (+18)",
-  "Opportunities for Africans": "ok (+57)",
+  "Opportunities for Africans": "ok (+56)",
   "Scholars4Dev": "ok (+5)",
-  "Opportunities Corners": "ok (+35)",
-  "ProFellow": "ok (+58)",
-  "Opportunities for Youth": "ok (+27)",
-  "After School Africa": "ok (+27)",
-  "Opportunities Feed": "ok (+14)",
-  "Opportunities Radar": "ok (+27)",
+  "Opportunities Corners": "ok (+34)",
+  "ProFellow": "ok (+57)",
+  "Opportunities for Youth": "ok (+4)",
+  "After School Africa": "ok (+29)",
+  "Opportunities Feed": "ok (+11)",
+  "Opportunities Radar": "ok (+25)",
   "Opportunities Circle": "ok (+18)",
-  "Opportunities Nexus": "ok (+21)",
-  "Oya Opportunities": "ok (+38)",
+  "Opportunities Nexus": "ok (+20)",
+  "Oya Opportunities": "ok (+40)",
   "Persmind": "ok (+2)",
   "Mladiinfo": "ok (+116)",
-  "Scholarship Region": "failed: JSONDecodeError",
-  "Greatyop": "ok (+90)",
-  "fundsforNGOs": "failed: HTTPError",
-  "&Purpose": "ok (+51)"
+  "Scholarship Region": "ok (+18)",
+  "Greatyop": "ok (+91)",
+  "fundsforNGOs": "ok (+32)",
+  "&Purpose": "ok (+52)"
  },
  "items": [
+  {
+   "title": "Queen Elizabeth Commonwealth Scholarships",
+   "excerpt": "2027–28 Queen Elizabeth Commonwealth Scholarships are open to citizens of Commonwealth countries. The fully funded scholarships are towards a two-year Master’s degree at universities in low- and middle-income Commonwealth countries. Cycle 1 is open until 13 January 2027, and cycle 2 runs from 3 March to 27 April 2027. Read more »",
+   "link": "https://www.scholars4dev.com/queen-elizabeth-commonwealth-scholarships/",
+   "date": "2026-12-07",
+   "source": "Scholars4Dev"
+  },
+  {
+   "title": "Wells Mountain Initiative Scholars Program for Developing Country Students",
+   "excerpt": "2027 Wells Mountain Initiative Scholarships are open to students from developing countries. The partial scholarships, worth up to US$3,000 a year, are towards a first Bachelor’s degree or diploma in your home country. The deadline is 1 March 2027. Read more »",
+   "link": "https://www.scholars4dev.com/wmf-scholarships-for-developing-country-students/",
+   "date": "2026-12-07",
+   "source": "Scholars4Dev"
+  },
+  {
+   "title": "Top 10+ Scholarships in Australia for International Students",
+   "excerpt": "Do you want to study in Australia in 2027? Know more about the top 10+ scholarships in Australia for international students, from the Australian Government and Australian universities. Read more »",
+   "link": "https://www.scholars4dev.com/australia-scholarships/",
+   "date": "2026-12-07",
+   "source": "Scholars4Dev"
+  },
+  {
+   "title": "Cambridge Digital Minds Fellowship 2027 (Funded)",
+   "excerpt": "Deadline: January 31, 2027 Applications are open for the Cambridge Digital Minds Fellowship 2027. Cambridge Digital Minds is a research group at the University of Cambridge, led by Lucius Caviola. They work on open questions about digital minds, such as whether AI systems could have consciousness, welfare or moral status, and how society should respond.",
+   "link": "https://opportunitydesk.org/2026/12/07/cambridge-digital-minds-fellowship-2027/",
+   "date": "2026-12-07",
+   "source": "Opportunity Desk"
+  },
+  {
+   "title": "GERAD Postdoctoral Research Fellowship Competition 2027-2028 (Funding: CAD $75,000), Canada",
+   "excerpt": "The GERAD Postdoctoral Research Fellowship Competition has opened its 2027–2028 round in Montréal, Canada. Two researchers…",
+   "link": "https://opportunitiesfeed.com/2026/12/07/gerad-postdoctoral-fellowship/",
+   "date": "2026-12-07",
+   "source": "Opportunities Feed"
+  },
+  {
+   "title": "DW Akademie International Media Studies (IMS) Programme 2027 for Media Professionals to Study in Germany",
+   "excerpt": "The DW Akademie International Media Studies programme is taking applications for the winter 2027 intake. A…",
+   "link": "https://opportunitiesfeed.com/2026/12/07/international-media-studies/",
+   "date": "2026-12-07",
+   "source": "Opportunities Feed"
+  },
+  {
+   "title": "MINARET Doctoral Network 2027: 15 Fully Funded PhD Positions in Europe",
+   "excerpt": "The MINARET Doctoral Network has announced 15 funded PhD positions for researchers interested in how law…",
+   "link": "https://opportunitiesfeed.com/2026/12/07/minaret-doctoral-network/",
+   "date": "2026-12-07",
+   "source": "Opportunities Feed"
+  },
+  {
+   "title": "IMSOGLO Erasmus Mundus Joint Master 2027 | Fully Funded Scholarship in Soil and Global Change in Europe",
+   "excerpt": "The IMSOGLO Erasmus Mundus Joint Master is accepting applications for September 2027. This two-year degree in…",
+   "link": "https://opportunitiesfeed.com/2026/12/07/imsoglo-scholarship-2027/",
+   "date": "2026-12-07",
+   "source": "Opportunities Feed"
+  },
+  {
+   "title": "Google Student Researcher Program 2027 (Paid) – Multiple Locations",
+   "excerpt": "Do you want to experience cutting-edge research with Google’s leading research team? Applications are invited for the Google Student Researcher Program 2027. Offered by Google, the Student Researcher Program is designed for students pursuing bachelor’s, master’s, and PhD degrees in EMEA (Europe, Middle East, and Africa). The program offers students an excellent opportunity to carry […]",
+   "link": "https://opportunitiesradar.com/google-student-researcher-program-2027/",
+   "date": "2026-12-07",
+   "source": "Opportunities Radar"
+  },
+  {
+   "title": "HENNGE Global Internship Program 2027 in Japan (Fully Funded)",
+   "excerpt": "The HENNGE Global Internship Program (GIP) 2027 offers an exciting opportunity for talented students and early-career software engineers to gain practical experience in a global technology environment in Tokyo, Japan. Organized by HENNGE, a Japan-based technology company, this on-site internship provides participants with hands-on software engineering training, technical mentorship, and opportunit",
+   "link": "https://oyaop.com/opportunity/internships/hennge-global-internship-program-2027-in-japan-fully-funded/",
+   "date": "2026-12-07",
+   "source": "Oya Opportunities"
+  },
+  {
+   "title": "Mastercard Foundation Scholars Program 2027 in France (Fully Funded)",
+   "excerpt": "The Mastercard Foundation Scholars Program 2027 at Sciences Po in France offers an excellent opportunity for talented African students to pursue a fully funded Master’s degree at one of Europe’s leading universities. The scholarship is designed to support academically talented young people who have demonstrated leadership potential and a strong commitment to contributing to the […]",
+   "link": "https://oyaop.com/opportunity/scholarships-and-fellowships/mastercard-foundation-scholars-program-2027-in-france-fully-funded/",
+   "date": "2026-12-07",
+   "source": "Oya Opportunities"
+  },
+  {
+   "title": "University of Rochester Summer Research Program in USA 2027 (Undergraduates & Master’s) | Fully Funded",
+   "excerpt": "The University of Rochester in USA is inviting applications from international students for the 2027 Rochester Summer Research Program. The University of Rochester International Student Summer Research Program cover living expenses, as well as on-campus accommodation, health insurance, and up to $1250 toward travel costs for international undergraduate and master’s students. In this article, we […",
+   "link": "https://www.scholarshipregion.com/rochester-summer-research-program/",
+   "date": "2026-12-07",
+   "source": "Scholarship Region"
+  },
+  {
+   "title": "UGHE Mastercard Foundation Scholarship For Africans 2027 | Fully Funded",
+   "excerpt": "The Mastercard Foundation Scholars Program has partnered with the University of Global Health Equity to offer scholarships for African students. The fully funded UGHE Mastercard Foundation Scholarship covers tuition fees, living stipends, travel costs, accommodation, and the cost of study materials- such as laptop. In this post, we will discuss the details of the Mastercard […]",
+   "link": "https://www.scholarshipregion.com/ughe-mastercard-foundation-scholarship/",
+   "date": "2026-12-07",
+   "source": "Scholarship Region"
+  },
+  {
+   "title": "Toyota Woven Internship in Japan 2027 | Fully Funded",
+   "excerpt": "Woven by Toyota is offering fully funded internship opportunities for students and graduates from all over the world to work at the company’s headquarters in Japan. The Toyota Woven Internship offers living stipends (paid hourly) to selected interns, and will also cover the round-trip flights, visa support, and 3 months’ accommodation. In this post, we […]",
+   "link": "https://www.scholarshipregion.com/toyota-woven-internship-in-japan/",
+   "date": "2026-12-07",
+   "source": "Scholarship Region"
+  },
+  {
+   "title": "Erasmus Mundus Scholarship for International Students 2027 (IMSOGLO) | Fully Funded",
+   "excerpt": "Applications are open for the IMSOGLO Erasmus Mundus Scholarship for the 2027 intake of the International Master of Science in Soils and Global Change. The fully funded scholarship pays €1,400 every month for up to 24 months, worth €33,600, and waives participation costs of up to €18,000. Students from all countries, including Nigeria, can apply […]",
+   "link": "https://www.scholarshipregion.com/imsoglo-erasmus-mundus-scholarship/",
+   "date": "2026-12-07",
+   "source": "Scholarship Region"
+  },
+  {
+   "title": "University of Guelph Entrance Scholarship in Canada (Franco Vaccarino President’s Award) 2027 | Step-by-Step Process",
+   "excerpt": "The University of Guelph Entrance Scholarship provides a $42,500 financial support, a summer research assistantship position, and guaranteed first-choice residence for selected candidates. The scholarship (Franco Vaccarino President’s Award) is the University of Guelph’s prestigious undergraduate entrance award for international students, and a golden opportunity foe these students to study in Can",
+   "link": "https://www.scholarshipregion.com/university-of-guelph-entrance-scholarship/",
+   "date": "2026-12-07",
+   "source": "Scholarship Region"
+  },
+  {
+   "title": "Submit Applications for Annual Activity Grant (Canada)",
+   "excerpt": "The City of Regina’s Social Development Grants aim to support organizations that contribute to the city’s social development objectives. These grants provide financial assistance to initiatives advancing reconciliation, anti-racism, food security, community safety, and more. Application deadlines vary, so interested applicants should consult the relevant application forms for specific dates.",
+   "link": "https://www2.fundsforngos.org/community-development-2/submit-applications-for-annual-activity-grant-canada/",
+   "date": "2026-12-07",
+   "source": "fundsforNGOs"
+  },
+  {
+   "title": "Open Call: Global Undergraduate Exchange Program (Papua New Guinea)",
+   "excerpt": "The Global Undergraduate Exchange Program (Global UGRAD) is a merit-based exchange initiative sponsored by the U.S. Department of State’s Bureau of Educational and Cultural Affairs. It offers students from over 50 countries, including Papua New Guinea, the chance to study non-degree courses for one semester at U.S. colleges and universities. The application deadline for the 2027-2028 academic year",
+   "link": "https://www2.fundsforngos.org/fellowships/open-call-global-undergraduate-exchange-program-papua-new-guinea/",
+   "date": "2026-12-07",
+   "source": "fundsforNGOs"
+  },
+  {
+   "title": "Nominations Open for Royal Society Rosalind Franklin Award and Lecture (United Kingdom)",
+   "excerpt": "The Royal Society Rosalind Franklin Award and Lecture is an annual opportunity aimed at promoting women in science, technology, engineering, and mathematics (STEM). Supported by the Department for Business, Innovation, Science and Trade (BIST), this award provides a significant platform for individuals with a proven track record in STEM to advance initiatives focused on increasing women’s visibili",
+   "link": "https://www2.fundsforngos.org/fellowships/nominations-open-for-royal-society-rosalind-franklin-award-and-lecture-united-kingdom/",
+   "date": "2026-12-07",
+   "source": "fundsforNGOs"
+  },
+  {
+   "title": "Apply for Creativity and Wellbeing for Young People Program (Australia)",
+   "excerpt": "The Creative Industries Funding initiative, managed by the Department of Local Government, Sport and Cultural Industries in Western Australia, provides grants to support the arts, culture, and creative sectors in the region. This funding aims to foster vibrant and sustainable creative industries across Western Australia.",
+   "link": "https://www2.fundsforngos.org/fellowships/creative-industries-funding-in-western-australia/",
+   "date": "2026-12-07",
+   "source": "fundsforNGOs"
+  },
+  {
+   "title": "Call for Applications: Service Area Competition HRSA-27-113 (United States)",
+   "excerpt": "The Fiscal Year 2027 Service Area Competition (SAC) grant, offered by the Health Resources and Services Administration (HRSA), aims to enhance the health of medically underserved communities in the United States by funding comprehensive, preventive, and primary health care services. The application deadline is 30 December 2026, at 11:59 p.m. ET.",
+   "link": "https://www2.fundsforngos.org/fellowships/call-for-applications-service-area-competition-hrsa-27-113-united-states/",
+   "date": "2026-12-07",
+   "source": "fundsforNGOs"
+  },
+  {
+   "title": "Call for Applications: Prevention Global Fund",
+   "excerpt": "The Prevention Global Fund is a grant initiative by Prevention Global, dedicated to supporting innovative research that advances the prevention of child sexual abuse. This fund offers financial backing for projects focusing on youth, families, and technology, aiming to fill knowledge gaps with high-quality science. Eligible applicants should submit proposals by 1 February 2027.",
+   "link": "https://www2.fundsforngos.org/fellowships/call-for-applications-prevention-global-fund/",
+   "date": "2026-12-07",
+   "source": "fundsforNGOs"
+  },
+  {
+   "title": "Young and Talented Spirit of Trevithick Award (United Kingdom)",
+   "excerpt": "The Young and Talented Cornwall Spirit of Trevithick Grant, offered by the Cornwall Community Foundation, supports young individuals passionate about Science, Technology, Engineering, and Mathematics (STEM) in Cornwall and the Isles of Scilly. This opportunity provides up to £2,000 in funding along with mentorship from industry professionals, aiming to foster career development and skill enhanceme",
+   "link": "https://www2.fundsforngos.org/fellowships/young-and-talented-spirit-of-trevithick-award-united-kingdom/",
+   "date": "2026-12-07",
+   "source": "fundsforNGOs"
+  },
+  {
+   "title": "CFAs: Global Undergraduate Exchange Program (Tajikistan)",
+   "excerpt": "The U.S. Embassy in Dushanbe invites applications for the 2027-2028 Global Undergraduate Exchange Program (Global UGRAD). Sponsored by the U.S. Department of State’s Bureau of Educational and Cultural Affairs, this program offers a fully funded scholarship for a one-semester non-degree academic study at a U.S. college or university. The application deadline is 11 January 2027.",
+   "link": "https://www2.fundsforngos.org/fellowships/cfas-global-undergraduate-exchange-program-tajikistan/",
+   "date": "2026-12-07",
+   "source": "fundsforNGOs"
+  },
+  {
+   "title": "Applications Open for SUSI Educator Program (Tunisia)",
+   "excerpt": "The U.S. Embassy in Tunisia is inviting applications for the Summer 2027 Study of the United States Institutes (SUSIs) for Secondary Educators. This program offers Tunisian secondary educators a unique opportunity to deepen their understanding of U.S. history, culture, and institutions through an intensive five-week academic program in the United States. The deadline for applications is 27 Decembe",
+   "link": "https://www2.fundsforngos.org/fellowships/applications-open-for-susi-educator-program-tunisia/",
+   "date": "2026-12-07",
+   "source": "fundsforNGOs"
+  },
+  {
+   "title": "Call for Applications: Study of the U.S. Institute (SUSI) for Scholar in Suriname",
+   "excerpt": "The Study of the U.S. Institutes (SUSIs) Program, offered by the U.S. Mission Suriname, provides intensive academic courses for mid-career secondary educators and scholars. These five-week programs, scheduled for summer 2027, aim to enhance educational curricula with U.S.-focused content. The application deadline is 3 January 2027.",
+   "link": "https://www2.fundsforngos.org/fellowships/call-for-applications-study-of-the-u-s-institute-susi-for-scholar-in-suriname/",
+   "date": "2026-12-07",
+   "source": "fundsforNGOs"
+  },
+  {
+   "title": "Applications Open for AIM-AHEAD SCHARE Training Program – Cohort 2 (United States)",
+   "excerpt": "Applications are open for the second cohort of the AIM-AHEAD SCHARE Training Program, designed to train participants in machine learning (ML) and socially intelligent (SI) applications for population health research. This six-month program targets individuals from academia, industry, and community organizations, providing them with essential skills for interdisciplinary collaboration in health res",
+   "link": "https://www2.fundsforngos.org/fellowships/applications-open-for-aim-ahead-schare-training-program-cohort-2-united-states/",
+   "date": "2026-12-07",
+   "source": "fundsforNGOs"
+  },
+  {
+   "title": "Call for Applications: Mérieux Foundation Small Grants",
+   "excerpt": "The Mérieux Foundation offers a Small Grants program to support initiatives targeting infectious diseases in developing countries, with a focus on maternal and child health. Eligible projects can receive up to 5,000 euros in funding. The program organizes two application sessions annually, with deadlines on 1 March and 1 August.",
+   "link": "https://www2.fundsforngos.org/health-2/call-for-applications-merieux-foundation-small-grants/",
+   "date": "2026-12-07",
+   "source": "fundsforNGOs"
+  },
+  {
+   "title": "Call for EU4Health First Wave Dissemination and Awareness of the 5th European Code Against Cancer",
+   "excerpt": "The European Union Health Programme (EU4H) is seeking proposals for the dissemination and evaluation of the 5th edition of the European Code Against Cancer. This grant aims to increase public awareness and promote healthy lifestyle choices to reduce cancer incidence. The application deadline is 24 February 2027.",
+   "link": "https://www2.fundsforngos.org/fellowships/call-for-eu4health-first-wave-dissemination-and-awareness-of-the-5th-european-code-against-cancer/",
+   "date": "2026-12-07",
+   "source": "fundsforNGOs"
+  },
+  {
+   "title": "Applications Open for Disability Smart Impact Leader Award",
+   "excerpt": "The Business Disability Forum’s Disability Smart Impact Awards 2027 is now accepting entries for the Leader category. This prestigious award recognizes outstanding senior leaders who have implemented significant improvements for disabled people. The deadline for submissions is 3 December 2026, with winners announced in late April 2027 during a ceremony in London and online.",
+   "link": "https://www2.fundsforngos.org/fellowships/applications-open-for-disability-smart-impact-leader-award/",
+   "date": "2026-12-07",
+   "source": "fundsforNGOs"
+  },
+  {
+   "title": "Diversity and Equity Committee Dissertation Research Grant",
+   "excerpt": "The Diversity and Equity Committee (DEC) of the Association for Asian Studies (AAS) is inviting applications for its annual Dissertation Research Grant. This opportunity supports two post-candidacy doctoral students conducting diversity and equity research within Asian Studies. The grant is aimed at projects focusing on topics such as gender, race, disability, and Indigeneity. The application dead",
+   "link": "https://www2.fundsforngos.org/fellowships/diversity-and-equity-committee-dissertation-research-grant/",
+   "date": "2026-12-07",
+   "source": "fundsforNGOs"
+  },
+  {
+   "title": "Call for Applications: Tech Youth International Exchange Program",
+   "excerpt": "Tech Youth 2027, an initiative of the U.S. Department of State administered by Legacy International, invites young leaders to explore technology, innovation, and leadership through an international exchange program. The program facilitates intercultural learning and collaboration for youth from 12 countries. Applications are currently open for the 2027 cohort.",
+   "link": "https://www2.fundsforngos.org/fellowships/call-for-applications-tech-youth-international-exchange-program/",
+   "date": "2026-12-07",
+   "source": "fundsforNGOs"
+  },
+  {
+   "title": "2026-2027 AANSW Cultural Grants Program (Australia)",
+   "excerpt": "The Aboriginal Affairs NSW 2026-2027 Cultural Grants Program seeks to support Aboriginal community organizations and groups throughout New South Wales to celebrate and preserve Aboriginal cultures. This program provides financial assistance to hold significant cultural events and activities. Applications are open until 22 January 2027, 5:00 pm.",
+   "link": "https://www2.fundsforngos.org/fellowships/2026-2027-aansw-cultural-grants-program-australia/",
+   "date": "2026-12-07",
+   "source": "fundsforNGOs"
+  },
+  {
+   "title": "RFPs: Quality Improvement Grant Optimizing Year-Round Vaccination Programs in Independent Community Pharmacies (United States)",
+   "excerpt": "Pfizer, in partnership with the NCPA Innovation Center (NCPA IC), invites proposals for a grant aimed at enhancing vaccination programs in independent community pharmacies. The initiative targets Quality Improvement (QI) projects that innovate and optimize year-round vaccination efforts, particularly for non-seasonal vaccines. The application deadline is 28 January 2027.",
+   "link": "https://www2.fundsforngos.org/fellowships/rfps-quality-improvement-grant-optimizing-year-round-vaccination-programs-in-independent-community-pharmacies-united-states/",
+   "date": "2026-12-07",
+   "source": "fundsforNGOs"
+  },
+  {
+   "title": "Applications Open for Queen Elizabeth Commonwealth Scholarships",
+   "excerpt": "The Queen Elizabeth Commonwealth Scholarships (QECS) offer a unique chance to pursue a two-year master’s degree in a low or middle-income Commonwealth country. Provided by the Commonwealth Scholarship and Fellowship Plan (CSFP), these scholarships aim to foster positive change in communities through cultural exchange and academic collaboration. The deadline for applications is 13 January 2027, 15:",
+   "link": "https://www2.fundsforngos.org/fellowships/applications-open-for-queen-elizabeth-commonwealth-scholarships/",
+   "date": "2026-12-07",
+   "source": "fundsforNGOs"
+  },
+  {
+   "title": "Open Call: NIHCM Foundation Local Media Award for Health Reporting (US)",
+   "excerpt": "The NIHCM Foundation is now accepting applications for the 3rd Annual Local Media Award, which recognizes outstanding local reporting in health care. This award aims to highlight journalism that enhances understanding of health care affordability, accessibility, and quality in the United States. The application deadline is 3 February 2027, at 11:59 PM ET.",
+   "link": "https://www2.fundsforngos.org/fellowships/open-call-nihcm-foundation-local-media-award-for-health-reporting-us/",
+   "date": "2026-12-07",
+   "source": "fundsforNGOs"
+  },
+  {
+   "title": "CFAs: NIHCM Foundation Trade Journalism Award",
+   "excerpt": "The NIHCM Foundation invites applications for the 33rd Annual Trade Journalism Award, recognizing excellence in investigative and medical explanatory trade reporting. This prestigious award aims to enhance the affordability, accessibility, and quality of health care in the United States. Applications close on 3 February 2027.",
+   "link": "https://www2.fundsforngos.org/fellowships/cfas-nihcm-foundation-trade-journalism-award/",
+   "date": "2026-12-07",
+   "source": "fundsforNGOs"
+  },
+  {
+   "title": "Call for Research Proposals: Structural Transformation of Agriculture and Rural Spaces (STARS)",
+   "excerpt": "The Structural Transformation of Agriculture and Rural Spaces (STARS) Fellowship, managed by Cornell University in partnership with the Center for Global Development (CGD) and the World Bank, invites early-career researchers to apply for the 2027 cycle. This fellowship supports policy-oriented research in agriculture and rural development, offering mentorship and professional development opportuni",
+   "link": "https://www2.fundsforngos.org/fellowships/call-for-research-proposals-structural-transformation-of-agriculture-and-rural-spaces-stars/",
+   "date": "2026-12-07",
+   "source": "fundsforNGOs"
+  },
+  {
+   "title": "Apply Now: Healthy Holidays Grants Programme (United Kingdom)",
+   "excerpt": "The Healthy Holidays Grants Program, funded by the Department for Education and managed by Leeds Community Foundation in partnership with Leeds City Council, offers financial support to community organizations. The program aims to provide engaging activities and healthy meals during school holidays for children eligible for Free School Meals. The deadline for applications is 6 January 2027, at 12 ",
+   "link": "https://www2.fundsforngos.org/children-2/apply-now-healthy-holidays-grants-programme-united-kingdom/",
+   "date": "2026-12-07",
+   "source": "fundsforNGOs"
+  },
+  {
+   "title": "Study of the United States Institutes for Secondary School Educators (Lebanon)",
+   "excerpt": "The U.S. Embassy in Beirut invites applications for the 2027 Study of the United States Institutes (SUSI) for Secondary School Educators. This program offers an intensive, five-week academic experience in the U.S. aimed at enhancing participants’ understanding of American history and culture. The application deadline is 11 January 2027, at 11:59 PM Beirut Time.",
+   "link": "https://www2.fundsforngos.org/fellowships/study-of-the-united-states-institutes-for-secondary-school-educators-lebanon/",
+   "date": "2026-12-07",
+   "source": "fundsforNGOs"
+  },
+  {
+   "title": "Open Call: Fully Funded Exchange Programme for Secondary School Educators 2027 (New Zealand)",
+   "excerpt": "The U.S. Embassy to New Zealand is offering a fully-funded exchange programme for experienced secondary school educators focusing on the United States. This program, set for mid-2027, aims to deepen participants’ understanding of U.S. history, politics, and culture. Applications are due by 15 January 2027.",
+   "link": "https://www2.fundsforngos.org/fellowships/open-call-fully-funded-exchange-programme-for-secondary-school-educators-2027-new-zealand/",
+   "date": "2026-12-07",
+   "source": "fundsforNGOs"
+  },
+  {
+   "title": "ICMR ANVESHAN Extramural Grants 2027",
+   "excerpt": "[vc_row type=”in_container” full_screen_row_position=”middle” column_margin=”default” column_direction=”default” column_direction_tablet=”default” column_direction_phone=”default” scene_position=”center” scale_desktop=”0.8″ text_color=”dark” text_align=”left” row_border_radius=”none” row_border_radius_applies=”bg” zindex=”auto” row_position_desktop=”default” row_position_tablet=”inherit” row_posit",
+   "link": "https://andpurpose.world/icmr-anveshan-extramural-grants-2027-2/",
+   "date": "2026-12-07",
+   "source": "&Purpose"
+  },
   {
    "title": "OECD Internship 2027 in France | Paid Internship in Europe",
    "excerpt": "Are you looking for a paid internship in Europe? The OECD Internship 2027 in France is an excellent opportunity for students with diverse backgrounds to pursue internships in an international setting. This internship in France is an initiative of the Organization for Economic Co-operation and Development (OECD) that aims to attract talented and driven students to […]",
@@ -111,6 +405,27 @@
    "link": "https://www.opportunitiescircle.com/global-undergraduate-exchange-program-2027-in-usa-global-ugrad/",
    "date": "2026-12-06",
    "source": "Opportunities Circle"
+  },
+  {
+   "title": "List of Summer Programs in Japan 2027 | Accepting Applications (Fully Funded)",
+   "excerpt": "Looking for international internships? How about gaining international work experience, exploring new research opportunities, and spending summer 2027 in Japan? It’s possible. Today, we’ve curated a list of Summer Programs in Japan 2027 that are currently accepting applications. These internships are offered by leading Japanese universities, research institutes, and global companies, including the",
+   "link": "https://opportunitiesradar.com/list-of-summer-programs-in-japan-2027/",
+   "date": "2026-12-06",
+   "source": "Opportunities Radar"
+  },
+  {
+   "title": "Rockefeller University Summer Fellowship 2027 in USA",
+   "excerpt": "Applications for the Rockefeller University Summer Fellowship 2027 in USA are currently open. This fellowship in USA is an exceptional opportunity for talented and motivated undergraduate students majoring in the life or physical sciences to gain practical research experience working in laboratories. The program is also known as the Chemers Neustein Summer Undergraduate Research Fellowship. […]",
+   "link": "https://www.opportunitiescircle.com/rockefeller-university-summer-fellowship/",
+   "date": "2026-12-06",
+   "source": "Opportunities Circle"
+  },
+  {
+   "title": "Humboldt Residency Programme 2027 in Germany (Fully Funded)",
+   "excerpt": "The Humboldt Residency Programme 2027 offers an exciting opportunity to join an international, interdisciplinary group of professionals for a six-week residency in Germany. Organized by the Alexander von Humboldt Foundation, the programme brings together researchers, artists, writers, journalists, social entrepreneurs, and civil society representatives to collaborate on important global issues, ex",
+   "link": "https://oyaop.com/opportunity/scholarships-and-fellowships/humboldt-residency-programme-2027-in-germany-fully-funded/",
+   "date": "2026-12-06",
+   "source": "Oya Opportunities"
   },
   {
    "title": "Humboldt Residency Program 2027 in Germany (Fully Funded)",
@@ -6567,13 +6882,6 @@
    "source": "Scholars4Dev"
   },
   {
-   "title": "Queen Elizabeth Commonwealth Scholarships",
-   "excerpt": "2027–28 Queen Elizabeth Commonwealth Scholarships are open to citizens of all Commonwealth countries. The fully funded scholarships are towards a two-year Master’s degree at universities in low- and middle-income Commonwealth countries. Cycle 1 runs from 18 November 2026 to 13 January 2027, and cycle 2 from 3 March to 27 April 2027. Read more »",
-   "link": "https://www.scholars4dev.com/queen-elizabeth-commonwealth-scholarships/",
-   "date": "2026-11-13",
-   "source": "Scholars4Dev"
-  },
-  {
    "title": "University of Waikato Vice-Chancellor’s International Excellence Scholarship",
    "excerpt": "2027 University of Waikato Vice-Chancellor’s International Excellence Scholarships are open to new international students. The scholarship gives up to NZ$15,000 towards tuition fees for undergraduate or taught postgraduate study at the University of Waikato in New Zealand. Deadline for February 2027 entry is 30 November 2026. Read more »",
    "link": "https://www.scholars4dev.com/university-of-waikato-international-excellence-scholarship/",
@@ -7099,13 +7407,6 @@
    "source": "Scholars4Dev"
   },
   {
-   "title": "Wells Mountain Initiative Scholars Program for Developing Country Students",
-   "excerpt": "Wells Mountain Initiative Scholarships are open to students from developing countries. The partial scholarships, worth up to US$3,000 a year, are towards a first Bachelor’s degree or diploma in your home country or another developing country. Applications usually run from 1 December to 1 March. Read more »",
-   "link": "https://www.scholars4dev.com/wmf-scholarships-for-developing-country-students/",
-   "date": "2026-11-12",
-   "source": "Scholars4Dev"
-  },
-  {
    "title": "Hubert Humphrey Fellowships in USA for International Students",
    "excerpt": "Hubert Humphrey Fellowships are open to mid-career professionals from 148 eligible countries. The ten-month non-degree fellowships are for graduate study and professional development at US universities in fields such as economic development, public policy and public health. Deadlines vary by country, and nominations close in mid-September each year. Read more »",
    "link": "https://www.scholars4dev.com/hubert-humphrey-fellowships-for-international-students/",
@@ -7543,13 +7844,6 @@
    "title": "Top 25+ Scholarships in Europe for International Students",
    "excerpt": "Do you want to study in Europe in 2027? Know more about the top 25+ scholarships in Europe for international students, from Erasmus Mundus and European government scholarships to university excellence awards. Read more »",
    "link": "https://www.scholars4dev.com/europe-scholarships-international-students/",
-   "date": "2026-11-12",
-   "source": "Scholars4Dev"
-  },
-  {
-   "title": "Top 10+ Scholarships in Australia for International Students",
-   "excerpt": "Do you want to study in Australia in 2027? Know more about the top 10+ scholarships in Australia for international students, from the Australian Government and Australian universities. Read more »",
-   "link": "https://www.scholars4dev.com/australia-scholarships/",
    "date": "2026-11-12",
    "source": "Scholars4Dev"
   },
@@ -16631,34 +16925,6 @@
    "link": "https://www2.fundsforngos.org/innovation/public-health-and-public-policy-research-grant-for-lung-health-united-states/",
    "date": "2026-08-10",
    "source": "fundsforNGOs"
-  },
-  {
-   "title": "Top Technology Policy Fellowships in 2026 for Students, Professionals, and Scholars",
-   "excerpt": "As artificial intelligence, biotechnology, and other emerging technologies reshape everything from national security to civil society, the demand for people who understand both the technical…",
-   "link": "https://www.profellow.com/fellowships/top-technology-policy-fellowships-in-2026-for-students-professionals-and-scholars/",
-   "date": "2026-08-08",
-   "source": "ProFellow"
-  },
-  {
-   "title": "HP LIFE AI for Beginners Online Course",
-   "excerpt": "Are you looking for a free AI course to understand the basics of artificial intelligence? If yes, then the HP LIFE AI for Beginners Online Course is an excellent opportunity for learners worldwide. This free online AI course is ideal for students, graduates, entrepreneurs, professionals, business owners, and anyone interested in learning how artificial intelligence is […]",
-   "link": "https://www.opportunitiescircle.com/hp-life-ai-for-beginners-online-course/",
-   "date": "2026-08-08",
-   "source": "Opportunities Circle"
-  },
-  {
-   "title": "Bourse du Programme IGP(C) de Science Tokyo pour Étrangers",
-   "excerpt": "L’Institut des sciences de Tokyo (anciennement Tokyo Tech) accepte désormais les candidatures pour son programme international de cycle supérieur (IGP(C)) pour l’admission d’avril 2027. La bourse du programme IGP(C) de Science Tokyo s’adresse aux étudiants internationaux souhaitant poursuivre un programme de master, de doctorat ou de doctorat intégré, tous entièrement dispensés en anglais. Vous n’",
-   "link": "https://greatyop.com/bourse-programme-igpc-science-tokyo/",
-   "date": "2026-08-08",
-   "source": "Greatyop"
-  },
-  {
-   "title": "Science Tokyo IGP(C) Scholarship for International Students",
-   "excerpt": "The Institute of Science Tokyo (formerly Tokyo Tech) is now accepting applications for its International Graduate Program (IGP(C)) for April 2027 enrollment. The Science Tokyo IGP(C) Scholarship is for international students who want to pursue a master’s, doctoral, or integrated doctoral education program, all taught entirely in English. You do not need to know Japanese […]",
-   "link": "https://greatyop.com/science-tokyo-igpc-scholarship/",
-   "date": "2026-08-08",
-   "source": "Greatyop"
   }
  ]
 }
