@@ -1,26 +1,306 @@
 {
- "generated": "2026-12-09T18:04:38+00:00",
+ "generated": "2026-12-10T19:49:19+00:00",
  "sources": {
-  "Opportunity Desk": "ok (+18)",
-  "Opportunities for Africans": "ok (+56)",
+  "Opportunity Desk": "ok (+21)",
+  "Opportunities for Africans": "ok (+58)",
   "Scholars4Dev": "ok (+5)",
-  "Opportunities Corners": "ok (+35)",
+  "Opportunities Corners": "ok (+34)",
   "ProFellow": "ok (+58)",
   "Opportunities for Youth": "ok (+17)",
   "After School Africa": "ok (+31)",
-  "Opportunities Feed": "ok (+12)",
-  "Opportunities Radar": "ok (+23)",
+  "Opportunities Feed": "ok (+10)",
+  "Opportunities Radar": "ok (+26)",
   "Opportunities Circle": "ok (+19)",
   "Opportunities Nexus": "ok (+20)",
-  "Oya Opportunities": "ok (+35)",
+  "Oya Opportunities": "ok (+37)",
   "Persmind": "ok (+2)",
   "Mladiinfo": "ok (+116)",
-  "Scholarship Region": "ok (+22)",
+  "Scholarship Region": "failed: JSONDecodeError",
   "Greatyop": "ok (+93)",
-  "fundsforNGOs": "ok (+22)",
-  "&Purpose": "ok (+50)"
+  "fundsforNGOs": "ok (+21)",
+  "&Purpose": "ok (+51)"
  },
  "items": [
+  {
+   "title": "Data & Society New Futures Fellowship 2027 ($10,000 stipend)",
+   "excerpt": "Deadline: January 15, 2027 Applications are open for the Data & Society New Futures Fellowship 2027. Data & Society is seeking up to six (6) part-time Fellows who will advance bold policy ideas through the New Futures Fellowship. During the Fellowship (which is fully remote and expected to run from April 2027 through mid December",
+   "link": "https://opportunitydesk.org/2026/12/10/data-society-new-futures-fellowship-2027/",
+   "date": "2026-12-10",
+   "source": "Opportunity Desk"
+  },
+  {
+   "title": "CJF Indigenous Health Journalism Fellowship 2027 ($100,000 stipend)",
+   "excerpt": "Deadline: January 22, 2027 Applications are open for the CJF Indigenous Health Journalism Fellowship 2027. The CJF Indigenous Health Journalism Fellowship, in partnership with CMA, is aimed at fostering expert reporting on critical health issues affecting Indigenous communities in Canada. Fellows and their national media partners will collaborate to produce impactful stories in one or",
+   "link": "https://opportunitydesk.org/2026/12/10/cjf-indigenous-health-journalism-fellowship-2027/",
+   "date": "2026-12-10",
+   "source": "Opportunity Desk"
+  },
+  {
+   "title": "10 Scholarship Opportunities Currently Open – December 10, 2026",
+   "excerpt": "1. University of Nottingham Developing Solutions Masters Scholarship 2027-2028The University of Nottingham Developing Solutions Masters Scholarship supports international students from Africa, India and selected Commonwealth countries who want to pursue a full-time master’s degree in the United Kingdom and contribute to the development of their home countries. The scholarship covers either 50% or ",
+   "link": "https://opportunitydesk.org/2026/12/10/10-scholarship-opportunities-currently-open-december-10-2026/",
+   "date": "2026-12-10",
+   "source": "Opportunity Desk"
+  },
+  {
+   "title": "Institute for AI Policy and Strategy (IAPS) Congressional AI Fellowship 2027",
+   "excerpt": "Deadline: January 7, 2027 Applications are open for the IAPS Congressional AI Fellowship 2027. The IAPS Congressional AI Fellowship brings together House and Senate staff interested in frontier AI policy for two days of educational briefings, discussion, and a tabletop exercise on key challenges and opportunities as AI capabilities advance. The program requires no prior",
+   "link": "https://opportunitydesk.org/2026/12/10/iaps-congressional-ai-fellowship-2027/",
+   "date": "2026-12-10",
+   "source": "Opportunity Desk"
+  },
+  {
+   "title": "The TWAS-FAPESP Postdoctoral Fellowship Programme 2027 for Developing Countries",
+   "excerpt": "Application Deadline: 01 April 2027 Applications are now open for the 2027 TWAS-FAPESP Postdoctoral Fellowship Programme. The Research Support Foundation of the State of São Paulo (FAPESP) in Brazil and…",
+   "link": "https://www.opportunitiesforafricans.com/the-twas-fapesp-postdoctoral-fellowship-programme-2027-for-developing-countries/",
+   "date": "2026-12-10",
+   "source": "Opportunities for Africans"
+  },
+  {
+   "title": "Youth Empowerment Fellowship Türkiye 2027 (Fully Funded)",
+   "excerpt": "Applications are now open for the Youth Empowerment Fellowship Türkiye 2027, an international youth gathering hosted by Global Youth Network (GYN) and UNU Global Health. The four-day fellowship will take place in Istanbul, Türkiye, from 15 to 18 April 2027, bringing together 120 young leaders, students, professionals, changemakers, and emerging policymakers from around the world. […]",
+   "link": "https://opportunitiescorners.com/yef-turkiye-2027/",
+   "date": "2026-12-10",
+   "source": "Opportunities Corners"
+  },
+  {
+   "title": "AstraZeneca Graduate Programmes 2027: 15+ Graduate Job Opportunities in the UK, Sweden and USA",
+   "excerpt": "AstraZeneca is offering multiple graduate programme opportunities across its global operations, providing graduates with the chance to begin their professional careers in the pharmaceutical, biotechnology, engineering, research, chemistry, bioscience, data science, artificial intelligence, and manufacturing sectors. These graduate opportunities are particularly relevant to individuals interested i",
+   "link": "https://opportunitiesforyouth.org/2026/12/10/astrazeneca-graduate-programmes-2027-15-graduate-job-opportunities-in-the-uk-sweden-and-usa/",
+   "date": "2026-12-10",
+   "source": "Opportunities for Youth"
+  },
+  {
+   "title": "Toyota Woven Internships 2027 in Japan (Tokyo—Paid 3-Month Cohorts, Visa & Relocation Support)",
+   "excerpt": "The Toyota Woven Internship programme is for students and early-career talent curious about how technology can shape the future of mobility on a global scale. You’ll work alongside experienced teams to build human-centric solutions, learning how ideas move from concept to safe, high-quality technologies that will be used by people every day. Application Deadline & … Read more",
+   "link": "https://www.afterschoolafrica.com/40345/toyota/",
+   "date": "2026-12-10",
+   "source": "After School Africa"
+  },
+  {
+   "title": "Green Climate Fund (GCF) Internship Programme 2027 in South Korea ($1,600/Month Stipend, Airfare & Health Insurance)",
+   "excerpt": "Apply for Green Climate Fund (GCF) Careers 2026 in South Korea. International applicants can explore fully paid internships and specialist job opportunities in climate, policy, finance, and development.",
+   "link": "https://www.afterschoolafrica.com/118475/green-climate-fund-internships/",
+   "date": "2026-12-10",
+   "source": "After School Africa"
+  },
+  {
+   "title": "American University in Cairo (AUC) African Graduate Fellowships 2027 in Egypt (Full Tuition, Stipend, Housing & Health Coverage)",
+   "excerpt": "The African Graduate Fellowships are a competitive fellowship programme for bright, highly motivated African students interested in pursuing a master’s degree at AUC. Each year, fellowships are offered to nationals of African countries (not including Egyptians) for full-time study (nine credits or more) in any of the graduate programs offered at AUC. Application Deadline & … Read more",
+   "link": "https://www.afterschoolafrica.com/52180/american-university-in-cairo-auc-african-graduate-fellowships/",
+   "date": "2026-12-10",
+   "source": "After School Africa"
+  },
+  {
+   "title": "Olam Agri Miller Trainee Programme 2026 in Apapa, Lagos (Wheat Milling & Pasta)",
+   "excerpt": "Applications are open for the Olam Graduate Trainee Program for Nigerian Graduates. Apply Below: Application Deadline & Key Dates: 31st December 2026 Tell Me About The Program: The Olam Agri Miller Trainee role is an entry-level, hands-on operations and engineering training position within Olam Agri’s Wheat Milling & Pasta business unit (MATS department) in Apapa, … Read more",
+   "link": "https://www.afterschoolafrica.com/93100/how-to-apply-for-the-2025-olam-graduate-trainee-program-for-nigerian-graduates/",
+   "date": "2026-12-10",
+   "source": "After School Africa"
+  },
+  {
+   "title": "University College Dublin (UCD) Global Excellence Scholarships 2027/28 in Ireland (100% & 50% Tuition Fee Awards)",
+   "excerpt": "University College Dublin (UCD) offers several Global Excellence Scholarships for international students (on non-EU fees) starting their courses in September. Application Deadline & Key Dates: 1 February 2027: Undergraduate applicants from North America 28 February 2027: Undergraduate and graduate taught applicants from the Middle East, Africa, and Pakistan, plus graduate taught applicants from So",
+   "link": "https://www.afterschoolafrica.com/17540/university-college-dublin-scholarship/",
+   "date": "2026-12-10",
+   "source": "After School Africa"
+  },
+  {
+   "title": "UGHE Mastercard Foundation Scholars Program Opens for African Students 2027",
+   "excerpt": "The University of Global Health Equity (UGHE) and the Mastercard Foundation offer the Mastercard Foundation Scholars Program. This partnership aims to provide 500 young African scholars with a fully funded opportunity to pursue master’s degree programmes. Application Deadline: 31 January 2027 @ 5:00 PM CAT Tell Me About The Award: The Mastercard Foundation Scholars Program … Read more",
+   "link": "https://www.afterschoolafrica.com/107658/ughe-mastercard-foundation-scholars-program/",
+   "date": "2026-12-10",
+   "source": "After School Africa"
+  },
+  {
+   "title": "WIPO Young Experts Program (YEP) 2027–2028 in Geneva, Switzerland (CHF 5,000/Month Stipend — 24 Months)",
+   "excerpt": "Applications are currently open for the WIPO Young Experts Program to expand the capabilities of the next generation of global Intellectual Property (IP) leaders. Apply Below: Application Deadline & Key Dates: Application Closing Deadline: 17 December 2026 Selection Process: January – March 2027 Onboarding: April 2027 Programme Start Date: 1 May 2027 (24-month duration) Tell … Read more",
+   "link": "https://www.afterschoolafrica.com/85732/wipo-young-experts-program/",
+   "date": "2026-12-10",
+   "source": "After School Africa"
+  },
+  {
+   "title": "UNDP DAI Academy Offers Four Free Online Courses With Completion Certificates in Digital Transformation and AI",
+   "excerpt": "UNDP’s DAI Academy offers four free self-paced courses on digital government, digital public infrastructure, data and artificial intelligence.",
+   "link": "https://opportunitiesfeed.com/2026/12/10/undp-dai-academy/",
+   "date": "2026-12-10",
+   "source": "Opportunities Feed"
+  },
+  {
+   "title": "University of Illinois Offers Fully Funded French and Italian Graduate Study for Fall 2027",
+   "excerpt": "The University of Illinois Urbana-Champaign describes guaranteed funding for students admitted to French and Italian graduate study, including international students.",
+   "link": "https://opportunitiesfeed.com/2026/12/10/fully-funded-french-and-italian-graduate-study/",
+   "date": "2026-12-10",
+   "source": "Opportunities Feed"
+  },
+  {
+   "title": "McCall MacBain International Fellowships 2027 Offer Up to CAD $30,000 for Study, Travel and Work Experience",
+   "excerpt": "The McCall MacBain Foundation offers eligible Canadian undergraduates up to CAD $30,000 for a year of language learning, academic study and work abroad.",
+   "link": "https://opportunitiesfeed.com/2026/12/10/mccall-macbain-international-fellowships-2027/",
+   "date": "2026-12-10",
+   "source": "Opportunities Feed"
+  },
+  {
+   "title": "NASA Remote Sensing Online Course 2027 with Certification (Enrol Now)",
+   "excerpt": "Are you interested in learning how satellites observe Earth and how satellite data is being utilised to study environmental challenges? Well, NASA has something amazing to offer. Applications are open for the NASA Remote Sensing Online Course 2027. NASA has launched a self-paced “Fundamentals of Remote Sensing” free training course designed for students, professionals, and […]",
+   "link": "https://opportunitiesradar.com/nasa-remote-sensing-online-course-2027/",
+   "date": "2026-12-10",
+   "source": "Opportunities Radar"
+  },
+  {
+   "title": "IsDB Scholarships 2027-2028 for International Students – Fully Funded",
+   "excerpt": "The Islamic Development Bank (IsDB) is pleased to announce the call for applications for its flagship IsDB Scholarships 2027-2028. This fully funded scholarship program supports talented students from IsDB member countries to pursue full-time bachelor’s, master’s, PhD, and postdoctoral studies at leading IsDB partner institutions. The IsDB scholarship aims to support talented students, help them a",
+   "link": "https://opportunitiesradar.com/isdb-scholarships-2027/",
+   "date": "2026-12-10",
+   "source": "Opportunities Radar"
+  },
+  {
+   "title": "GCF Internships 2027 in South Korea (PAID) – Multiple Positions",
+   "excerpt": "Want to gain hands-on experience at one of the leading climate finance organizations in South Korea? An exciting opportunity is now available. Applications are open for the GCF Internships 2027 in South Korea. The Green Climate Fund, a global climate finance organization, is offering multiple internship positions at its headquarters in Songdo, Incheon, South Korea, and is seeking applications […]",
+   "link": "https://opportunitiesradar.com/gcf-internships-2027/",
+   "date": "2026-12-10",
+   "source": "Opportunities Radar"
+  },
+  {
+   "title": "Erasmus Mundus GEOTECH Scholarship 2027 in Europe",
+   "excerpt": "Looking for an opportunity to study in Europe for free? We are here with an amazing fully funded scholarship in Europe. Applications are now open for the Erasmus Mundus GEOTECH Scholarship 2027. This international scholarship offers an excellent opportunity to pursue a Master of Science in Geospatial Technologies at leading European universities. The Erasmus Mundus […]",
+   "link": "https://www.opportunitiescircle.com/erasmus-mundus-geotech-scholarship/",
+   "date": "2026-12-10",
+   "source": "Opportunities Circle"
+  },
+  {
+   "title": "Cambridge Early Career Fellowships 2027",
+   "excerpt": "Applications are now open for the Cambridge Early Career Fellowships 2027. If you are an international student aspiring to build a leading career, then the Cambridge Early Career Fellowships 2027 is an exciting opportunity. This international fellowship will help you develop your career and assist you in doing so. You will have the chance to […]",
+   "link": "https://www.opportunitiescircle.com/cambridge-early-career-fellowships/",
+   "date": "2026-12-10",
+   "source": "Opportunities Circle"
+  },
+  {
+   "title": "AIP Policy Innovation Fellowship 2027–2028 in the USA (Fully Funded)",
+   "excerpt": "AIP Policy Innovation Fellowship 2027–2028 in the USA (Fully Funded) Are you a recent university graduate interested in artificial intelligence, emerging technologies, public policy, and government? The American Innovation Project (AIP) Policy Innovation Fellowship 2027–2028 is an exciting opportunity to gain professional experience at the intersection of technology and policymaking in the United ",
+   "link": "https://oyaop.com/opportunity/scholarships-and-fellowships/aip-policy-innovation-fellowship-2027-2028-in-the-usa-fully-funded/",
+   "date": "2026-12-10",
+   "source": "Oya Opportunities"
+  },
+  {
+   "title": "Joseph P. Kennedy Jr. Foundation Public Policy Fellowship 2027 in the USA (Paid Fellowship)",
+   "excerpt": "Joseph P. Kennedy Jr. Foundation Public Policy Fellowship 2027 in the USA (Paid Fellowship) Are you passionate about public policy, disability rights, social inclusion, and government leadership? The Joseph P. Kennedy Jr. Foundation Public Policy Fellowship 2027 is an excellent opportunity for experienced professionals, disability advocates, and individuals with intellectual and developmental disa",
+   "link": "https://oyaop.com/opportunity/scholarships-and-fellowships/joseph-p-kennedy-jr-foundation-public-policy-fellowship-2027-in-the-usa-paid-fellowship/",
+   "date": "2026-12-10",
+   "source": "Oya Opportunities"
+  },
+  {
+   "title": "AJI Fellowship 2027–2029",
+   "excerpt": "Are you an aspiring journalist interested in politics, public policy, government, and investigative reporting? The Allbritton Journalism Institute (AJI) Fellowship 2027–2029 is an exciting opportunity to develop your journalism career through professional training and hands-on newsroom experience in the United States. The Allbritton Journalism Institute (AJI) is a nonprofit educational organizatio",
+   "link": "https://oyaop.com/opportunity/scholarships-and-fellowships/aji-fellowship-2027-2029/",
+   "date": "2026-12-10",
+   "source": "Oya Opportunities"
+  },
+  {
+   "title": "When Should Two Human Rights NGOs Submit a Joint Grant Proposal?",
+   "excerpt": "The Strategic Advantage of Collaboration: When Two Human Rights NGOs Should Unite on a Grant Proposal When two human rights NGOs consider submitting a joint grant proposal, the decision hinges on a strategic assessment of shared goals, complementary strengths, and the specific requirements of the funding opportunity. A joint submission is most advantageous when a… [Read More]",
+   "link": "https://www2.fundsforngos.org/articles-searching-grants-and-donors/when-should-two-human-rights-ngos-submit-a-joint-grant-proposal/",
+   "date": "2026-12-10",
+   "source": "fundsforNGOs"
+  },
+  {
+   "title": "How Participatory Grants Give Communities a Say in Which Human Rights Projects Get Funded",
+   "excerpt": "The Power Shift: How Community Voices Shape Human Rights Funding For too long, the landscape of human rights funding has been shaped by external decision-makers, often disconnected from the very communities they aim to serve. This traditional model, while well-intentioned, can lead to projects that miss the mark, fail to address nuanced local needs, or… [Read More]",
+   "link": "https://www2.fundsforngos.org/articles-searching-grants-and-donors/how-participatory-grants-give-communities-a-say-in-which-human-rights-projects-get-funded/",
+   "date": "2026-12-10",
+   "source": "fundsforNGOs"
+  },
+  {
+   "title": "Where Indigenous Communities Can Seek Grants to Defend Land Rights",
+   "excerpt": "Indigenous communities worldwide face escalating challenges in defending their ancestral lands and waters from external pressures. These threats can range from large-scale development projects and resource extraction to climate change impacts and historical injustices. Securing funding is a critical step for Indigenous-led organizations and community groups engaged in land rights advocacy, conserv",
+   "link": "https://www2.fundsforngos.org/articles-searching-grants-and-donors/where-indigenous-communities-can-seek-grants-to-defend-land-rights/",
+   "date": "2026-12-10",
+   "source": "fundsforNGOs"
+  },
+  {
+   "title": "7 Grantmakers to Explore for Public Interest Litigation in South Africa",
+   "excerpt": "Navigating the landscape of public interest litigation (PIL) funding in South Africa can be a complex endeavour for non-governmental organisations (NGOs) aiming to drive social change through legal means. Public interest litigation, by its nature, often tackles systemic issues and challenges powerful entities, requiring substantial resources for research, legal expertise, and sustained advocacy. F",
+   "link": "https://www2.fundsforngos.org/articles-searching-grants-and-donors/7-grantmakers-to-explore-for-public-interest-litigation-in-south-africa/",
+   "date": "2026-12-10",
+   "source": "fundsforNGOs"
+  },
+  {
+   "title": "Grants for Refugee-Led Groups Helping Families Secure Identity Documents",
+   "excerpt": "Securing official identity documents is a critical first step for refugee families to access essential services, rebuild their lives, and establish a recognized presence in their new communities. For grassroots, refugee-led organizations dedicated to this vital task, finding the right financial support can be a significant hurdle. This article will explore current grant opportunities specifically…",
+   "link": "https://www2.fundsforngos.org/articles-searching-grants-and-donors/grants-for-refugee-led-groups-helping-families-secure-identity-documents/",
+   "date": "2026-12-10",
+   "source": "fundsforNGOs"
+  },
+  {
+   "title": "6 Places to Find Grants for Community Paralegal Programs in Kenya",
+   "excerpt": "Finding financial support is a critical step for establishing and sustaining community paralegal programs in Kenya. These vital initiatives, which extend legal aid and awareness to underserved populations, often rely on external funding to operate effectively. This article explores six key avenues where grassroots non-governmental organizations (NGOs) in Kenya can seek grants to bolster their… [Re",
+   "link": "https://www2.fundsforngos.org/articles-searching-grants-and-donors/6-places-to-find-grants-for-community-paralegal-programs-in-kenya/",
+   "date": "2026-12-10",
+   "source": "fundsforNGOs"
+  },
+  {
+   "title": "6 Grants to Explore for Press Freedom and Journalist Safety in the Philippines",
+   "excerpt": "Exploring Funding Avenues for Press Freedom and Journalist Safety in the Philippines The Philippines, while a vibrant democracy, faces persistent challenges to press freedom and the safety of its journalists. Independent media outlets and individual reporters often operate in a high-risk environment, requiring robust support systems, capacity building, and security measures. Fortunately, various i",
+   "link": "https://www2.fundsforngos.org/articles-searching-grants-and-donors/6-grants-to-explore-for-press-freedom-and-journalist-safety-in-the-philippines/",
+   "date": "2026-12-10",
+   "source": "fundsforNGOs"
+  },
+  {
+   "title": "6 Grant Proposal Ideas for Expanding Access to Birth Registration in Pakistan",
+   "excerpt": "Expanding access to birth registration in Pakistan is a critical goal for ensuring children’s rights, facilitating their access to essential services, and contributing to national development. Despite progress, a significant number of children remain unregistered, highlighting the need for innovative and targeted interventions. This article outlines six distinct grant proposal ideas, each designed",
+   "link": "https://www2.fundsforngos.org/articles-searching-grants-and-donors/6-grant-proposal-ideas-for-expanding-access-to-birth-registration-in-pakistan/",
+   "date": "2026-12-10",
+   "source": "fundsforNGOs"
+  },
+  {
+   "title": "How Small Grants Can Help Children Obtain Birth Certificates and Claim Their Rights",
+   "excerpt": "Unlocking Futures: The Power of Small Grants for Children’s Birth Registration and Rights The absence of a birth certificate is a silent barrier, preventing millions of children worldwide from accessing fundamental rights and opportunities. For grassroots NGOs working at the community level, small grants can be a crucial lifeline, enabling them to bridge the gap… [Read More]",
+   "link": "https://www2.fundsforngos.org/articles-searching-grants-and-donors/how-small-grants-can-help-children-obtain-birth-certificates-and-claim-their-rights/",
+   "date": "2026-12-10",
+   "source": "fundsforNGOs"
+  },
+  {
+   "title": "Who Funds Human Rights Education in Schools and Communities?",
+   "excerpt": "National Governments: The Bedrock of Human Rights Education Funding National governments, through their education ministries and relevant agencies, are the primary and most consistent funders of human rights education (HRE) in schools and, to a growing extent, in communities. This is not merely a matter of policy but a fundamental obligation rooted in international human… [Read More]",
+   "link": "https://www2.fundsforngos.org/articles-searching-grants-and-donors/who-funds-human-rights-education-in-schools-and-communities/",
+   "date": "2026-12-10",
+   "source": "fundsforNGOs"
+  },
+  {
+   "title": "Finding Digital Rights Grants for Community Groups Working on Privacy and Surveillance",
+   "excerpt": "Navigating the landscape of digital rights funding can be a daunting task for grassroots NGOs, especially when focusing on the critical issues of privacy and surveillance. These issues directly impact the freedoms and safety of communities, making access to financial resources essential for effective advocacy and action. Fortunately, a growing number of funders are recognizing… [Read More]",
+   "link": "https://www2.fundsforngos.org/articles-searching-grants-and-donors/finding-digital-rights-grants-for-community-groups-working-on-privacy-and-surveillance/",
+   "date": "2026-12-10",
+   "source": "fundsforNGOs"
+  },
+  {
+   "title": "How to Use Past Grant Awards to Find Donors for Your Human Rights Project",
+   "excerpt": "Unlock Funding by Examining Previous Grant Successes For grassroots NGOs focused on human rights, finding consistent and supportive funding is a critical challenge. While many organizations might feel overwhelmed by the prospect of donor research, a powerful, often underutilized, strategy lies in examining past grant awards. By looking at who has funded similar work in… [Read More]",
+   "link": "https://www2.fundsforngos.org/articles-searching-grants-and-donors/how-to-use-past-grant-awards-to-find-donors-for-your-human-rights-project/",
+   "date": "2026-12-10",
+   "source": "fundsforNGOs"
+  },
+  {
+   "title": "7 Costs to Include in a Grassroots Human Rights Grant Budget",
+   "excerpt": "Navigating Your Grant Budget: Essential Costs for Grassroots Human Rights Work When seeking funding for your grassroots human rights initiative, a well-structured and comprehensive budget is not just a formality; it’s a critical component of your proposal that demonstrates your understanding of project needs and your ability to manage resources effectively. For organizations working on… [Read More",
+   "link": "https://www2.fundsforngos.org/articles-searching-grants-and-donors/7-costs-to-include-in-a-grassroots-human-rights-grant-budget/",
+   "date": "2026-12-10",
+   "source": "fundsforNGOs"
+  },
+  {
+   "title": "6 Places Independent Media Outlets Can Look for Human Rights Reporting Grants",
+   "excerpt": "Unlocking Support: Funding Avenues for Human Rights Journalism For independent media outlets dedicated to shedding light on human rights abuses, securing funding is often a critical hurdle. Fortunately, a growing number of organizations recognize the vital role of in-depth reporting in holding power accountable. This article explores six key places where independent media can seek… [Read More]",
+   "link": "https://www2.fundsforngos.org/articles-searching-grants-and-donors/6-places-independent-media-outlets-can-look-for-human-rights-reporting-grants/",
+   "date": "2026-12-10",
+   "source": "fundsforNGOs"
+  },
+  {
+   "title": "Mozilla Foundation Fellowship 2027–2028",
+   "excerpt": "[vc_row type=”in_container” full_screen_row_position=”middle” column_margin=”default” column_direction=”default” column_direction_tablet=”default” column_direction_phone=”default” scene_position=”center” scale_desktop=”0.8″ text_color=”dark” text_align=”left” row_border_radius=”none” row_border_radius_applies=”bg” zindex=”auto” row_position_desktop=”default” row_position_tablet=”inherit” row_posit",
+   "link": "https://andpurpose.world/mozilla-foundation-fellowship-2027-2028/",
+   "date": "2026-12-10",
+   "source": "&Purpose"
+  },
   {
    "title": "GLOBE Erasmus Mundus Joint Master 2027–2029: Biodiversity & Conservation Scholarship",
    "excerpt": "Are you passionate about biodiversity and want to learn how to implement conservation and environmental management practices? The 3rd edition of the GLOBE Erasmus Mundus Joint Master will recruit up to 25 well-motivated students from all over the world. Candidates from a range of disciplinary backgrounds are encouraged to apply, as long as they can demonstrate academic excellence and a passion for",
@@ -58,7 +338,7 @@
   },
   {
    "title": "Google Software Engineering Internship 2027 (Paid Tech Internship — How to Apply)",
-   "excerpt": "Applications are open for the Google Software Engineering Internship 2027 Application Deadline & Key Dates: Tell Me About The Program: The Google Software Engineering Internship 2027 gives students in Computer Science or related technical fields hands-on experience building, testing, extending, and scaling software systems and real-world engineering solutions at Google. Interns collaborate on soft",
+   "excerpt": "Applications are open for the Google Software Engineering Internship 2027 Application Deadline & Key Dates: Application Closing Deadline: 30 April 2027 (note: software engineering internship openings at Google often fill on a rolling basis, so applying early is recommended). Duration & Start Window: 10–12 weeks paid internship (with specific regional tracks, such as a 13–17 … Read more",
    "link": "https://www.afterschoolafrica.com/52359/google-software-engineering-internship/",
    "date": "2026-12-09",
    "source": "After School Africa"
@@ -72,14 +352,14 @@
   },
   {
    "title": "Fujian Agriculture and Forestry University (FAFU) 2027 International Graduate Scholarships in China 2027",
-   "excerpt": "For the 2027 academic year, Fujian Agriculture and Forestry University (FAFU), which is renowned for its extensive educational programmes and encouraging environment, is currently accepting applications from international students. FAFU offers a special opportunity to advance your academic career in China. Application Deadline & Key Dates: Tell Me About The Program: Fujian Agriculture and Forestry",
+   "excerpt": "For the 2027 academic year, Fujian Agriculture and Forestry University (FAFU), which is renowned for its extensive educational programmes and encouraging environment, is currently accepting applications from international students. FAFU offers a special opportunity to advance your academic career in China. Application Deadline & Key Dates: FAFU Application System Open Window: 1 January – 30 … Read",
    "link": "https://www.afterschoolafrica.com/92822/fujian-agriculture-and-forestry-university-fully-funded-international-scholarship/",
    "date": "2026-12-09",
    "source": "After School Africa"
   },
   {
    "title": "The White House Internship Program 2027—Apply Now!",
-   "excerpt": "The renowned White House Internship Program, which gives students and recent graduates the chance to work at the highest level of the US government, is now officially accepting applications for 2027. Application Deadline & Key Dates: Tell Me About The Program: The White House Internship Program (Summer 2027) is a full-time, in-person internship in Washington, … Read more",
+   "excerpt": "The renowned White House Internship Program, which gives students and recent graduates the chance to work at the highest level of the US government, is now officially accepting applications for 2027. Application Deadline & Key Dates: Summer 2027 Application Closing Deadline: January 4, 2027 (applications are reviewed on a rolling basis, and recommendation PDFs must … Read more",
    "link": "https://www.afterschoolafrica.com/96448/the-white-house-internship-program/",
    "date": "2026-12-09",
    "source": "After School Africa"
@@ -93,7 +373,7 @@
   },
   {
    "title": "Cambridge MBA 2027 Boustany Foundation MBA Scholarship & Admissions (75% Tuition + Monaco Internship)",
-   "excerpt": "Applications are now open for the 2024 Boustany Foundation Cambridge University MBA Scholarship. Qualified, interested candidates who want to expand their business knowledge can now submit their applications. Suggested: University Of Glasgow African Excellence Full Tuition Scholarships 2024/2025 For African Students Application Deadline & Key Dates: Tell Me About The Program: The Cambridge MBA is ",
+   "excerpt": "Applications are now open for the 2024 Boustany Foundation Cambridge University MBA Scholarship. Qualified, interested candidates who want to expand their business knowledge can now submit their applications. Suggested: University Of Glasgow African Excellence Full Tuition Scholarships 2024/2025 For African Students Application Deadline & Key Dates: Round 3: 4 January 2027 Round 4: 22 March … Read",
    "link": "https://www.afterschoolafrica.com/81956/boustany-foundation-cambridge-university-mba-scholarship/",
    "date": "2026-12-09",
    "source": "After School Africa"
@@ -295,8 +575,50 @@
    "source": "fundsforNGOs"
   },
   {
+   "title": "The University of Pretoria Postdoctoral Research Fellowship 2027 (R360,000 annually)",
+   "excerpt": "Application Deadline: 31 December 2026. Applications are now open for the 2027 University of Pretoria Postdoctoral Research Fellowship. The Institute for International and Comparative Law in Africa (ICLA) in the…",
+   "link": "https://www.opportunitiesforafricans.com/the-university-of-pretoria-postdoctoral-research-fellowship-2027/",
+   "date": "2026-12-09",
+   "source": "Opportunities for Africans"
+  },
+  {
+   "title": "UAE David Sainsbury International MSc Scholarships in Global Plant Health 2027/28",
+   "excerpt": "Apply for the David Sainsbury International MSc Scholarships for the University of East Anglia’s MSc in Global Plant Health. Full scholarships are available for eligible applicants from DAC-listed least-developed, low-income, and lower-middle-income countries, while 50% fee scholarships are open to other applicants.",
+   "link": "https://www.afterschoolafrica.com/119791/david-sainsbury-international-msc-scholarships/",
+   "date": "2026-12-09",
+   "source": "After School Africa"
+  },
+  {
+   "title": "ANSO-CAS-TWAS/UNESCO PhD Scholarship 2027 for Developing Countries",
+   "excerpt": "Apply for the ANSO-CAS-TWAS/UNESCO PhD Scholarship 2027. Up to 40 scholarships are available for nationals of developing countries to pursue PhD studies in China. Deadline: 28 February 2027.",
+   "link": "https://www.afterschoolafrica.com/123884/anso-cas-twas-unesco-phd-scholarship/",
+   "date": "2026-12-09",
+   "source": "After School Africa"
+  },
+  {
+   "title": "Islamic Development Bank (IsDB) Scholarship Programs 2027–2028 (Undergraduate, MSc, PhD & Postdoc — Fully Funded)",
+   "excerpt": "The Islamic Development Bank (IsDB) is pleased to announce calls for scholarship applications for the academic year 2027–2028. Application Deadline & Key Dates: Application Closing Deadline: 31 January 2027 (noted in the application guide) / 8 January 2027 (listed in the quick-facts box—confirm exact track cutoffs on the official IsDB portal and program booklets). Academic … Read more",
+   "link": "https://www.afterschoolafrica.com/94986/isdb-scholarship-programs/",
+   "date": "2026-12-09",
+   "source": "After School Africa"
+  },
+  {
+   "title": "University of Rochester iScholar Summer Research Program 2027 in the USA",
+   "excerpt": "The University of Rochester International Student Summer Research Program is a highly competitive program designed to provide promising undergraduate and master’s students in chemistry from all over the world the opportunity to conduct first-class research at the University of Rochester. The programme is meant for outstanding students at non-US institutions who intend to enter a … Read more",
+   "link": "https://www.afterschoolafrica.com/106153/university-of-rochester-international-student-summer-research-program/",
+   "date": "2026-12-09",
+   "source": "After School Africa"
+  },
+  {
+   "title": "CSIR–St. Petersburg State University Joint Seed Funding Program 2027",
+   "excerpt": "[vc_row type=”in_container” full_screen_row_position=”middle” column_margin=”default” column_direction=”default” column_direction_tablet=”default” column_direction_phone=”default” scene_position=”center” scale_desktop=”0.8″ text_color=”dark” text_align=”left” row_border_radius=”none” row_border_radius_applies=”bg” zindex=”auto” row_position_desktop=”default” row_position_tablet=”inherit” row_posit",
+   "link": "https://andpurpose.world/csir-st-petersburg-state-university-joint-seed-funding-program-2027/",
+   "date": "2026-12-09",
+   "source": "&Purpose"
+  },
+  {
    "title": "Mono Fellowship Program 2027 (6-Month Early-Career Fellowship in Lagos): Now Open",
-   "excerpt": "Mono Fellowship is a six-month programme for early-career talent to build their skills, work on real projects, and learn alongside experienced people at Mono. Application Deadline & Key Dates: Tell Me About The Program: The Mono Fellowship, offered by Mono Technologies Nigeria Limited (an open banking and financial infrastructure company in Africa, part of Flutterwave), … Read more",
+   "excerpt": "Mono Fellowship is a six-month programme for early-career talent to build their skills, work on real projects, and learn alongside experienced people at Mono. Application Deadline & Key Dates: Application Closing Deadline: 30 December 2026 (the page countdown shows roughly ~29 days remaining as of early December 2026; verify exact closing timestamp on the Mono … Read more",
    "link": "https://www.afterschoolafrica.com/124239/mono-fellowship-program/",
    "date": "2026-12-08",
    "source": "After School Africa"
@@ -359,7 +681,7 @@
   },
   {
    "title": "Amsterdam Merit Scholarship 2027–2028 at the University of Amsterdam | Scholarship for International Law Students",
-   "excerpt": "Amsterdam Law School publishes its own instructions for the Amsterdam Merit Scholarship. This faculty-specific award is…",
+   "excerpt": "10 December 2026 update. Amsterdam Law School publishes its own Amsterdam Merit Scholarship criteria for eligible…",
    "link": "https://opportunitiesfeed.com/2026/12/08/amsterdam-merit-scholarship-2027-guide/",
    "date": "2026-12-08",
    "source": "Opportunities Feed"
@@ -622,6 +944,41 @@
    "link": "https://www.scholarshipregion.com/auc-african-graduate-fellowship/",
    "date": "2026-12-08",
    "source": "Scholarship Region"
+  },
+  {
+   "title": "Harvard Berkman Klein Center Fellowship 2027–2028 | Fully Funded Fellowship Offering Up to $75,000 Stipend",
+   "excerpt": "The Berkman Klein Center for Internet & Society at Harvard University is inviting applications for its 2027–2028 Fellowship Program, offering an exciting opportunity for established and emerging academics, researchers, technology professionals, and practitioners interested in shaping the future of artificial intelligence, internet governance, technology policy, and digital society. The fellowship ",
+   "link": "https://opportunitiesforyouth.org/2026/12/08/harvard-berkman-klein-center-fellowship-2027-2028-fully-funded-fellowship-offering-up-to-75000-stipend/",
+   "date": "2026-12-08",
+   "source": "Opportunities for Youth"
+  },
+  {
+   "title": "2027 U.S. Senate Sergeant at Arms Summer Internship Program: Paid 10-Week Internship in Washington, D.C. – $18 Per Hour",
+   "excerpt": "Overview of the 2027 U.S. Senate Sergeant at Arms Summer Internship Program The United States Senate Sergeant at Arms (SAA) is inviting eligible college and technical or trade school students to apply for its 2027 Summer Internship Program, a ten-week paid internship offering students an opportunity to gain firsthand professional experience within the United States […]",
+   "link": "https://opportunitiesforyouth.org/2026/12/08/2027-u-s-senate-sergeant-at-arms-summer-internship-program-paid-10-week-internship-in-washington-d-c-18-per-hour/",
+   "date": "2026-12-08",
+   "source": "Opportunities for Youth"
+  },
+  {
+   "title": "SAA EU Public Affairs and Communication Internship 2027 in Brussels, Belgium – €600 Monthly Allowance",
+   "excerpt": "Are you a Master’s student interested in European public affairs, copyright, artificial intelligence, media policy and the audiovisual industry? The Society of Audiovisual Authors (SAA) is inviting applications for its EU Public Affairs and Communication Internship 2027 in Brussels, Belgium. The five-month internship offers an opportunity to gain practical experience working with a small team […]",
+   "link": "https://opportunitiesforyouth.org/2026/12/08/saa-eu-public-affairs-and-communication-internship-2027-in-brussels-belgium-e600-monthly-allowance/",
+   "date": "2026-12-08",
+   "source": "Opportunities for Youth"
+  },
+  {
+   "title": "Joseph P. Kennedy, Jr. Foundation Public Policy Fellowship 2027 in Washington, DC, USA | Stipend and Relocation Support",
+   "excerpt": "The Joseph P. Kennedy, Jr. Foundation is inviting applications for its 2027 Public Policy Fellowship, a prestigious one-year, full-time professional development opportunity based in Washington, DC, United States. The programme is designed for exemplary professionals, people with disabilities, and family members of individuals with intellectual or developmental disabilities (IDD) who have demonstra",
+   "link": "https://opportunitiesforyouth.org/2026/12/08/joseph-p-kennedy-jr-foundation-public-policy-fellowship-2027-in-washington-dc-usa-stipend-and-relocation-support/",
+   "date": "2026-12-08",
+   "source": "Opportunities for Youth"
+  },
+  {
+   "title": "University of Bonn STIBET Degree Completion Scholarship 2027 for International Students in Germany",
+   "excerpt": "International students pursuing undergraduate or postgraduate degrees at the University of Bonn in Germany have an opportunity to apply for the STIBET Degree Completion Scholarship, a financial support programme designed to help students experiencing financial hardship complete their academic programmes. Funded by the German Academic Exchange Service (DAAD), with resources provided by the Federal ",
+   "link": "https://opportunitiesforyouth.org/2026/12/08/university-of-bonn-stibet-degree-completion-scholarship-2027-for-international-students-in-germany/",
+   "date": "2026-12-08",
+   "source": "Opportunities for Youth"
   },
   {
    "title": "Queen Elizabeth Commonwealth Scholarships",
@@ -1065,6 +1422,55 @@
    "source": "Opportunities for Youth"
   },
   {
+   "title": "UN Economic Commission for Africa (ECA) Senior Fellowship Programme 2026: Prestigious 6–9 Month Fellowship for Experienced African Professionals in Addis Ababa",
+   "excerpt": "The United Nations Economic Commission for Africa (ECA) has announced the Senior Fellowship Programme 2026, an exciting opportunity for distinguished African scholars, academics, researchers, and experienced policy practitioners to contribute their expertise to Africa’s economic and social transformation. The programme seeks highly accomplished professionals with extensive experience, strong acade",
+   "link": "https://opportunitiesforyouth.org/2026/12/07/un-economic-commission-for-africa-eca-senior-fellowship-programme-2026-prestigious-6-9-month-fellowship-for-experienced-african-professionals-in-addis-ababa/",
+   "date": "2026-12-07",
+   "source": "Opportunities for Youth"
+  },
+  {
+   "title": "Girls Who Code Pathways Spring 2027: Apply for a FREE 7-Week Online Coding Programme in Data Science, Artificial Intelligence, Web Development, Cybersecurity and Game Design",
+   "excerpt": "Are you a high school girl or non-binary student interested in technology, computer programming, artificial intelligence, or digital innovation? Would you like to develop valuable computer science skills, explore different areas of technology, and connect with other young people who share similar interests? Here is an exciting opportunity to consider! Girls Who Code Pathways Spring […]",
+   "link": "https://opportunitiesforyouth.org/2026/12/07/girls-who-code-pathways-spring-2027-apply-for-a-free-7-week-online-coding-programme-in-data-science-artificial-intelligence-web-development-cybersecurity-and-game-design/",
+   "date": "2026-12-07",
+   "source": "Opportunities for Youth"
+  },
+  {
+   "title": "Stanford King Center Predoctoral Research Fellowship 2027–2029: Fully Funded Two-Year Research Opportunity in Global Development, USA",
+   "excerpt": "The Stanford King Center on Global Development Predoctoral Research Fellows Program is accepting applications for its 2027–2029 fellowship cycle. Recent graduates interested in academic research, international development, poverty alleviation, and doctoral studies have an opportunity to gain advanced research experience at one of the world’s leading universities.. Based at Stanford University in t",
+   "link": "https://opportunitiesforyouth.org/2026/12/07/stanford-king-center-predoctoral-research-fellowship-2027-2029-fully-funded-two-year-research-opportunity-in-global-development-usa/",
+   "date": "2026-12-07",
+   "source": "Opportunities for Youth"
+  },
+  {
+   "title": "Cambridge Digital Minds Fellowship 2027 in the United Kingdom: Earn £1,000 Weekly, Receive Research Mentorship and Explore the Future of Artificial Intelligence",
+   "excerpt": "The Cambridge Digital Minds Fellowship 2027 is now accepting applications from talented researchers, academics, professionals, and individuals interested in exploring some of the most important questions surrounding artificial intelligence (AI), digital consciousness, AI welfare, ethics, governance, and the future relationship between humans and intelligent machines. Organised by Cambridge Digital",
+   "link": "https://opportunitiesforyouth.org/2026/12/07/cambridge-digital-minds-fellowship-2027-in-the-united-kingdom-earn-1000-weekly-receive-research-mentorship-and-explore-the-future-of-artificial-intelligence/",
+   "date": "2026-12-07",
+   "source": "Opportunities for Youth"
+  },
+  {
+   "title": "University of Galway Government of Ireland PhD Scholarships 2027: Fully Funded Doctoral Scholarships in Ireland with €25,000 Annual Stipend, Full Tuition Fee Waiver and Research Funding",
+   "excerpt": "The University of Galway Government of Ireland Scholarships 2027 offer an exceptional opportunity for outstanding domestic and international graduates to pursue a fully funded PhD in Ireland. Funded through the Research Ireland Empower Programme, this prestigious doctoral funding initiative brings together the University of Galway’s flagship PhD scholarship opportunities, including the Hardiman Ph",
+   "link": "https://opportunitiesforyouth.org/2026/12/07/university-of-galway-government-of-ireland-phd-scholarships-2027-fully-funded-doctoral-scholarships-in-ireland-with-e25000-annual-stipend-full-tuition-fee-waiver-and-research-funding/",
+   "date": "2026-12-07",
+   "source": "Opportunities for Youth"
+  },
+  {
+   "title": "Microsoft Senior Program Manager, Intern Program Innovation 2026: High-Level Career Opportunity in the United States",
+   "excerpt": "Microsoft is inviting experienced professionals to apply for the Senior Program Manager, Intern Program Innovation position in Redmond, Washington, United States. This is an opportunity for an experienced program management professional to contribute to the future of talent development at one of the world’s leading technology companies. The position is part of Microsoft’s Early in […]",
+   "link": "https://opportunitiesforyouth.org/2026/12/07/microsoft-senior-program-manager-intern-program-innovation-2026-high-level-career-opportunity-in-the-united-states/",
+   "date": "2026-12-07",
+   "source": "Opportunities for Youth"
+  },
+  {
+   "title": "University of Chinese Academy of Sciences (UCAS) Scholarships 2027 in China – Fully Funded Master’s and PhD Scholarships for International Students",
+   "excerpt": "International students seeking fully funded postgraduate study opportunities in China can now explore the University of Chinese Academy of Sciences (UCAS) Scholarships 2027. The university is accepting applications for its 2027 Master’s and Doctoral degree programmes, offering qualified international candidates the opportunity to pursue advanced academic training and research in one of China’s maj",
+   "link": "https://opportunitiesforyouth.org/2026/12/07/university-of-chinese-academy-of-sciences-ucas-scholarships-2027-in-china-fully-funded-masters-and-phd-scholarships-for-international-students/",
+   "date": "2026-12-07",
+   "source": "Opportunities for Youth"
+  },
+  {
    "title": "OECD Internship 2027 in France | Paid Internship in Europe",
    "excerpt": "Are you looking for a paid internship in Europe? The OECD Internship 2027 in France is an excellent opportunity for students with diverse backgrounds to pursue internships in an international setting. This internship in France is an initiative of the Organization for Economic Co-operation and Development (OECD) that aims to attract talented and driven students to […]",
    "link": "https://www.opportunitiescircle.com/oecd-internship-in-france/",
@@ -1325,7 +1731,7 @@
   },
   {
    "title": "SCAR INSTANT Fellowship 2027 (US$5,000 Antarctic Research Grant): Application Guide",
-   "excerpt": "We are pleased to announce the SCAR INSTANT Fellowship 2027 for ECRs. SCAR INSTANT will grant four fellowships for the 2027 edition. Application Deadline & Key Dates: Tell Me About The Program: The SCAR INSTANT Fellowship 2027, offered by the Scientific Committee on Antarctic Research (SCAR) under its Instabilities and Thresholds in Antarctica (INSTANT) scientific research … Read more",
+   "excerpt": "We are pleased to announce the SCAR INSTANT Fellowship 2027 for ECRs. SCAR INSTANT will grant four fellowships for the 2027 edition. Application Deadline & Key Dates: Application Closing Deadline: Friday, 15 January 2027 at 23:45 CET (23:45 WAT / West Africa Time; 22:45 UTC). Selection Outcomes Notification: Within 1 month of the application deadline (by … Read more",
    "link": "https://www.afterschoolafrica.com/124244/scar-instant-fellowship/",
    "date": "2026-12-04",
    "source": "After School Africa"
@@ -1360,14 +1766,14 @@
   },
   {
    "title": "Dalhousie University Killam Predoctoral Scholarship 2027 ($42,000 CAD/Year for PhD) in Canada",
-   "excerpt": "Killam Predoctoral Scholarships are awarded competitively to outstanding doctoral students across all disciplines, including the sciences, engineering, humanities, and social sciences. Supported by the Killam Trusts, these scholarships are intended to advance Canada’s future by fostering excellence in graduate education and research. Application Deadline & Key Dates: Tell Me About The Program: The",
+   "excerpt": "Killam Predoctoral Scholarships are awarded competitively to outstanding doctoral students across all disciplines, including the sciences, engineering, humanities, and social sciences. Supported by the Killam Trusts, these scholarships are intended to advance Canada’s future by fostering excellence in graduate education and research. Application Deadline & Key Dates: Round Two: Submissions due 31 ",
    "link": "https://www.afterschoolafrica.com/124236/dalhousie-university-killam-predoctoral-scholarship/",
    "date": "2026-12-04",
    "source": "After School Africa"
   },
   {
    "title": "Dalhousie University Killam Postdoctoral Fellowships 2027 (Up to $60,000 CAD/Year) in Canada",
-   "excerpt": "Killam Postdoctoral Fellowships are awarded competitively to outstanding research trainees across all disciplines, including the sciences, engineering, humanities, and social sciences. Supported by the Killam Trusts, these Fellowships are intended to advance Canada’s future by fostering excellence in postdoctoral research. Application Deadline & Key Dates: Tell Me About The Program: The Killam Pos",
+   "excerpt": "Killam Postdoctoral Fellowships are awarded competitively to outstanding research trainees across all disciplines, including the sciences, engineering, humanities, and social sciences. Supported by the Killam Trusts, these Fellowships are intended to advance Canada’s future by fostering excellence in postdoctoral research. Application Deadline & Key Dates: Application Closing Deadline: Sunday, 20 ",
    "link": "https://www.afterschoolafrica.com/124237/dalhousie-university-killam-postdoctoral-fellowships/",
    "date": "2026-12-04",
    "source": "After School Africa"
@@ -1906,7 +2312,7 @@
   },
   {
    "title": "NNPC Limited / TotalEnergies International Scholarship (TIS) 2027–2028 Masters for Nigerians to Study in France",
-   "excerpt": "The NNPC TotalEnergies International Fully Funded Master’s Degree Scholarship is for young Nigerian scholars looking to study for their master’s degree programs in management science, engineering, and geosciences (oil and gas-related) in universities in France. Application Deadline & Key Dates: Tell Me About The Program: The NNPC Limited / TotalEnergies International Scholarship (TIS) is a … Read ",
+   "excerpt": "The NNPC TotalEnergies International Fully Funded Master’s Degree Scholarship is for young Nigerian scholars looking to study for their master’s degree programs in management science, engineering, and geosciences (oil and gas-related) in universities in France. Application Deadline & Key Dates: Application Closing Deadline: 31 January 2027 Academic Session: 2027/2028 Academic Year Tell Me About Th",
    "link": "https://www.afterschoolafrica.com/92130/totalenergies-international-fully-funded-masters-degree-scholarship/",
    "date": "2026-12-02",
    "source": "After School Africa"
@@ -1969,21 +2375,21 @@
   },
   {
    "title": "TaiwanICDF Higher Education Scholarship 2027 for Undergrads, Masters & PhD International Students",
-   "excerpt": "Taiwan International Cooperation and Development Fund (Taiwan ICDF) offers Higher Education Scholarship Program for international students to study for Undergraduate (4 years), Masters (2 years) and PhD (4 years) Degrees at renowned partner universities in Taiwan 2026 Application Deadline & Key Dates: Tell Me About The Program: The 2027 TaiwanICDF Higher Education Scholarship Program, offered … Re",
+   "excerpt": "Taiwan International Cooperation and Development Fund (Taiwan ICDF) offers Higher Education Scholarship Program for international students to study for Undergraduate (4 years), Masters (2 years) and PhD (4 years) Degrees at renowned partner universities in Taiwan 2026 Application Deadline & Key Dates: Scholarship Application Period: 1 December 2026 – 15 March 2027. University Admission Deadlines: ",
    "link": "https://www.afterschoolafrica.com/92765/taiwanicdf-higher-education-scholarship/",
    "date": "2026-12-02",
    "source": "After School Africa"
   },
   {
    "title": "IWM Digital Humanism Fellowship 2027–2028 in Vienna, Austria (€2,750–€3,400/Month)",
-   "excerpt": "Apply now for the IWM Digital Humanism Fellowship in Austria (Fully Funded) and explore the intersection of digitalisation and society at the IWM in Vienna. Apply Below: Application Deadline & Key Dates: Tell Me About The Program: The Digital Humanism Fellowship 2027–2028, hosted by the Institute for Human Sciences (IWM) in Vienna, Austria (supported by … Read more",
+   "excerpt": "Apply now for the IWM Digital Humanism Fellowship in Austria (Fully Funded) and explore the intersection of digitalisation and society at the IWM in Vienna. Apply Below: Application Deadline & Key Dates: Application Closing Deadline: 14 January 2027 at 23:59 CEST/CET (14 January 2027 at 23:59 WAT / West Africa Time; note that both the … Read more",
    "link": "https://www.afterschoolafrica.com/91152/iwm-digital-humanism-fellowship/",
    "date": "2026-12-02",
    "source": "After School Africa"
   },
   {
    "title": "Harry Frank Guggenheim African Fellow Awards 2027 for Emerging African Scholars ($10,000 Grant + Mentorship)",
-   "excerpt": "Harry Frank Guggenheim African Fellow Awards: The Harry Frank Guggenheim African Fellow Awards (formerly the Harry Frank Guggenheim Young African Scholars) recognize emerging African scholars studying aspects of violence on or directly related to the African continent. Application Deadline & Key Dates: Tell Me About The Program: The 2027–2028 Harry Frank Guggenheim (HFG) African Fellow … Read more",
+   "excerpt": "Harry Frank Guggenheim African Fellow Awards: The Harry Frank Guggenheim African Fellow Awards (formerly the Harry Frank Guggenheim Young African Scholars) recognize emerging African scholars studying aspects of violence on or directly related to the African continent. Application Deadline & Key Dates: Application Window: 15 November 2026 – 15 January 2027 at 11:59 PM ET … Read more",
    "link": "https://www.afterschoolafrica.com/92013/harry-frank-guggenheim-african-fellow-awards/",
    "date": "2026-12-02",
    "source": "After School Africa"
@@ -1997,7 +2403,7 @@
   },
   {
    "title": "University of Nottingham Developing Solutions Masters Scholarship 2027/28 for International Students in the UK",
-   "excerpt": "The Developing Solutions Masters Scholarship offers 50% or 100% tuition fee scholarships to innovative, passionate students who can propose development solutions for their home countries in Africa, South Asia, and selected Commonwealth countries. Application Deadline & Key Dates: Tell Me About The Program: Established in 2001, the Developing Solutions Masters Scholarship at the University of … Rea",
+   "excerpt": "The Developing Solutions Masters Scholarship offers 50% or 100% tuition fee scholarships to innovative, passionate students who can propose development solutions for their home countries in Africa, South Asia, and selected Commonwealth countries. Application Deadline & Key Dates: Scholarship Application Closing Deadline: Wednesday, 14 April 2027 (note: some third-party listings also reference 15 A",
    "link": "https://www.afterschoolafrica.com/100081/developing-solutions-masters-scholarship/",
    "date": "2026-12-02",
    "source": "After School Africa"
@@ -2011,14 +2417,14 @@
   },
   {
    "title": "United Nations University (UNU-IAS) Sustainability Scholarships 2027/2028 (MSc & PhD in Japan) for Developing Countries",
-   "excerpt": "United Nations University Masters and PhD Scholarships in Sustainability Science 2027/2028: The UNU’s Institute for the Advanced Study of Sustainability (UNU-IAS) offers an MSc degree program and a PhD degree program to produce scholars who will become key researchers in the field of sustainability science. Application Deadline & Key Dates: Tell Me About The Program: … Read more",
+   "excerpt": "United Nations University Masters and PhD Scholarships in Sustainability Science 2027/2028: The UNU’s Institute for the Advanced Study of Sustainability (UNU-IAS) offers an MSc degree program and a PhD degree program to produce scholars who will become key researchers in the field of sustainability science. Application Deadline & Key Dates: Application Closing Deadline: 1 February … Read more",
    "link": "https://www.afterschoolafrica.com/79507/united-nations-university-unu-ias-sustainability-scholarships/",
    "date": "2026-12-02",
    "source": "After School Africa"
   },
   {
    "title": "Erasmus University Rotterdam (ISS) Joint Japan/World Bank Graduate Scholarship (JJ/WBGSP) 2027",
-   "excerpt": "The Erasmus University Rotterdam (ISS) Joint Japan/World Bank Graduate Scholarship is for professionals with relevant experience seeking a master’s degree in the development field. The program covers many costs associated with studying abroad. Application Deadline & Key Dates: Tell Me About The Program: The Joint Japan/World Bank Graduate Scholarship Program (JJ/WBGSP) 2027 at Erasmus University …",
+   "excerpt": "The Erasmus University Rotterdam (ISS) Joint Japan/World Bank Graduate Scholarship is for professionals with relevant experience seeking a master’s degree in the development field. The program covers many costs associated with studying abroad. Application Deadline & Key Dates: ISS Academic Admission Deadline (for Scholarship Applicants): Tuesday, 2 March 2027 (must apply for academic admission to ",
    "link": "https://www.afterschoolafrica.com/101166/joint-japan-world-bank-graduate-scholarship/",
    "date": "2026-12-02",
    "source": "After School Africa"
@@ -3474,7 +3880,7 @@
   },
   {
    "title": "Become a Member of the ITU Secretary-General’s Youth Advisory Board​ 2027 (Fully-funded to All Nationalities)",
-   "excerpt": "Become a Member of the ITU Secretary-General’s Youth Advisory Board​ (Fully funded and open to all nationalities). Apply below. Application Deadline & Key Dates: Tell Me About The Program: The ITU Secretary-General’s Youth Advisory Board (YAB) is a global youth leadership and advisory body convened by the International Telecommunication Union (ITU)—the United Nations specialized agency … Read more",
+   "excerpt": "Become a Member of the ITU Secretary-General’s Youth Advisory Board​ (Fully funded and open to all nationalities). Apply below. Application Deadline & Key Dates: Application Closing Deadline: Friday, 15 January 2027 at 23:59 CET (14 January 2027 at 23:59 WAT / 15 January 2027 at 00:59 WAT — confirm exact CET-to-WAT conversion on the portal). … Read more",
    "link": "https://www.afterschoolafrica.com/79255/itu-secretary-generals-youth-advisory-board/",
    "date": "2026-11-27",
    "source": "After School Africa"
@@ -3502,7 +3908,7 @@
   },
   {
    "title": "Camp Rising Sun (CRS) Scholarship 2027 in the USA for Teenagers from All Nationalities",
-   "excerpt": "Camp Rising Sun is a full-scholarship programme in upstate New York where young people practise leadership skills, learn from each other, and build community. You’ll return home with a better understanding of yourself, the world, and how you can make change in your own community. Application Deadline & Key Dates: Tell Me About The Program: … Read more",
+   "excerpt": "Camp Rising Sun is a full-scholarship programme in upstate New York where young people practise leadership skills, learn from each other, and build community. You’ll return home with a better understanding of yourself, the world, and how you can make change in your own community. Application Deadline & Key Dates: 31 December 2026: South Africa, … Read more",
    "link": "https://www.afterschoolafrica.com/87630/camp-rising-sun-crs/",
    "date": "2026-11-27",
    "source": "After School Africa"
@@ -3558,7 +3964,7 @@
   },
   {
    "title": "Nigeria Government TVET Programme: Explore Tuition-Free Skills Training in Solar, ICT, Welding and Fashion",
-   "excerpt": "The Nigeria TVET Programme is a skills-development initiative described by the Federal Ministry of Education as…",
+   "excerpt": "10 December 2026 update. Nigeria’s Federal Ministry of Education publishes skills-training opportunities through its official training…",
    "link": "https://opportunitiesfeed.com/2026/11/27/nigeria-tvet-programme/",
    "date": "2026-11-27",
    "source": "Opportunities Feed"
@@ -4538,7 +4944,7 @@
   },
   {
    "title": "CAS-ANSO Scholarship 2027 (Master’s & PhD) in China: Fully Funded Guide",
-   "excerpt": "ANSO-CAS-TWAS/UNESCO PhD Scholarship 2027 for Developing Countries. Apply below. Application Deadline & Key Dates: Tell Me About The Program: The CAS-ANSO Scholarship (formerly the ANSO Scholarship for Young Talents) is a premier fully funded postgraduate scholarship program launched in 2019 by the Chinese Academy of Sciences (CAS) and the Alliance of International Science Organizations (ANSO). … ",
+   "excerpt": "ANSO-CAS-TWAS/UNESCO PhD Scholarship 2027 for Developing Countries. Apply below. Application Deadline & Key Dates: Application & Referee Closing Deadline: 28 February 2027 (Beijing Time) Program Intake: September 2027 Tell Me About The Program: The CAS-ANSO Scholarship (formerly the ANSO Scholarship for Young Talents) is a premier fully funded postgraduate scholarship program launched in 2019 by …",
    "link": "https://www.afterschoolafrica.com/93798/cas-anso-scholarship/",
    "date": "2026-11-25",
    "source": "After School Africa"
@@ -4615,7 +5021,7 @@
   },
   {
    "title": "ECOWAS WAHO Offers 36 PhD & Master’s Scholarships in Public Health, 2026-2027 (Fully Funded)",
-   "excerpt": "The West African Health Organisation (WAHO), in collaboration with the Association Galien Africa (AGA), is offering 36 public health scholarships covering all training and research costs: 12 PhD and 24 Master’s. They are open to nationals of the 12 ECOWAS Member States under 40. Application Deadline & Key Dates: Tell Me About The Program: The … Read more",
+   "excerpt": "The West African Health Organisation (WAHO), in collaboration with the Association Galien Africa (AGA), is offering 36 public health scholarships covering all training and research costs: 12 PhD and 24 Master’s. They are open to nationals of the 12 ECOWAS Member States under 40. Application Deadline & Key Dates: Application Closing Deadline: 31 December 2026 … Read more",
    "link": "https://www.afterschoolafrica.com/123919/ecowas-waho-phd-masters-scholarships/",
    "date": "2026-11-25",
    "source": "After School Africa"
@@ -4643,7 +5049,7 @@
   },
   {
    "title": "Europubhealth+ Erasmus Mundus Master’s Scholarships 2027–2029: Application Guide",
-   "excerpt": "The Europubhealth+ Erasmus Mundus Master’s Scholarships attract students from diverse fields, including health-related disciplines (medicine, pharmacy, biology, nursing) and social sciences (sociology, economics, psychology, anthropology, geography, law, and political sciences), as well as business administration. Application Deadline & Key Dates: Tell Me About The Program: The Europubhealth+ Euro",
+   "excerpt": "The Europubhealth+ Erasmus Mundus Master’s Scholarships attract students from diverse fields, including health-related disciplines (medicine, pharmacy, biology, nursing) and social sciences (sociology, economics, psychology, anthropology, geography, law, and political sciences), as well as business administration. Application Deadline & Key Dates: Scholarship Application Deadline: 8 January 2027 a",
    "link": "https://www.afterschoolafrica.com/123920/europubhealth-erasmus-mundus-masters-scholarships/",
    "date": "2026-11-25",
    "source": "After School Africa"
@@ -4664,7 +5070,7 @@
   },
   {
    "title": "Nanjing University of Aeronautics and Astronautics (NUAA) International Scholarships in China",
-   "excerpt": "Nanjing University of Aeronautics and Astronautics (NUAA) is offering five scholarships for international students pursuing bachelor’s, master’s, or PhD studies in China in 2027, particularly in the fields of aircraft, intelligent systems, engineering, or business. Application Deadlines & Key Dates: Tell Me About The Program: The Nanjing University of Aeronautics and Astronautics (NUAA) in Nanjing",
+   "excerpt": "Nanjing University of Aeronautics and Astronautics (NUAA) is offering five scholarships for international students pursuing bachelor’s, master’s, or PhD studies in China in 2027, particularly in the fields of aircraft, intelligent systems, engineering, or business. Application Deadlines & Key Dates: Silk Road Scholarship (CSC): 30 April 2027 Chinese Government Scholarship (CSC Type B – University ",
    "link": "https://www.afterschoolafrica.com/123914/nuaa-international-scholarships/",
    "date": "2026-11-25",
    "source": "After School Africa"
@@ -6134,7 +6540,7 @@
   },
   {
    "title": "École Normale Supérieure (ENS) International Selection Scholarship 2027: Fully Funded Masters in France",
-   "excerpt": "École Normale Supérieure (ENS) International Selection Scholarships allow the most promising international students, in Science or Arts & Humanities, to pursue a three-year Master’s Degree at the University. Application Deadline: Tell Me About The Program: The École Normale Supérieure (ENS) International Selection Scholarship 2027 is a highly competitive, fully funded opportunity for outstanding i",
+   "excerpt": "École Normale Supérieure (ENS) International Selection Scholarships allow the most promising international students, in Science or Arts & Humanities, to pursue a three-year Master’s Degree at the University. Application Deadline: 15 December 2026 at 2:00 PM Paris Time (CET) (Application platform opened on 16 October 2026) Tell Me About The Program: The École Normale Supérieure (ENS) … Read more",
    "link": "https://www.afterschoolafrica.com/78691/ens-selection-scholarship/",
    "date": "2026-11-18",
    "source": "After School Africa"
@@ -6183,14 +6589,14 @@
   },
   {
    "title": "NIAS Safe Haven Fellowship Netherlands 2027 for Scholars, Writers, Artists, and Journalists",
-   "excerpt": "The NIAS Safe Haven Fellowship offers temporary relocation and support to scholars, artists, writers, and journalists at risk due to conflict or war, enabling them to safely continue their work in the humanities or social sciences. Apply Below: Application Deadline & Key Dates: Tell Me About The Program: The Safe Haven Fellowship at the Netherlands … Read more",
+   "excerpt": "The NIAS Safe Haven Fellowship offers temporary relocation and support to scholars, artists, writers, and journalists at risk due to conflict or war, enabling them to safely continue their work in the humanities or social sciences. Apply Below: Application Deadline & Key Dates: Application Closing Deadline (First Semester 2027–2028): 14 December 2026 at 12:00 Noon … Read more",
    "link": "https://www.afterschoolafrica.com/92088/nias-safe-haven-fellowship-2025-invites-applications-from-scholars-writers-artists-and-journalists-funded-to-netherlands/",
    "date": "2026-11-18",
    "source": "After School Africa"
   },
   {
    "title": "Zhejiang University (ZJU) Graduate Programs & Scholarships 2027 for International Students in China",
-   "excerpt": "The Zhejiang University (ZJU) Graduate Programs & Scholarships sponsors students who are studying at or applying to study at higher education institutions (HEIs) in Zhejiang Province. Application Deadline & Key Dates: Tell Me About The Program: Zhejiang University (ZJU) in Hangzhou, China, offers comprehensive research-oriented Master’s (2–3 years) and Doctoral (3–4 years) degree programs across …",
+   "excerpt": "The Zhejiang University (ZJU) Graduate Programs & Scholarships sponsors students who are studying at or applying to study at higher education institutions (HEIs) in Zhejiang Province. Application Deadline & Key Dates: General Online Application Window: Open from publication until 28 February 2027 (Certain programs have extended deadlines up to 31 May 2027). Chinese Government Scholarship … Read mo",
    "link": "https://www.afterschoolafrica.com/47893/zhejiang-university-scholarships/",
    "date": "2026-11-18",
    "source": "After School Africa"
@@ -6253,7 +6659,7 @@
   },
   {
    "title": "Deloitte Academy Enterprise Technology & Performance Programme 2026 in Lagos",
-   "excerpt": "The Deloitte Academy’s Enterprise Technology & Performance programme equips prospective young professionals with the foundational knowledge and practical skills required to support organisations in leveraging technology to drive business performance, operational excellence, digital transformation, and sustainable growth. Application Deadline & Key Dates: Tell Me About The Program: The Deloitte Aca",
+   "excerpt": "The Deloitte Academy’s Enterprise Technology & Performance programme equips prospective young professionals with the foundational knowledge and practical skills required to support organisations in leveraging technology to drive business performance, operational excellence, digital transformation, and sustainable growth. Application Deadline & Key Dates: Application Closing Deadline: 27 November 2",
    "link": "https://www.afterschoolafrica.com/55096/deloitte-graduate-programme/",
    "date": "2026-11-18",
    "source": "After School Africa"
@@ -6267,14 +6673,14 @@
   },
   {
    "title": "Sterling Bank Google Career Certification Programme 2026 for Women’s Digital Training",
-   "excerpt": "Sterling, in collaboration with Grow with Google, is helping women gain practical, job-ready skills through globally recognised Google Career Certificates. Application Deadline & Key Dates: Tell Me About The Program: The Sterling Bank Google Career Certification Programme is a high-impact digital skills initiative in collaboration with Google’s Grow with Google initiative. Designed specifically fo",
+   "excerpt": "Sterling, in collaboration with Grow with Google, is helping women gain practical, job-ready skills through globally recognised Google Career Certificates. Application Deadline & Key Dates: Application Closing Deadline: 22 November 2026 (Note: Applicants should ensure submission before the portal closes). Format: Fully online, flexible learning via Coursera. Tell Me About The Program: The Sterling",
    "link": "https://www.afterschoolafrica.com/39884/sterling-bank-google-career-certification-programme/",
    "date": "2026-11-18",
    "source": "After School Africa"
   },
   {
    "title": "International Court of Justice (ICJ) Judicial Fellowship Program 2027/2028",
-   "excerpt": "International Court of Justice (ICJ) Judicial Fellowship Program: The International Court of Justice (ICJ) invites applications for the 2027/2028 Judicial Fellowship Programme. Application Deadline & Key Dates: Tell Me About The Program: The International Court of Justice (ICJ) Judicial Fellowship Programme (formerly known as the University Traineeship Programme), established in 1999, provides rec",
+   "excerpt": "International Court of Justice (ICJ) Judicial Fellowship Program: The International Court of Justice (ICJ) invites applications for the 2027/2028 Judicial Fellowship Programme. Application Deadline & Key Dates: Application Closing Deadline: 5 February 2027 (All university nominations and candidate materials must be fully submitted by this date). Tell Me About The Program: The International Court o",
    "link": "https://www.afterschoolafrica.com/100585/international-court-of-justice-icj-judicial-fellowship-program-2026-2027-the-hague/",
    "date": "2026-11-18",
    "source": "After School Africa"
@@ -6288,14 +6694,14 @@
   },
   {
    "title": "Egbin PowerUp Internship Experience 2027: (January – June)",
-   "excerpt": "The Egbin PowerUp Internship Experience equips students to bridge the gap between theoretical knowledge and practical application, while also enhancing their skills, building their confidence, and sharpening their creativity and problem-solving abilities. Application Deadline & Key Dates: Tell Me About The Program: The Egbin PowerUp Internship Experience (SIWES) is a structured 6-month industrial ",
+   "excerpt": "The Egbin PowerUp Internship Experience equips students to bridge the gap between theoretical knowledge and practical application, while also enhancing their skills, building their confidence, and sharpening their creativity and problem-solving abilities. Application Deadline & Key Dates: Application Closing Deadline: Monday, 30 November 2026 Internship Period: January – June 2027 (6-month industr",
    "link": "https://www.afterschoolafrica.com/107693/egbin-powerup-internship-experience/",
    "date": "2026-11-18",
    "source": "After School Africa"
   },
   {
    "title": "Deloitte Academy Risk, Regulatory & Forensics (RRF) Programme 2026 (Lagos)",
-   "excerpt": "The Deloitte Academy’s Risk, Regulatory & Forensics programme equips prospective young professionals with the foundational knowledge and practical skills required to help organisations identify, assess, manage and respond to business risks, regulatory requirements, financial crime, fraud, misconduct and compliance challenges. Application Deadline & Key Dates: Tell Me About The Program: The Deloitt",
+   "excerpt": "The Deloitte Academy’s Risk, Regulatory & Forensics programme equips prospective young professionals with the foundational knowledge and practical skills required to help organisations identify, assess, manage and respond to business risks, regulatory requirements, financial crime, fraud, misconduct and compliance challenges. Application Deadline & Key Dates: Application Closing Deadline: 27 Novem",
    "link": "https://www.afterschoolafrica.com/61827/deloitte-nigeria-graduate-academy/",
    "date": "2026-11-18",
    "source": "After School Africa"
@@ -8752,7 +9158,7 @@
   },
   {
    "title": "CrossCulture Programme (CCP) Fellowships Germany 2027: Fully Funded in Germany",
-   "excerpt": "The IFA CrossCulture Programme (CCP) Fellowships 2027 are open, offering professionals and volunteers from 40+ countries fully funded placements in Germany or partner countries. Apply Below: Application Deadline: Tell Me About The Program: The CrossCulture Programme (CCP) Fellowship 2027 is an international professional exchange initiative organized by Germany’s Institut für Auslandsbeziehungen (i",
+   "excerpt": "The IFA CrossCulture Programme (CCP) Fellowships 2027 are open, offering professionals and volunteers from 40+ countries fully funded placements in Germany or partner countries. Apply Below: Application Deadline: Application Closing Deadline: 8 December 2026 at 23:59 CET. Selection Interviews: January – April 2027 (conducted online or via German diplomatic missions). Final Selection Notifications:",
    "link": "https://www.afterschoolafrica.com/90162/crossculture-programme-ccp/",
    "date": "2026-11-11",
    "source": "After School Africa"
@@ -9088,14 +9494,14 @@
   },
   {
    "title": "SpaceMed Erasmus Mundus Joint Master Degree 2027: €1,400/Month Scholarship Guide",
-   "excerpt": "SpaceMed Erasmus Mundus Scholarship applications for the 2027 intake are now open, offering €1,400 monthly for 24 months and waiving participation fees. This two-year master’s program focuses on human physiology and medicine in space and extreme environments, conducted across France, Germany, and Slovenia. Application Deadline: Tell Me About The Program: The SpaceMed Erasmus Mundus Joint … Read mo",
+   "excerpt": "SpaceMed Erasmus Mundus Scholarship applications for the 2027 intake are now open, offering €1,400 monthly for 24 months and waiving participation fees. This two-year master’s program focuses on human physiology and medicine in space and extreme environments, conducted across France, Germany, and Slovenia. Application Deadline: 21 January 2027 at 23:59 CET (Application platform opened on … Read mo",
    "link": "https://www.afterschoolafrica.com/123478/spacemed-erasmus-mundus-scholarship/",
    "date": "2026-11-10",
    "source": "After School Africa"
   },
   {
    "title": "Caltech Summer Undergraduate Research Fellowships (SURF) 2027: Fully Funded USA Internship Guide",
-   "excerpt": "The California Institute of Technology (CALTECH) offers a fully funded Summer Undergraduate Research Program (SURF) for global undergraduates. This 10-week internship includes an $8,110 stipend to cover airfare, accommodation, meals, Visa costs, and personal expenses. The post will outline program details, requirements, and an application guide for interested candidates. Application Deadline: Tell",
+   "excerpt": "The California Institute of Technology (CALTECH) offers a fully funded Summer Undergraduate Research Program (SURF) for global undergraduates. This 10-week internship includes an $8,110 stipend to cover airfare, accommodation, meals, Visa costs, and personal expenses. The post will outline program details, requirements, and an application guide for interested candidates. Application Deadline: 22 F",
    "link": "https://www.afterschoolafrica.com/123481/caltech-summer-undergraduate-research-fellowships/",
    "date": "2026-11-10",
    "source": "After School Africa"
@@ -11111,7 +11517,7 @@
   },
   {
    "title": "Federal Government TVET Program 2026 for Nigerians (₦22,500 Monthly)",
-   "excerpt": "Join the Federal Ministry of Education’s TVET Initiative and gain industry-relevant technical and vocational skills. Get fully funded training, monthly stipends, and start-up support for selected trades in high-demand sectors. Read More: Application Deadline: Tell Me About The Program: The Federal Government Technical and Vocational Education and Training (TVET) Program is a national human capital",
+   "excerpt": "Join the Federal Ministry of Education’s TVET Initiative and gain industry-relevant technical and vocational skills. Get fully funded training, monthly stipends, and start-up support for selected trades in high-demand sectors. Read More: OPEC Academy Summer Fellowship Programme (SFP) 2026 for Oil Producing Countries in Vienna, Austria MBA Excellence Scholarship 2026 at Nottingham Trent University ",
    "link": "https://www.afterschoolafrica.com/113624/fg-tvet-initiative-program/",
    "date": "2026-11-04",
    "source": "After School Africa"
@@ -11496,7 +11902,7 @@
   },
   {
    "title": "CaCTüS Internship Program 2027: Fully Funded Summer Research Internship in Germany (Max Planck Institutes)",
-   "excerpt": "The CaCTüS Internship program supports talented students facing challenges in higher education by offering a paid, three-month internship in Tübingen or Stuttgart. Participants gain access to premier scientific institutions, hands-on research experience, and a network within Germany’s top biological and artificial intelligence research hubs. Application Deadline: Tell Me About The Program: The CaC",
+   "excerpt": "The CaCTüS Internship program supports talented students facing challenges in higher education by offering a paid, three-month internship in Tübingen or Stuttgart. Participants gain access to premier scientific institutions, hands-on research experience, and a network within Germany’s top biological and artificial intelligence research hubs. Application Deadline: Open for the 2027 intake (Refer to",
    "link": "https://www.afterschoolafrica.com/123202/cactus-internship-program/",
    "date": "2026-11-03",
    "source": "After School Africa"
@@ -13302,14 +13708,14 @@
   },
   {
    "title": "HIIG Impact AI Fellowship 2027: €5,000 Research Fellowship in Berlin, Germany",
-   "excerpt": "The Impact AI Fellowship 2027 invites you to explore that question through a real case, with applications now open at the Alexander von Humboldt Institute for Internet and Society (HIIG) in Berlin, Germany. Application Deadline: Tell Me About The Program: The HIIG Impact AI Fellowship 2027, hosted by the Alexander von Humboldt Institute for Internet … Read more",
+   "excerpt": "The Impact AI Fellowship 2027 invites you to explore that question through a real case, with applications now open at the Alexander von Humboldt Institute for Internet and Society (HIIG) in Berlin, Germany. Application Deadline: 15 January 2027 (Online info sessions: 10 November 2026 and 17 November 2026) Tell Me About The Program: The HIIG … Read more",
    "link": "https://www.afterschoolafrica.com/123050/hiig-impact-ai-fellowship/",
    "date": "2026-10-27",
    "source": "After School Africa"
   },
   {
    "title": "International Master in Security, Intelligence and Strategic Studies (IMSISS) 2027–2029: Erasmus Mundus Scholarship",
-   "excerpt": "The International Master in Security, Intelligence and Strategic Studies (IMSISS) welcomes applications from students around the world. Application Deadline: Tell Me About The Program: The International Master in Security, Intelligence and Strategic Studies (IMSISS) for the 2027–2029 intake is a prestigious two-year, 120-ECTS Erasmus Mundus Joint Master Degree coordinated by the University of Glas",
+   "excerpt": "The International Master in Security, Intelligence and Strategic Studies (IMSISS) welcomes applications from students around the world. Application Deadline: 7 January 2027 at 13:00 UK time (GMT) (for the 2027–2029 Erasmus Mundus Scholarship and associated admission consideration) Self-funded application deadlines: 8 July 2027 (International/EU) and 24 August 2027 (Home/RUK) Tell Me About The Prog",
    "link": "https://www.afterschoolafrica.com/123053/imsiss/",
    "date": "2026-10-27",
    "source": "After School Africa"
@@ -14744,7 +15150,7 @@
   },
   {
    "title": "Fully Funded MBZUAI Aspire Ph.D. Fellowship Program (Full Visa Sponsorship & Health Insurance)",
-   "excerpt": "The MBZUAI Aspire Ph.D. Fellowship Program offers master’s students and pre-doctoral researchers the opportunity to engage in short-term research projects with MBZUAI faculty. This fellowship is designed to provide valuable research experience, preparing candidates for Ph.D. applications. Application Deadline: Tell Me About The Award: The MBZUAI Aspire Ph.D. Fellowship is a prestigious short-term ",
+   "excerpt": "The MBZUAI Aspire Ph.D. Fellowship Program offers master’s students and pre-doctoral researchers the opportunity to engage in short-term research projects with MBZUAI faculty. This fellowship is designed to provide valuable research experience, preparing candidates for Ph.D. applications. Application Deadline: Applications are open year-round Selection is on a rolling basis Tell Me About The Award",
    "link": "https://www.afterschoolafrica.com/111203/mbzuai-aspire-ph-d-fellowship/",
    "date": "2026-10-14",
    "source": "After School Africa"
@@ -16193,7 +16599,7 @@
   },
   {
    "title": "Czech Government Scholarships 2027/2028 for Developing Countries – Masters and PhD",
-   "excerpt": "The Czech Ministry of Education, Youth and Sport offers scholarships for developing countries. Applications for these scholarships are open to all students from below developing countries and/or countries going through a process of political and economic transition. Application Deadline: 30th September 2026 Eligible Countries: Developing Countries. See list below Also see: To be taken at (country)",
+   "excerpt": "The Czech Ministry of Education, Youth and Sport offers scholarships for developing countries. Applications for these scholarships are open to all students from below developing countries and/or countries going through a process of political and economic transition. Application Deadline: 30th September 2026 Eligible Countries: Developing Countries. See list below Also see: Top 10 Exciting Careers ",
    "link": "https://www.afterschoolafrica.com/86248/czech-government-scholarships/",
    "date": "2026-09-23",
    "source": "After School Africa"
@@ -16606,7 +17012,7 @@
   },
   {
    "title": "Estonia Government Scholarships for International Students, Researchers & Academics",
-   "excerpt": "The Estonian Ministry of Education and Research and Education and Youth Board offer scholarships to foreign nationals. Application Deadlines Tell Me About the Scholarships The Estonian Ministry of Education and Research and the Education and Youth Board offer scholarships for international students, researchers, and academic staff under bilateral agreements. These awards support participation in s",
+   "excerpt": "The Estonian Ministry of Education and Research and Education and Youth Board offer scholarships to foreign nationals. Application Deadlines 2027 application dates not yet announced Tell Me About the Scholarships The Estonian Ministry of Education and Research and the Education and Youth Board offer scholarships for international students, researchers, and academic staff under bilateral agreements",
    "link": "https://www.afterschoolafrica.com/95907/estonia-government-scholarships/",
    "date": "2026-09-16",
    "source": "After School Africa"
@@ -16781,7 +17187,7 @@
   },
   {
    "title": "University of New England (UNE) – Cogninet Australia PhD Scholarship 2027",
-   "excerpt": "The University of New England (UNE) invites applications for a PhD scholarship in the School of Science and Technology, open to both Domestic and International candidates. This joint funding with Cogninet Australia focuses on developing research-based models for data analytics utilising AI and machine learning, specifically in medical and educational data analytics. Application Deadline Tell … Rea",
+   "excerpt": "The University of New England (UNE) invites applications for a PhD scholarship in the School of Science and Technology, open to both Domestic and International candidates. This joint funding with Cogninet Australia focuses on developing research-based models for data analytics utilising AI and machine learning, specifically in medical and educational data analytics. Application Deadline Open … Rea",
    "link": "https://www.afterschoolafrica.com/121260/university-of-new-england-phd-scholarship/",
    "date": "2026-09-11",
    "source": "After School Africa"
@@ -17222,7 +17628,7 @@
   },
   {
    "title": "Free Public Health Courses 2026–2027: Online Training in Health Data, Research and Public Health",
-   "excerpt": "Public health is becoming increasingly data-driven. Professionals working in epidemiology, health research, healthcare, policy and population…",
+   "excerpt": "10 December 2026 update. The Global Health Network provides online learning in global health research. Check…",
    "link": "https://opportunitiesfeed.com/2026/09/02/online-training-2/",
    "date": "2026-09-02",
    "source": "Opportunities Feed"
@@ -17530,7 +17936,7 @@
   },
   {
    "title": "International Students Can Apply for Yale Young Global Scholars Scholarships in 2027",
-   "excerpt": "Do you want to experience the academic and cultural life of Yale University before you graduate from high school? The Yale Young Global Scholars (YYGS) programme is now accepting applications. This is your opportunity to enroll in one of the world’s most prominent and internationally diverse pre-college programs. Application Deadline: Tell Me About the Award: … Read more",
+   "excerpt": "Do you want to experience the academic and cultural life of Yale University before you graduate from high school? The Yale Young Global Scholars (YYGS) programme is now accepting applications. This is your opportunity to enroll in one of the world’s most prominent and internationally diverse pre-college programs. Application Deadline: October 15, 2026 Tell Me … Read more",
    "link": "https://www.afterschoolafrica.com/99871/yale-young-global-scholarships/",
    "date": "2026-08-18",
    "source": "After School Africa"
@@ -17632,41 +18038,6 @@
    "link": "https://andpurpose.world/open-call-innofounder-incubator-course-2026-for-innovative-entrepreneurs-in-denmark/",
    "date": "2026-08-12",
    "source": "&Purpose"
-  },
-  {
-   "title": "Hanns Seidel Foundation Germany Scholarships 2027 for International Students",
-   "excerpt": "The Hanns Seidel Foundation has initiated its 2026 scholarship application cycle, targeting international students, doctoral researchers, and applicants with a focus on journalism. This competitive scholarship emphasises the need for demonstrable academic excellence, social responsibility, and engagement in democratic values. It aims to support those seeking to contribute public value through thei",
-   "link": "https://www.afterschoolafrica.com/118780/hanns-seidel-foundation-scholarships/",
-   "date": "2026-08-11",
-   "source": "After School Africa"
-  },
-  {
-   "title": "MIT Free Online Courses 2027 | Learn From Home",
-   "excerpt": "MIT Free Online Courses 2027 are amazing opportunities for students and learners from all around the world. Massachusetts Institute of Technology is one of the world’s top research universities in Cambridge. MIT plays a critical role in today’s development by means of technology and science. The university has been ranked amongst the top global universities. […]",
-   "link": "https://www.opportunitiescircle.com/mit-free-online-courses/",
-   "date": "2026-08-11",
-   "source": "Opportunities Circle"
-  },
-  {
-   "title": "NSF GRFP 2027 | America’s Most Prestigious Graduate Research Fellowship",
-   "excerpt": "Apply for the NSF GRFP 2027 — America’s most prestigious graduate fellowship since 1952. $37,000 annual stipend plus $16,000 tuition allowance for 3 years over 5 years. Open to US citizens in all STEM fields. Deadlines: October/November 2026 by discipline.",
-   "link": "https://opportunitiesnexus.com/nsf-grfp-2027/",
-   "date": "2026-08-11",
-   "source": "Opportunities Nexus"
-  },
-  {
-   "title": "Gilman Scholarship 2027 | Outstanding US Study Abroad Scholarship Up to $5,000",
-   "excerpt": "Apply for the Gilman Scholarship 2027 — up to $5,000 (plus $4,000 in supplemental awards) for US undergraduate Pell Grant recipients to study or intern abroad. Fall 2026 deadline: October 1, 2026 at 11:59 PM PT. Apply at gilmanscholarship.org.",
-   "link": "https://opportunitiesnexus.com/gilman-scholarship-2027/",
-   "date": "2026-08-11",
-   "source": "Opportunities Nexus"
-  },
-  {
-   "title": "ACLS Digital Justice Seed and Development Grants 2026–27 | Funding for Digital Justice Research",
-   "excerpt": "ACLS Digital Justice Seed and Development Grants 2026–27 | Funding for Digital Justice Research The American Council of Learned Societies (ACLS) has announced applications for the 2026–27 ACLS Digital Justice Seed and Development Grants, a funding opportunity supporting innovative research and projects at the intersection of digital technology, justice, society, and the humanities and social […]",
-   "link": "https://oyaop.com/opportunity/competitions-and-awards/acls-digital-justice-seed-and-development-grants-2026-27-funding-for-digital-justice-research/",
-   "date": "2026-08-11",
-   "source": "Oya Opportunities"
   }
  ]
 }
