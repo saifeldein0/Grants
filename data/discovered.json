@@ -1,26 +1,278 @@
 {
- "generated": "2026-12-11T20:58:27+00:00",
+ "generated": "2026-12-12T19:46:45+00:00",
  "sources": {
-  "Opportunity Desk": "ok (+19)",
-  "Opportunities for Africans": "ok (+61)",
+  "Opportunity Desk": "ok (+21)",
+  "Opportunities for Africans": "ok (+55)",
   "Scholars4Dev": "ok (+5)",
-  "Opportunities Corners": "ok (+34)",
-  "ProFellow": "failed: HTTPError",
-  "Opportunities for Youth": "ok (+39)",
-  "After School Africa": "ok (+29)",
-  "Opportunities Feed": "failed: HTTPError",
-  "Opportunities Radar": "failed: HTTPError",
-  "Opportunities Circle": "failed: HTTPError",
-  "Opportunities Nexus": "failed: URLError",
-  "Oya Opportunities": "ok (+36)",
-  "Persmind": "failed: HTTPError",
+  "Opportunities Corners": "ok (+33)",
+  "ProFellow": "ok (+58)",
+  "Opportunities for Youth": "ok (+4)",
+  "After School Africa": "ok (+20)",
+  "Opportunities Feed": "ok (+38)",
+  "Opportunities Radar": "ok (+26)",
+  "Opportunities Circle": "ok (+20)",
+  "Opportunities Nexus": "ok (+23)",
+  "Oya Opportunities": "failed: TimeoutError",
+  "Persmind": "ok (+2)",
   "Mladiinfo": "ok (+116)",
-  "Scholarship Region": "failed: JSONDecodeError",
-  "Greatyop": "failed: HTTPError",
-  "fundsforNGOs": "ok (+27)",
-  "&Purpose": "failed: URLError"
+  "Scholarship Region": "ok (+26)",
+  "Greatyop": "ok (+93)",
+  "fundsforNGOs": "ok (+8)",
+  "&Purpose": "ok (+49)"
  },
  "items": [
+  {
+   "title": "Stanford AI Governance Lab Policy Fellows Program 2027 (up to $115,000)",
+   "excerpt": "Deadline: December 31, 2026 Applications are open for the Stanford AI Governance Lab Policy Fellows Program 2027. The Policy Fellows will be early members of the team that bridges Stanford Law School and Stanford HAI. The AI Governance Lab focuses on creating the institutional framework for the AI transition. At the Lab, they study how",
+   "link": "https://opportunitydesk.org/2026/12/12/stanford-ai-governance-lab-policy-fellows-program-2027/",
+   "date": "2026-12-12",
+   "source": "Opportunity Desk"
+  },
+  {
+   "title": "United Nations Convention to Combat Desertification (UNCCD) Land Hero 2027-2028 ($1,000 grant)",
+   "excerpt": "Deadline: January 15, 2027 Applications are open for the UNCCD Land Hero 2027-2028. Are you a young person or part of a youth organization working to restore land, build resilience to drought or make land use more sustainable in your community? The United Nations Convention to Combat Desertification (UNCCD) is seeking its third cohort of",
+   "link": "https://opportunitydesk.org/2026/12/12/unccd-land-hero-2027-2028/",
+   "date": "2026-12-12",
+   "source": "Opportunity Desk"
+  },
+  {
+   "title": "FCDO Senior Research Fellowships 2027",
+   "excerpt": "Deadline: January 18, 2027 Applications are open for the FCDO Senior Research Fellowships 2027. On behalf of the Foreign, Commonwealth & Development Office (FCDO), the Global Research and Technology Development (GRTD) Research Commissioning Centre (RCC) invites applicants to submit their applications for two Senior Research Fellowships at the FCDO in the fields of (1) Hybrid",
+   "link": "https://opportunitydesk.org/2026/12/12/fcdo-senior-research-fellowships-2027/",
+   "date": "2026-12-12",
+   "source": "Opportunity Desk"
+  },
+  {
+   "title": "Vienna BioCenter Summer School & the Boehringer Ingelheim Stiftung Talents for Future Program 2027",
+   "excerpt": "Deadline: January 11, 2027 Applications are open for the Vienna BioCenter Summer School & the Boehringer Ingelheim Stiftung Talents for Future Program 2027. The Talents for Future Program exists because they believe the most promising young scientists aren’t always the ones who’ve had every advantage. Scientific potential is distributed broadly – across countries, institutions, and",
+   "link": "https://opportunitydesk.org/2026/12/12/talents-for-future-program-2027/",
+   "date": "2026-12-12",
+   "source": "Opportunity Desk"
+  },
+  {
+   "title": "University of East London Online MSc in Computer Science With Scholarship Opportunities",
+   "excerpt": "The University of East London Online MSc in Computer Science With Scholarship Opportunities is a postgraduate…",
+   "link": "https://opportunitiesfeed.com/2026/12/12/computer-science-msc-uel/",
+   "date": "2026-12-12",
+   "source": "Opportunities Feed"
+  },
+  {
+   "title": "Five Fully Funded Postdoctoral Fellowships in France",
+   "excerpt": "Five funded Postdoctoral Fellowships in France have been announced by the Center for Collective Learning (CCL)…",
+   "link": "https://opportunitiesfeed.com/2026/12/12/toulouse-postdoctoral-fellowships/",
+   "date": "2026-12-12",
+   "source": "Opportunities Feed"
+  },
+  {
+   "title": "Fully Funded ETH Zurich Summer Research Fellowship 2027: CHF 4,000 Stipend",
+   "excerpt": "The ETH Zurich Summer Research Fellowship 2027, officially called the Student Summer Research Fellowship, provides a…",
+   "link": "https://opportunitiesfeed.com/2026/12/12/eth-zurich-research-2027/",
+   "date": "2026-12-12",
+   "source": "Opportunities Feed"
+  },
+  {
+   "title": "United Nations UNHCR Internship Programme 2026: Two Listings and Eight Areas to Watch",
+   "excerpt": "The UNHCR Internship Programme 2026 gives eligible students and recent graduates opportunities to learn through the…",
+   "link": "https://opportunitiesfeed.com/2026/12/12/unhcr-internship-guide-2026/",
+   "date": "2026-12-12",
+   "source": "Opportunities Feed"
+  },
+  {
+   "title": "IAPS Congressional AI Fellowship 2027: Free Two-Day Programme",
+   "excerpt": "The IAPS Congressional AI Fellowship 2027 is a free, two-day educational programme offered by the Institute…",
+   "link": "https://opportunitiesfeed.com/2026/12/12/iaps-ai-fellowship-2027/",
+   "date": "2026-12-12",
+   "source": "Opportunities Feed"
+  },
+  {
+   "title": "Fully Funded MBZUAI Global Research Internship 2027 for Undergraduate and Master’s Students",
+   "excerpt": "Programme overview and opening dates The MBZUAI Global Research Internship 2027 offers students an opportunity to…",
+   "link": "https://opportunitiesfeed.com/2026/12/12/mbzuai-internship-2027/",
+   "date": "2026-12-12",
+   "source": "Opportunities Feed"
+  },
+  {
+   "title": "Essential Grant Writing Skills Programme for African Applicants",
+   "excerpt": "The Essential Grant Writing Skills Programme for African Applicants is a focused online development opportunity from…",
+   "link": "https://opportunitiesfeed.com/2026/12/12/grant-writing-aref-2027/",
+   "date": "2026-12-12",
+   "source": "Opportunities Feed"
+  },
+  {
+   "title": "Fully Funded Youth Empowerment Fellowship Türkiye 2027",
+   "excerpt": "The Youth Empowerment Fellowship Türkiye 2027 is scheduled for 15–18 April 2027 in Istanbul. Global Youth…",
+   "link": "https://opportunitiesfeed.com/2026/12/12/youth-empowerment-fellowship-27/",
+   "date": "2026-12-12",
+   "source": "Opportunities Feed"
+  },
+  {
+   "title": "Harvard University Loeb Fellowship 2027–2028: $57,500 Stipend",
+   "excerpt": "The Harvard Loeb Fellowship 2027–2028 at Harvard University is a professional development opportunity for established practitioners…",
+   "link": "https://opportunitiesfeed.com/2026/12/12/loeb-fellowship-2027/",
+   "date": "2026-12-12",
+   "source": "Opportunities Feed"
+  },
+  {
+   "title": "World Bank: 10 Free Online Courses for Policy Analysts and Researchers",
+   "excerpt": "World Bank free online courses on the Development Data Academy platform provide self-paced learning for people…",
+   "link": "https://opportunitiesfeed.com/2026/12/12/world-bank-free-policy-courses/",
+   "date": "2026-12-12",
+   "source": "Opportunities Feed"
+  },
+  {
+   "title": "World Bank Fully Funded Master’s Scholarships 2027 (JJ/WBGSP) for Developing Country Nationals",
+   "excerpt": "The World Bank Scholarships 2027 timetable for the Joint Japan/World Bank Graduate Scholarship Program (JJ/WBGSP) gives…",
+   "link": "https://opportunitiesfeed.com/2026/12/12/world-bank-jjwbgsp-2027/",
+   "date": "2026-12-12",
+   "source": "Opportunities Feed"
+  },
+  {
+   "title": "University of Oxford Christ Church Junior Research Fellowships 2027–2028",
+   "excerpt": "Christ Church: application checklist Before sending a Christ Church application, confirm that your discipline and doctorate…",
+   "link": "https://opportunitiesfeed.com/2026/12/12/christ-church-jrf-2027/",
+   "date": "2026-12-12",
+   "source": "Opportunities Feed"
+  },
+  {
+   "title": "NSF Scholarships in Science, Technology, Engineering and Mathematics (S-STEM) Programme",
+   "excerpt": "The NSF S-STEM Programme, administered by the US National Science Foundation, supports university and college projects…",
+   "link": "https://opportunitiesfeed.com/2026/12/12/nsf-s-stem-scholarships/",
+   "date": "2026-12-12",
+   "source": "Opportunities Feed"
+  },
+  {
+   "title": "University of Oslo International Summer School 2027: Fully Funded Four-Week Programme",
+   "excerpt": "Summer School funding checklist Check the Summer School scholarship category against costs for your intended course.…",
+   "link": "https://opportunitiesfeed.com/2026/12/12/oslo-summer-school-2027/",
+   "date": "2026-12-12",
+   "source": "Opportunities Feed"
+  },
+  {
+   "title": "Max Planck IMPRS PhD Scholarships 2027: Fully Funded Doctoral Research",
+   "excerpt": "What Max Planck International Research Schools offer Max Planck IMPRS PhD Scholarships 2027 is a guide…",
+   "link": "https://opportunitiesfeed.com/2026/12/12/max-planck-imprs-phd-2027/",
+   "date": "2026-12-12",
+   "source": "Opportunities Feed"
+  },
+  {
+   "title": "Agora Archaeological Conservation Internships 2027: Two Partially Funded Opportunities",
+   "excerpt": "The Agora Archaeological Conservation Internships 2027 offer two placements at the American School of Classical Studies…",
+   "link": "https://opportunitiesfeed.com/2026/12/12/agora-internships-2027/",
+   "date": "2026-12-12",
+   "source": "Opportunities Feed"
+  },
+  {
+   "title": "WCAPS Pipeline Fellowship 2027: Peace and Security Fellowship for Women of Color",
+   "excerpt": "The WCAPS Pipeline Fellowship 2027 offers a structured route into the peace, security and conflict transformation…",
+   "link": "https://opportunitiesfeed.com/2026/12/12/wcaps-pipeline-fellowship-2027/",
+   "date": "2026-12-12",
+   "source": "Opportunities Feed"
+  },
+  {
+   "title": "Amahoro Climate Fellowship 2026: 12-Month Programme for Climate Innovators",
+   "excerpt": "The Amahoro Climate Fellowship 2026 is a newly announced specialist cohort within Amahoro Coalition’s established fellowship…",
+   "link": "https://opportunitiesfeed.com/2026/12/12/amahoro-climate-fellowship-2026/",
+   "date": "2026-12-12",
+   "source": "Opportunities Feed"
+  },
+  {
+   "title": "SparkUp Initiative Fellowship 2027: Fully Supported Fundraising Capacity Development Programme",
+   "excerpt": "The SparkUp Initiative Fellowship 2027 offers two months of no-cost fundraising development and personalised support for…",
+   "link": "https://opportunitiesfeed.com/2026/12/12/sparkup-fellowship-2027/",
+   "date": "2026-12-12",
+   "source": "Opportunities Feed"
+  },
+  {
+   "title": "The Guardian Mid-Career Fellowships 2027: Two-Year Journalism Fellowship",
+   "excerpt": "The Guardian Mid-Career Fellowships 2027 provide two opportunities for experienced journalists from backgrounds underrepresented in the…",
+   "link": "https://opportunitiesfeed.com/2026/12/12/the-guardian-fellowships-2027/",
+   "date": "2026-12-12",
+   "source": "Opportunities Feed"
+  },
+  {
+   "title": "Harvard Bloomberg Visiting Fellows Programme 2027",
+   "excerpt": "The Harvard Bloomberg Visiting Fellows Programme 2027 is a new semester-long exchange for experienced urban practitioners…",
+   "link": "https://opportunitiesfeed.com/2026/12/12/harvard-visiting-fellows-2027/",
+   "date": "2026-12-12",
+   "source": "Opportunities Feed"
+  },
+  {
+   "title": "FCDO Senior Research Fellowships 2027: Two Research Opportunities",
+   "excerpt": "The FCDO Senior Research Fellowships 2027 announcement covers two two-year placements for established academics working in…",
+   "link": "https://opportunitiesfeed.com/2026/12/12/fcdo-research-fellowships-2027/",
+   "date": "2026-12-12",
+   "source": "Opportunities Feed"
+  },
+  {
+   "title": "TechLeaders 2027: Fully Funded Seven-Week Professional Exchange Programme in the USA",
+   "excerpt": "TechLeaders application checklist Read the TechLeaders participation requirements before planning travel. A useful TechLeaders application connects…",
+   "link": "https://opportunitiesfeed.com/2026/12/12/techleaders-exchange-2027/",
+   "date": "2026-12-12",
+   "source": "Opportunities Feed"
+  },
+  {
+   "title": "Fully Funded Constellation Astra Fellowship 2027: $8,400 Monthly Stipend and AI Safety Research",
+   "excerpt": "Astra Fellowship: expression of interest checklist Before submitting an Astra Fellowship expression of interest, check whether…",
+   "link": "https://opportunitiesfeed.com/2026/12/12/astra-fellowship-2027/",
+   "date": "2026-12-12",
+   "source": "Opportunities Feed"
+  },
+  {
+   "title": "White House Summer Internship Programme 2027",
+   "excerpt": "The White House Summer Internship Programme 2027 opened on 7 December 2026 and the published deadline…",
+   "link": "https://opportunitiesfeed.com/2026/12/12/white-house-internship-2027/",
+   "date": "2026-12-12",
+   "source": "Opportunities Feed"
+  },
+  {
+   "title": "White House Summer Internship 2027 in United States",
+   "excerpt": "The White House is pleased to announce the call for applications for its flagship “White House Summer Internship 2027.” The internship is a public service leadership program for US citizens currently enrolled in undergraduate or graduate programs or who completed their degree within the two years before the internship begins. The program offers students practical […]",
+   "link": "https://opportunitiesradar.com/white-house-summer-internship-2027/",
+   "date": "2026-12-12",
+   "source": "Opportunities Radar"
+  },
+  {
+   "title": "Youth Diplomacy Convention 2027 in Brussels, Belgium (Fully Funded)",
+   "excerpt": "Brussels is hosting an international conference! Applications are open for the Youth Diplomacy Convention 2027. Hosted by the Global Peace and Sustainability (OPGS), the program invites young leaders of all nationalities and professional and academic backgrounds to participate in four days of diplomatic discussions, workshops, leadership activities, and cultural exchange. The YDC will take place f",
+   "link": "https://opportunitiesradar.com/youth-diplomacy-convention-2027/",
+   "date": "2026-12-12",
+   "source": "Opportunities Radar"
+  },
+  {
+   "title": "Woods Hole Summer Fellowship 2027 in USA (Fully Funded)",
+   "excerpt": "Call for applications for the Woods Hole Summer Fellowship 2027 in the United States. The Woods Hole Oceanographic Institution (WHOI) offers a fully funded fellowship for undergraduate students to gain hands-on research experience in ocean science, oceanographic engineering, marine biology, and related fields. The WHOI Summer Student Fellowship lasts 10-12 weeks and will be held […]",
+   "link": "https://opportunitiesradar.com/woods-hole-summer-fellowship-2027/",
+   "date": "2026-12-12",
+   "source": "Opportunities Radar"
+  },
+  {
+   "title": "Erasmus Mundus IMSOGLO Scholarship 2027 | Fully Funded",
+   "excerpt": "Looking for an opportunity to pursue your master’s in Europe for free? Opportunities Circle is here to fulfill your dream. Applications are open for the Erasmus Mundus IMSOGLO Scholarship 2027 in Europe. IMSOGLO stands for International Master in Soils and Global Change (IMSOGLO), and this Erasmus Mundus scholarship is an amazing opportunity for those students […]",
+   "link": "https://www.opportunitiescircle.com/erasmus-mundus-imsoglo-scholarship/",
+   "date": "2026-12-12",
+   "source": "Opportunities Circle"
+  },
+  {
+   "title": "TechLeaders Exchange Program 2027 in USA | Fully Funded",
+   "excerpt": "Applications are now open for the TechLeaders Exchange Program 2027 in USA. If you are a young professional working in a critical emerging technology sector and want to gain international experience, then apply for the TechLeaders Exchange Program. The U.S. Department of State offers this excellent opportunity to professionals aged 25–40 from 16 eligible countries, […]",
+   "link": "https://www.opportunitiescircle.com/techleaders-exchange-program/",
+   "date": "2026-12-12",
+   "source": "Opportunities Circle"
+  },
+  {
+   "title": "SWUFE Chinese Government Scholarship 2027 | Fully Funded",
+   "excerpt": "Applications are open for the SWUFE Chinese Government Scholarship 2027, a fully funded CSC Type B scholarship for international Master’s and PhD students at Southwestern University of Finance and Economics in Chengdu, China. Scholars pay no tuition, live in university accommodation, get comprehensive medical insurance and receive a monthly living allowance. Nigerians and all non-Chinese […]",
+   "link": "https://www.scholarshipregion.com/study-in-china-2023-chinese-government-swufe-scholarship-for-international-students/",
+   "date": "2026-12-12",
+   "source": "Scholarship Region"
+  },
+  {
+   "title": "ECNU Chinese Government Scholarship 2027 for International Students | How To Apply",
+   "excerpt": "Applications are open for the ECNU Chinese Government Scholarship 2027, a fully funded CSC Type B scholarship for international Master’s and PhD students at East China Normal University in Shanghai. Scholars study tuition-free, live in university accommodation and receive a monthly stipend of ¥3,000 ($448) for Master’s or ¥3,500 ($523) for PhD, plus medical insurance. […]",
+   "link": "https://www.scholarshipregion.com/east-china-normal-university-scholarship/",
+   "date": "2026-12-12",
+   "source": "Scholarship Region"
+  },
   {
    "title": "Institute for International and Comparative Law in Africa (ICLA) Postdoctoral Research Fellowship 2027",
    "excerpt": "Deadline: December 31, 2026 Applications are open for the Institute for International and Comparative Law in Africa (ICLA) Postdoctoral Research Fellowship 2027. The Institute for International and Comparative Law in Africa (ICLA) in the Faculty of Law at the University of Pretoria invites applications from suitably qualified candidates for a postdoctoral research fellowship under the",
@@ -314,6 +566,104 @@
    "link": "https://www2.fundsforngos.org/fellowships/call-for-applications-tasmanias-library-and-archives-research-fellowships-australia/",
    "date": "2026-12-11",
    "source": "fundsforNGOs"
+  },
+  {
+   "title": "Girls Who Code Pathways Spring 2027 Programme",
+   "excerpt": "Girls Who Code Pathways. Girls Who Code Pathways offers free virtual computer science learning for high…",
+   "link": "https://opportunitiesfeed.com/2026/12/11/girls-who-code-pathways-spring-2027-programme/",
+   "date": "2026-12-11",
+   "source": "Opportunities Feed"
+  },
+  {
+   "title": "United Nations OCHA AI Internship: No Prior Professional Experience Required",
+   "excerpt": "UN OCHA AI internship. The UN Office for the Coordination of Humanitarian Affairs lists an artificial…",
+   "link": "https://opportunitiesfeed.com/2026/12/11/united-nations-ocha-ai-internship-no-prior-professional-experience-required/",
+   "date": "2026-12-11",
+   "source": "Opportunities Feed"
+  },
+  {
+   "title": "Yale, MIT, Wharton and Harvard Online Business and Finance Courses: Free Access Options",
+   "excerpt": "online business and finance courses. Yale, MIT, Wharton and Harvard publish online business and finance learning…",
+   "link": "https://opportunitiesfeed.com/2026/12/11/yale-mit-wharton-and-harvard-online-business-and-finance-courses-free-access-options/",
+   "date": "2026-12-11",
+   "source": "Opportunities Feed"
+  },
+  {
+   "title": "CDC Steven M. Teutsch Prevention Effectiveness Fellowship 2027: Two Years of Research and Mentorship",
+   "excerpt": "CDC Prevention Effectiveness Fellowship. CDC’s Steven M. Teutsch Prevention Effectiveness Fellowship is a two-year programme in…",
+   "link": "https://opportunitiesfeed.com/2026/12/11/cdc-steven-m-teutsch-prevention-effectiveness-fellowship-2027-two-years-of-research-and-mentorship/",
+   "date": "2026-12-11",
+   "source": "Opportunities Feed"
+  },
+  {
+   "title": "CodePath Spring 2027 Courses: AI Engineering, Cybersecurity and Web Development",
+   "excerpt": "CodePath Spring 2027 courses. CodePath offers free virtual technology courses, including tracks in AI engineering, cybersecurity…",
+   "link": "https://opportunitiesfeed.com/2026/12/11/codepath-spring-2027-courses-ai-engineering-cybersecurity-and-web-development/",
+   "date": "2026-12-11",
+   "source": "Opportunities Feed"
+  },
+  {
+   "title": "KFUPM Fully Funded PhD and Direct PhD Scholarships 2027: Admission Routes Explained",
+   "excerpt": "KFUPM doctoral scholarships. King Fahd University of Petroleum and Minerals describes doctoral admission routes for candidates…",
+   "link": "https://opportunitiesfeed.com/2026/12/11/kfupm-fully-funded-phd-and-direct-phd-scholarships-2027-admission-routes-explained/",
+   "date": "2026-12-11",
+   "source": "Opportunities Feed"
+  },
+  {
+   "title": "University of Oslo Summer Program 2027 | Fully Funded",
+   "excerpt": "Today on Opportunities Radar, we’re bringing you another exciting international summer program from one of Europe’s leading institutions that you shouldn’t miss. Applications are now open for the University of Oslo Summer Program 2027. The summer school offers international students a range of bachelor’s, master’s, and Norwegian language courses. Summer school offers the opportunity to […]",
+   "link": "https://opportunitiesradar.com/university-of-oslo-summer-program-2027/",
+   "date": "2026-12-11",
+   "source": "Opportunities Radar"
+  },
+  {
+   "title": "Youth Empowerment Fellowship Türkiye 2027 (YEF) – Fully Funded",
+   "excerpt": "Young leaders seeking short-term international opportunities, do you want to have an immersive experience in Istanbul through a fully funded fellowship? Here’s an exciting opportunity you shouldn’t skip. Applications are open for the Youth Empowerment Fellowship Türkiye 2027, a short-term fellowship program jointly organized by the United Nations University Institute for Global Health (UNU IIGH) [",
+   "link": "https://opportunitiesradar.com/youth-empowerment-fellowship-turkiye-2027/",
+   "date": "2026-12-11",
+   "source": "Opportunities Radar"
+  },
+  {
+   "title": "RUDN Open Olympiad Scholarship 2027 in Russia",
+   "excerpt": "If you want to study in Russia, the RUDN Open Olympiad Scholarship 2027 is an excellent opportunity for international students interested in pursuing higher education abroad. The RUDN Open Olympiad offers students from different countries a chance to demonstrate their academic abilities and secure admission to one of Russia’s leading universities. This international scholarship in […]",
+   "link": "https://www.opportunitiescircle.com/rudn-open-olympiad-scholarship-in-russia/",
+   "date": "2026-12-11",
+   "source": "Opportunities Circle"
+  },
+  {
+   "title": "2026/27 Abdulkabir Aliu Foundation Scholarship | Step-by-Step Process",
+   "excerpt": "The Abdulkabir Aliu Foundation Scholarship offers full scholarship opportunities for undergraduate and postgraduate students to study in Nigeria and abroad. The AAF Scholarship 2026 includes a ₦350,000 annual award for students who have been admitted to the eligible federal universities in Nigeria, the Nigerian Law School and and full coverage of the tuition and living […]",
+   "link": "https://www.scholarshipregion.com/abdulkabir-aliu-foundation-scholarship/",
+   "date": "2026-12-11",
+   "source": "Scholarship Region"
+  },
+  {
+   "title": "Erasmus Mundus Groundwater Masters Scholarship 2027 (€1,400 Monthly) | How To Apply",
+   "excerpt": "Applications are open for the Erasmus Mundus Groundwater Masters Scholarship 2027 (GroundwatCh), a fully funded two-year master’s in Groundwater and Global Change offered in Portugal, the Netherlands and Germany. Winners pay no tuition and receive a monthly allowance of €1,400 for 24 months, plus full insurance cover. The scholarship is open to Nigerians and applicants […]",
+   "link": "https://www.scholarshipregion.com/groundwatch-erasmus-mundus-scholarship/",
+   "date": "2026-12-11",
+   "source": "Scholarship Region"
+  },
+  {
+   "title": "FIPDes Erasmus Mundus Scholarship 2027 for International Students | Step-by-Step",
+   "excerpt": "Applications are open for the FIPDes Erasmus Mundus Scholarship 2027, a fully funded two-year master’s in Food Innovation and Product Design across France, Italy, Sweden, Ireland and Ghana. Each scholarship pays up to €20,000 in tuition and participation costs, plus €1,400 a month for 24 months, a total of up to €53,600. Nigerians and applicants […]",
+   "link": "https://www.scholarshipregion.com/fipdes-erasmus-mundus-scholarship/",
+   "date": "2026-12-11",
+   "source": "Scholarship Region"
+  },
+  {
+   "title": "IMSISS Erasmus Mundus Scholarship 2027 for International Students | How To Apply",
+   "excerpt": "Applications are open for the IMSISS Erasmus Mundus Scholarship 2027, a fully funded two-year master’s in Security, Intelligence and Strategic Studies led by the University of Glasgow. Scholars study in the UK, Ireland or Italy, and the Czech Republic or Serbia, with full tuition, insurance, travel support and a monthly allowance covered. Nigerians and students […]",
+   "link": "https://www.scholarshipregion.com/imsiss-erasmus-mundus-scholarship/",
+   "date": "2026-12-11",
+   "source": "Scholarship Region"
+  },
+  {
+   "title": "2027 Stipendium Hungaricum Scholarships for International Students | Fully Funded",
+   "excerpt": "Applications for the 2027/28 Stipendium Hungaricum Scholarships are now open for international students. The Government of Hungary Scholarships cover tuition, accommodation, monthly stipends, and healthcare costs of international students admitted to study Bachelor’s, Master’s and Doctoral degrees in the country. We will provide you with more information about the scholarship opportunity in this p",
+   "link": "https://www.scholarshipregion.com/stipendium-hungaricum-scholarship/",
+   "date": "2026-12-11",
+   "source": "Scholarship Region"
   },
   {
    "title": "Data & Society New Futures Fellowship 2027 ($10,000 stipend)",
@@ -713,6 +1063,48 @@
    "link": "https://opportunitiesforyouth.org/2026/12/10/university-of-toronto-canadian-urban-leaders-programme-2027-28-applications-now-open-for-government-and-public-service-leaders-worldwide/",
    "date": "2026-12-10",
    "source": "Opportunities for Youth"
+  },
+  {
+   "title": "University of Dublin Global Excellence Scholarships 2027 | Step-by-Step Process",
+   "excerpt": "Applications are open for the University of Dublin Global Excellence Scholarships 2027, offered by Trinity College Dublin, Ireland’s top-ranked university, to international students starting a taught master’s programme in 2027/28. Each scholarship is a one-time tuition fee reduction of €2,000 to €5,000, depending on your region. Nigerians and other non-EU students who hold an offer […]",
+   "link": "https://www.scholarshipregion.com/university-of-dublin-global-excellence-scholarships/",
+   "date": "2026-12-10",
+   "source": "Scholarship Region"
+  },
+  {
+   "title": "MBZUAI Masters and PhD Scholarships in UAE 2027 | Fully Funded",
+   "excerpt": "The Department of Biology and Life Sciences offers fully funded Master’s and PhD opportunities to international and domestic students for an opportunity to study in the USA. The fully funded MBZUAI Scholarships cover the full tuition fee, a $4,700 monthly stipend, health insurance, visa support and annual flights, as well as mentorship and global research […]",
+   "link": "https://www.scholarshipregion.com/mbzuai-masters-and-phd-scholarship/",
+   "date": "2026-12-10",
+   "source": "Scholarship Region"
+  },
+  {
+   "title": "IBM SkillsBuild Free Cybersecurity, AI, Data & Technology Courses (APPLY)",
+   "excerpt": "IBM SkillsBuild is providing free online learning opportunities for individuals interested in developing skills in artificial intelligence (AI), cybersecurity, data analytics, cloud computing, software development, and other technology fields. The IBM SkillsBuild Free Courses platform gives learners access to technology courses, learning pathways, and selected digital credentials designed to build",
+   "link": "https://www.scholarshipregion.com/ibm-skillsbuild-free-courses/",
+   "date": "2026-12-10",
+   "source": "Scholarship Region"
+  },
+  {
+   "title": "University College Dublin Empower Scholarships in Ireland 2027 | Step-by-Step Process",
+   "excerpt": "Applications are open for the University College Dublin Empower Scholarships 2027 (UCD Empower PhD Scholarships), a four-year funded PhD award at University College Dublin (UCD), Ireland’s largest university. Each scholar gets an annual stipend of €25,000, up to €5,750 a year towards tuition and €4,500 a year for research costs, which comes to about €35,250 […]",
+   "link": "https://www.scholarshipregion.com/ucd-empower-phd-scholarships/",
+   "date": "2026-12-10",
+   "source": "Scholarship Region"
+  },
+  {
+   "title": "2027 Hainan University Chinese Government Scholarships | Fully Funded",
+   "excerpt": "Hainan University in China welcomes outstanding students and scholars from all over the world to apply for the China Link program to carry out research exchanges. The Hainan University Chinese Government Scholarship beneficiaries will receive a full scholarship, including a tuition waiver, accommodation, medical insurance, and a monthly stipend of CNY 3,500. In this post, […]",
+   "link": "https://www.scholarshipregion.com/hainan-university-chinese-government-scholarship/",
+   "date": "2026-12-10",
+   "source": "Scholarship Region"
+  },
+  {
+   "title": "University of Oxford Ertegun Graduate Scholarship in UK 2027 | Fully Funded",
+   "excerpt": "The University of Oxford is welcoming applications for the Ertegun Graduate Scholarship for a fully funded postgraduate opportunity in the Humanities. The Oxford Ertegun Graduate Scholarship covers tuition fees, research costs, and a living stipend of £21,805 per year for the duration of the program. In this post, we will discuss the details of the […]",
+   "link": "https://www.scholarshipregion.com/university-of-oxford-ertegun-graduate-scholarship/",
+   "date": "2026-12-10",
+   "source": "Scholarship Region"
   },
   {
    "title": "GLOBE Erasmus Mundus Joint Master 2027–2029: Biodiversity & Conservation Scholarship",
@@ -1415,7 +1807,7 @@
    "source": "Scholarship Region"
   },
   {
-   "title": "China University of Mining and Technology Scholarship for Masters and PhD 2027 | Fully Funded",
+   "title": "China University of Mining and Technology Scholarship 2027 | Fully Funded",
    "excerpt": "Applications are now open for the China University of Mining and Technology Scholarship 2027, a fully funded Chinese Government (CSC) Scholarship for Master’s and PhD students in Xuzhou, China. Winners study tuition-free, get university accommodation and medical insurance, and receive a monthly stipend of RMB 3,000 (Master’s) or RMB 3,500 (PhD). That is up to […]",
    "link": "https://www.scholarshipregion.com/china-university-of-mining-technology-scholarship/",
    "date": "2026-12-08",
@@ -1999,6 +2391,13 @@
    "title": "UCLA Emmett/Frankel Fellowship in Environmental Law and Policy 2027-2029: Apply for a Two-Year Climate Law Fellowship at UCLA School of Law",
    "excerpt": "The Emmett Institute on Climate Change and the Environment at UCLA School of Law is accepting applications for the UCLA Emmett/Frankel Fellowship in Environmental Law and Policy for 2027-2029. The full-time, two-year fellowship starts in summer 2027 and pays an estimated $96,700 per year, plus a competitive benefits package. Apply by Monday, December 7, 2026, […]",
    "link": "https://opportunitiesforyouth.org/2026/12/07/ucla-emmett-frankel-fellowship-in-environmental-law-and-policy-2027-2029-apply-for-a-two-year-climate-law-fellowship-at-ucla-school-of-law/",
+   "date": "2026-12-07",
+   "source": "Opportunities for Youth"
+  },
+  {
+   "title": "Young Scholars Fellowship on Religion and the Rule of Law 2027 at Oxford: An International Academic Opportunity for Graduate Students, Faculty and Government Official",
+   "excerpt": "Are you a graduate student, university faculty member or government official interested in the relationship between religion, law, human rights and governance? The Young Scholars Fellowship on Religion and the Rule of Law 2027 offers an opportunity to participate in a three-week international academic training programme hosted at Christ Church, University of Oxford, in the […]",
+   "link": "https://opportunitiesforyouth.org/2026/12/07/young-scholars-fellowship-on-religion-and-the-rule-of-law-2027-at-oxford-an-international-academic-opportunity-for-graduate-students-faculty-and-government-official/",
    "date": "2026-12-07",
    "source": "Opportunities for Youth"
   },
@@ -18535,20 +18934,6 @@
    "link": "https://www.opportunitiescircle.com/university-of-michigan-online-courses/",
    "date": "2026-08-15",
    "source": "Opportunities Circle"
-  },
-  {
-   "title": "Google AI Free Courses 2026 | Free Certificates and Badges from Google Cloud",
-   "excerpt": "Access Google AI free courses 2026 with free certificates and badges. Learn Generative AI, Large Language Models, Responsible AI, and Prompt Engineering from Google Cloud experts. 100% free. No deadline. No experience required. Start at skills.google today.",
-   "link": "https://opportunitiesnexus.com/google-ai-free-courses-2026/",
-   "date": "2026-08-13",
-   "source": "Opportunities Nexus"
-  },
-  {
-   "title": "2027 York University Glendon Scholarship in Canada | How To Apply",
-   "excerpt": "The York University Glendon Scholarship will be awarded to international students who are admitted to Glendon with top academic standing, and who demonstrate leadership through community service or excellence in sports or the arts. The York University Scholarship award gives 10 recipients $10,000 toward their first year in a Glendon program, renewable for the same […]",
-   "link": "https://www.scholarshipregion.com/york-university-glendon-scholarship/",
-   "date": "2026-08-13",
-   "source": "Scholarship Region"
   }
  ]
 }
