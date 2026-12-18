@@ -1,26 +1,201 @@
 {
- "generated": "2026-12-17T11:06:30+00:00",
+ "generated": "2026-12-18T10:42:13+00:00",
  "sources": {
-  "Opportunity Desk": "ok (+21)",
-  "Opportunities for Africans": "failed: TimeoutError",
+  "Opportunity Desk": "ok (+18)",
+  "Opportunities for Africans": "ok (+55)",
   "Scholars4Dev": "ok (+5)",
   "Opportunities Corners": "ok (+32)",
   "ProFellow": "ok (+57)",
-  "Opportunities for Youth": "ok (+6)",
-  "After School Africa": "ok (+35)",
-  "Opportunities Feed": "ok (+8)",
-  "Opportunities Radar": "ok (+21)",
-  "Opportunities Circle": "ok (+18)",
+  "Opportunities for Youth": "ok (+20)",
+  "After School Africa": "ok (+19)",
+  "Opportunities Feed": "ok (+9)",
+  "Opportunities Radar": "ok (+22)",
+  "Opportunities Circle": "ok (+20)",
   "Opportunities Nexus": "ok (+25)",
   "Oya Opportunities": "ok (+33)",
   "Persmind": "ok (+2)",
   "Mladiinfo": "ok (+116)",
-  "Scholarship Region": "ok (+16)",
+  "Scholarship Region": "ok (+20)",
   "Greatyop": "ok (+93)",
-  "fundsforNGOs": "ok (+27)",
+  "fundsforNGOs": "ok (+29)",
   "&Purpose": "ok (+49)"
  },
  "items": [
+  {
+   "title": "WiDS Scholarship and CGAI Fellowship 2027",
+   "excerpt": "Deadline: December 31, 2026 Applications are open for the WiDS Scholarship and CGAI Fellowship 2027. The Annual WiDS Scholarship fund was established in 2006 with a mandate to encourage women to further their educational objectives and pursue careers related to Canada’s defence and/or security. Since 2006, over $100,000 has been awarded in amounts ranging from",
+   "link": "https://opportunitydesk.org/2026/12/18/wids-scholarship-and-cgai-fellowship-2027/",
+   "date": "2026-12-18",
+   "source": "Opportunity Desk"
+  },
+  {
+   "title": "PhD Studentships for International Candidates at Durham University Business School, Ireland",
+   "excerpt": "Durham University Business School is providing fully financed PhD studentships to enthusiastic postgraduate researchers who hope to work as academics, or researchers in industry, government, or research organizations. The study topics covered by the studentships at the school’s study centers are diverse, offering outstanding applicants the chance to advance their careers and make scientific discov",
+   "link": "https://www.afterschoolafrica.com/81341/phd-studentships-for-international-candidates-at-durham-university-business-school-ireland/",
+   "date": "2026-12-18",
+   "source": "After School Africa"
+  },
+  {
+   "title": "TechLeaders Exchange Program 2027 in USA (Fully Funded)",
+   "excerpt": "One of the most anticipated exchange programs for young professionals in the United States is now open! You heard it right. Applications are open for the TechLeaders Exchange Program 2027 in the USA, a fully funded exchange program for young professionals in the United States, supported by the U.S. Department of State and implemented through […]",
+   "link": "https://opportunitiesradar.com/techleaders-exchange-program-2027/",
+   "date": "2026-12-18",
+   "source": "Opportunities Radar"
+  },
+  {
+   "title": "University of Rochester Summer Program 2027 in United States (Fully Funded)",
+   "excerpt": "Call for Applications for the University of Rochester Summer Program 2027. A fully funded summer research program for international students in the United States, hosted by the University of Rochester’s Department of Chemistry, offers an opportunity to conduct first-class research at the University of Rochester. The summer program is designed for talented undergraduate and master’s […]",
+   "link": "https://opportunitiesradar.com/university-of-rochester-summer-program-2027/",
+   "date": "2026-12-18",
+   "source": "Opportunities Radar"
+  },
+  {
+   "title": "Anthropic Claude Corps Fellowships 2027 in USA | Paid Fellowships",
+   "excerpt": "Applications are open for the Anthropic Claude Corps Fellowships 2027 in the USA. This paid fellowship program offers a fantastic opportunity for early-career individuals who want to use artificial intelligence for social impact. Claude Corps is a funded, 12-month fellowship that places fellows in non-profit organizations across the United States. Through this funded fellowship, participants will ",
+   "link": "https://www.opportunitiescircle.com/anthropic-claude-corps-fellowships/",
+   "date": "2026-12-18",
+   "source": "Opportunities Circle"
+  },
+  {
+   "title": "Open Call for Future Leaders Academy 3.0 Leadership Programme (Armenia)",
+   "excerpt": "Future Leaders Academy 3.0, offered by IRISE NGO in collaboration with the Embassy of the Kingdom of the Netherlands in Armenia, is open for applications. This year-long leadership development program aims to equip young individuals in Armenia with essential skills in leadership, human rights, democracy, and civic engagement. The application deadline is 25 January 2027, 23:59 Yerevan time.",
+   "link": "https://www2.fundsforngos.org/fellowships/open-call-for-future-leaders-academy-3-0-leadership-programme-armenia/",
+   "date": "2026-12-18",
+   "source": "fundsforNGOs"
+  },
+  {
+   "title": "Submissions Open for Advanced and Translational Training Fellowship",
+   "excerpt": "The African STARS Fellowship 2027, offered by the Centre for Epidemic Response and Innovation (CERI) and the Center for Africa’s Resilience to Epidemics (CARE), provides advanced training for early-career African scientists in genomics, diagnostics, and vaccine development. Supported by the Mastercard Foundation, this fellowship aims to cultivate the next generation of African leaders in health in",
+   "link": "https://www2.fundsforngos.org/fellowships/submissions-open-for-advanced-and-translational-training-fellowship/",
+   "date": "2026-12-18",
+   "source": "fundsforNGOs"
+  },
+  {
+   "title": "Nominations Open for Community Service Recognition Award (Canada)",
+   "excerpt": "The BC Achievement Community Award 2026, presented by the BC Achievement Foundation, honors individuals in British Columbia who make significant contributions to their communities through leadership and service. This prestigious award recognizes changemakers whose volunteer or professional efforts inspire positive change and community resilience. The deadline for nominations is 15 February 2027.",
+   "link": "https://www2.fundsforngos.org/fellowships/nominations-open-for-community-service-recognition-award-canada/",
+   "date": "2026-12-18",
+   "source": "fundsforNGOs"
+  },
+  {
+   "title": "Stolarski Scholarships for Journalists in Belgium",
+   "excerpt": "The Stolarski Scholarships, offered by Journalismfund Europe, provide an exceptional opportunity for five journalists based in Belgium to attend the International Journalism Festival in Perugia, Italy, from 14 to 17 April 2027. This scholarship aims to enhance professional development and expand networking opportunities within the journalism community. The application deadline is 4 February 2027, ",
+   "link": "https://www2.fundsforngos.org/cat/stolarski-scholarships-for-journalists-in-belgium/",
+   "date": "2026-12-18",
+   "source": "fundsforNGOs"
+  },
+  {
+   "title": "LANGSPIL Call for Interdisciplinary Basic Research Projects (Poland)",
+   "excerpt": "The National Science Centre (NCN) in Poland has announced the LANGSPIL call for interdisciplinary basic research projects. This opportunity is part of the EEA Grants’ fourth edition, aimed at fostering collaboration between Polish research organizations and partner institutions from Norway, Iceland, and Liechtenstein. With a total budget of EUR 12 million, the call seeks to support high-quality re",
+   "link": "https://www2.fundsforngos.org/fellowships/langspil-call-for-interdisciplinary-basic-research-projects-poland/",
+   "date": "2026-12-18",
+   "source": "fundsforNGOs"
+  },
+  {
+   "title": "Apply Now for Open Mind Research Programme (Netherlands)",
+   "excerpt": "The Open Mind 2027 initiative by the Dutch Research Council (NWO) invites researchers to submit innovative and high-risk research proposals with the potential for sustainable social impact. Successful applicants can receive up to €100,000 to explore their ideas over the course of one year. The deadline for submissions is 9 March 2027, 14:00 CET.",
+   "link": "https://www2.fundsforngos.org/fellowships/apply-now-for-open-mind-research-programme-netherlands/",
+   "date": "2026-12-18",
+   "source": "fundsforNGOs"
+  },
+  {
+   "title": "Apply for Western Cape Growth Opportunity Coalitions Programme (South Africa)",
+   "excerpt": "The Western Cape Growth Opportunity Coalitions Programme, initiated by the Department of Economic Development and Tourism, aims to bolster high-potential industry ecosystems by fostering collaboration among government, industry, and social partners. This initiative supports the Western Cape’s Growth for Jobs (G4J) strategy, focusing on sustainable economic growth, investment, and job creation. App",
+   "link": "https://www2.fundsforngos.org/business-industry-2/apply-for-western-cape-growth-opportunity-coalitions-programme-south-africa/",
+   "date": "2026-12-18",
+   "source": "fundsforNGOs"
+  },
+  {
+   "title": "Apply for Polygon Award in First Nations Art (Canada)",
+   "excerpt": "The BC Achievement First Nations Art Award 2026, offered by the BC Achievement Foundation, celebrates the rich cultural heritage and artistic excellence of First Nations artists in British Columbia. This prestigious award acknowledges artists for their dedication to their craft and contributions to their communities. Nominations are open until 15 February 2026.",
+   "link": "https://www2.fundsforngos.org/fellowships/apply-for-polygon-award-in-first-nations-art-canada/",
+   "date": "2026-12-18",
+   "source": "fundsforNGOs"
+  },
+  {
+   "title": "Open Call: Sam Carter Award in Applied Art + Design (Canada)",
+   "excerpt": "The Sam Carter Award in Applied Art + Design, organized by the BC Achievement Foundation, celebrates the fusion of creativity and functionality in the applied arts. This prestigious award honors artists whose work is both aesthetically compelling and practical. Nominees must be residents of British Columbia and have a distinctive body of work in applied art and design. The deadline for nominations",
+   "link": "https://www2.fundsforngos.org/fellowships/open-call-sam-carter-award-in-applied-art-design-canada/",
+   "date": "2026-12-18",
+   "source": "fundsforNGOs"
+  },
+  {
+   "title": "RFAs: Music Concert and Tour Grants for Projects and Businesses (Norway)",
+   "excerpt": "The Norwegian Directorate for Cultural Heritage is offering grants to support concert and tour activities for musicians, artists, ensembles, and bands across all genres. This initiative aims to enhance artistic development and provide professional frameworks for performances both in Norway and internationally. The next application deadline is 15 January at 13:00.",
+   "link": "https://www2.fundsforngos.org/fellowships/rfas-music-concert-and-tour-grants-for-projects-and-businesses-norway/",
+   "date": "2026-12-18",
+   "source": "fundsforNGOs"
+  },
+  {
+   "title": "RFAs: Indigenous Business Award Program (Canada)",
+   "excerpt": "The BC Achievement Indigenous Business Award (IBA) 2026, organized by the BC Achievement Foundation, recognizes excellence in Indigenous entrepreneurship, innovation, and leadership within British Columbia. This prestigious award honors businesses and entrepreneurs whose visions contribute to economic growth and community development. The nomination deadline for the 2027 awards is 15 February 2027",
+   "link": "https://www2.fundsforngos.org/fellowships/rfas-indigenous-business-award-program-canada/",
+   "date": "2026-12-18",
+   "source": "fundsforNGOs"
+  },
+  {
+   "title": "Data Science Collaborative Research Programme (Denmark)",
+   "excerpt": "The Novo Nordisk Fonden invites applications for the Data Science Collaborative Research Programme 2027. This initiative seeks to support collaborative research in data science and computational science, with applications relevant to the foundation’s strategic areas. The deadline for applications is 2 March 2027 at 2:00 pm (Copenhagen time).",
+   "link": "https://www2.fundsforngos.org/fellowships/data-science-collaborative-research-programme-denmark/",
+   "date": "2026-12-18",
+   "source": "fundsforNGOs"
+  },
+  {
+   "title": "Submit Applications for Performing Arts Dance Production Grants (Norway)",
+   "excerpt": "The Norwegian Arts Council is offering a grant opportunity to support the artistic production and presentation of dance performances in Norway. This funding is available for both single and multi-year projects, aiming to foster professional performing arts. The application deadline is 15 January at 13:00.",
+   "link": "https://www2.fundsforngos.org/fellowships/submit-applications-for-performing-arts-dance-production-grants-norway/",
+   "date": "2026-12-18",
+   "source": "fundsforNGOs"
+  },
+  {
+   "title": "Open Call: Performing Arts Preliminary Project Grants (Norway)",
+   "excerpt": "The Scenekunst Forprosjekt grant, managed by Kulturrådet (The Norwegian Arts Council), is designed to support preliminary projects in performing arts. It aims to aid artists in developing artistic concepts, exploring ideas, and refining methods. The next application deadline is 15 January at 13:00.",
+   "link": "https://www2.fundsforngos.org/fellowships/open-call-performing-arts-preliminary-project-grants-norway/",
+   "date": "2026-12-18",
+   "source": "fundsforNGOs"
+  },
+  {
+   "title": "Apply Now for Visual Arts Production and Presentation Grants (Norway)",
+   "excerpt": "The Visuell Kunst – Produksjon og Formidling grant, managed by Kulturrådet, is designed to support the production and dissemination of contemporary visual art. This opportunity is open to individual artists, artist groups, curators, and producers working within the visual arts field. The next application deadline is 15 January at 13:00.",
+   "link": "https://www2.fundsforngos.org/fellowships/apply-now-for-visual-arts-production-and-presentation-grants-norway/",
+   "date": "2026-12-18",
+   "source": "fundsforNGOs"
+  },
+  {
+   "title": "Apply Now: Breast Cancer UK Travel Awards (United Kingdom)",
+   "excerpt": "Breast Cancer UK is offering research grants to support scientific efforts in understanding and reducing risks associated with breast cancer. These grants are designed for researchers interested in exploring the causes of breast cancer, with a particular focus on prevention. Check the official website for current application deadlines and further details.",
+   "link": "https://www2.fundsforngos.org/fellowships/apply-now-breast-cancer-uk-travel-awards-united-kingdom/",
+   "date": "2026-12-18",
+   "source": "fundsforNGOs"
+  },
+  {
+   "title": "Apply Now: Voice Talent Scholarship Program",
+   "excerpt": "Voice Talent Online is offering a scholarship opportunity for students worldwide to explore the theme “Human Voice Talent: Engage & Inspire.” The scholarship provides a $1,000 award to a student who can effectively articulate the importance and benefits of human voice talent in the creative industry. The deadline for submissions is 30 April 2027.",
+   "link": "https://www2.fundsforngos.org/fellowships/apply-now-voice-talent-scholarship-program/",
+   "date": "2026-12-18",
+   "source": "fundsforNGOs"
+  },
+  {
+   "title": "Applications Open for SPAR AI Safety Fellowship",
+   "excerpt": "The SPAR Fellowship, offered by Kairos, is a three-month, flexible program designed to connect professionals and students with opportunities to work on AI safety, policy, and fieldbuilding projects. Applications for the Spring 2027 cohort are open until 13 January 2027.",
+   "link": "https://www2.fundsforngos.org/individuals/applications-open-for-spar-ai-safety-fellowship/",
+   "date": "2026-12-18",
+   "source": "fundsforNGOs"
+  },
+  {
+   "title": "CFAs: Integrated Viral Hepatitis Surveillance, Testing, Treatment, and Prevention Programs for Health Departments (United States)",
+   "excerpt": "The Centers for Disease Control and Prevention (CDC) invites applications for the Integrated Viral Hepatitis Surveillance, Testing, Treatment, and Prevention Programs (IVH-STTP) for Health Departments. This funding opportunity supports U.S. state, local, and territorial health departments in enhancing their viral hepatitis surveillance and prevention capabilities. Applications are due by 16 Februa",
+   "link": "https://www2.fundsforngos.org/fellowships/cfas-integrated-viral-hepatitis-surveillance-testing-treatment-and-prevention-programs-for-health-departments-united-states/",
+   "date": "2026-12-18",
+   "source": "fundsforNGOs"
+  },
+  {
+   "title": "TEST Public Call for Project Funding Opportunity for Projects (Brazil)",
+   "excerpt": "The United Nations Office for Project Services (UNOPS) is inviting proposals for its public funding opportunity aimed at supporting projects in Brazil. Eligible entities can apply for grants up to 1,800,000 Brazilian Real to contribute to Sustainable Development Goals (SDGs) such as No Poverty, Good Health and Well-being, Quality Education, Gender Equality, and Reduced Inequality. The application ",
+   "link": "https://www2.fundsforngos.org/fellowships/test-public-call-for-project-funding-opportunity-for-projects-brazil/",
+   "date": "2026-12-18",
+   "source": "fundsforNGOs"
+  },
   {
    "title": "2027 TKA Solid Foundation Scholarship for Nigerian University/Polytechnic Students",
    "excerpt": "TKA Solid Foundation Scholarship offers 50 scholarships for students seeking admission to Nigerian public universities and polytechnics in 2027. Priority is given to students from low-income families. Application Deadline & Key Dates: Application Closing Date: 20 December 2026 at 11:59 PM West Africa Time (WAT) (Applications opened on 1 October 2026). Physical Screening Test Date: … Read more",
@@ -265,6 +440,125 @@
    "link": "https://www2.fundsforngos.org/fellowships/call-for-applications-saint-gobain-architecture-and-design-funding-india/",
    "date": "2026-12-17",
    "source": "fundsforNGOs"
+  },
+  {
+   "title": "University of Rochester Summer Program 2027 USA (Fully Funded)",
+   "excerpt": "Applications are now open for the University of Rochester International Student Summer Research Program 2027. This fully funded summer research program offers undergraduate and master’s students from around the world the opportunity to conduct high-quality research at the prestigious University of Rochester in the United States. The program is open to international students worldwide. Applicants [",
+   "link": "https://opportunitiescorners.com/university-of-rochester-summer-program-2027/",
+   "date": "2026-12-17",
+   "source": "Opportunities Corners"
+  },
+  {
+   "title": "Upcoming Fellowship Deadlines: January 2027",
+   "excerpt": "Start the new year by exploring exciting fellowship opportunities with application deadlines in January 2027. Whether you’re an emerging professional, graduate student, mid-career leader, or…",
+   "link": "https://www.profellow.com/announcements/upcoming-fellowship-deadlines-january-2027/",
+   "date": "2026-12-17",
+   "source": "ProFellow"
+  },
+  {
+   "title": "United Nations Graduate Study Programme 2027 in Geneva, Switzerland: Apply for the 65th UN Summer Programme on Multilateralism and Artificial Intelligence",
+   "excerpt": "The United Nations Office at Geneva (UN Geneva) is inviting applications for its 65th Graduate Study Programme (GSP) 2027, an intensive two-week international summer seminar designed for graduate students interested in the work of the United Nations, international cooperation, diplomacy, global governance, and multilateralism. The 2027 edition will take place from 28 June to 9 […]",
+   "link": "https://opportunitiesforyouth.org/2026/12/17/united-nations-graduate-study-programme-2027-in-geneva-switzerland-apply-for-the-65th-un-summer-programme-on-multilateralism-and-artificial-intelligence/",
+   "date": "2026-12-17",
+   "source": "Opportunities for Youth"
+  },
+  {
+   "title": "2027 AWIS Distinguished Doctoral Research Scholarship: Apply for a $10,000 Award Supporting Women in STEM Research",
+   "excerpt": "The Association for Women in Science (AWIS) has officially opened applications for its 2027 Scholarship Programme, offering an exciting funding opportunity for doctoral researchers pursuing innovative and impactful research in science, technology, engineering and mathematics (STEM). Among the available opportunities is the prestigious AWIS Distinguished Doctoral Research Scholarship, which provide",
+   "link": "https://opportunitiesforyouth.org/2026/12/17/2027-awis-distinguished-doctoral-research-scholarship-apply-for-a-10000-award-supporting-women-in-stem-research/",
+   "date": "2026-12-17",
+   "source": "Opportunities for Youth"
+  },
+  {
+   "title": "Global Resilience Partnership (GRP) Programme Officer Job 2027: Apply for a Remote International Opportunity in Climate Resilience, Innovation, AI and Grant Management",
+   "excerpt": "Global Resilience Partnership (GRP) Programme Officer Job 2027: Apply for a Remote International Opportunity in Climate Resilience, Innovation, AI and Grant Management The Global Resilience Partnership (GRP) is inviting applications for the position of Programme Officer, an exciting international career opportunity for professionals interested in climate resilience, sustainable development, innova",
+   "link": "https://opportunitiesforyouth.org/2026/12/17/global-resilience-partnership-grp-programme-officer-job-2027-apply-for-a-remote-international-opportunity-in-climate-resilience-innovation-ai-and-grant-management/",
+   "date": "2026-12-17",
+   "source": "Opportunities for Youth"
+  },
+  {
+   "title": "Vital Voices VV Visionaries Program 2027: Applications Open for Women Social Impact Leaders Worldwide",
+   "excerpt": "Are you a woman leader building a social enterprise or leading an organisation dedicated to creating positive change in your community? The Vital Voices VV Visionaries Program 2027 is inviting applications from emerging women leaders around the world who are committed to advancing their leadership and creating meaningful social impact. Delivered by Vital Voices Global […]",
+   "link": "https://opportunitiesforyouth.org/2026/12/17/vital-voices-vv-visionaries-program-2027-applications-open-for-women-social-impact-leaders-worldwide/",
+   "date": "2026-12-17",
+   "source": "Opportunities for Youth"
+  },
+  {
+   "title": "Amgen Scholars Programme 2027 at the University of Cambridge: Applications Open for Undergraduate Research Opportunities",
+   "excerpt": "Applications are now open for the 2027 Amgen Scholars Programme at the University of Cambridge, offering undergraduate students an opportunity to gain practical research experience, work alongside leading academic scientists and contribute to scientific advancement. The Amgen Scholars Programme is an international undergraduate research initiative designed to introduce students to the world of sci",
+   "link": "https://opportunitiesforyouth.org/2026/12/17/amgen-scholars-programme-2027-at-the-university-of-cambridge-applications-open-for-undergraduate-research-opportunities/",
+   "date": "2026-12-17",
+   "source": "Opportunities for Youth"
+  },
+  {
+   "title": "2027 Ocean Leaders Fellowship by Sustainable Ocean Alliance (SOA) – Fully Funded Global Leadership Development Opportunity for Ocean Conservation Leaders",
+   "excerpt": "The 2027 Ocean Leaders Fellowship is an international leadership development opportunity organized by Sustainable Ocean Alliance (SOA) in partnership with Dona Bertarelli Philanthropy. The fellowship aims to support emerging ocean leaders who are already working on practical solutions to improve marine conservation, strengthen Marine Protected Areas (MPAs), and address critical challenges affectin",
+   "link": "https://opportunitiesforyouth.org/2026/12/17/2027-ocean-leaders-fellowship-by-sustainable-ocean-alliance-soa-fully-funded-global-leadership-development-opportunity-for-ocean-conservation-leaders/",
+   "date": "2026-12-17",
+   "source": "Opportunities for Youth"
+  },
+  {
+   "title": "GIGA Endowment Fellowship 2027 in Germany: €5,000 Funding for International Researchers in Latin American Politics",
+   "excerpt": "The German Institute for Global and Area Studies (GIGA) is inviting applications for its 2027 Endowment Fellowship at the GIGA Institute for Latin American Studies (ILAS) in Hamburg, Germany. The fellowship is designed for researchers based outside Europe who hold a PhD in the social sciences and are currently conducting research on Latin American politics. […]",
+   "link": "https://opportunitiesforyouth.org/2026/12/17/giga-endowment-fellowship-2027-in-germany-e5000-funding-for-international-researchers-in-latin-american-politics/",
+   "date": "2026-12-17",
+   "source": "Opportunities for Youth"
+  },
+  {
+   "title": "DESY Summer Student Program 2027 in Germany | Funded",
+   "excerpt": "Applications for the DESY Summer Student Program 2027 in Germany are now open! This training program is available for undergraduate students studying physics or related fields. With the DESY (Deutsches Elektronen-Synchrotron) Student Program, bachelor’s students will gain firsthand research exposure at a prominent international laboratory. The research training program in Germany invites students ",
+   "link": "https://www.opportunitiescircle.com/desy-summer-student-program/",
+   "date": "2026-12-17",
+   "source": "Opportunities Circle"
+  },
+  {
+   "title": "USTC Fellowship in China 2027 | Fully Funded Scholarship in China",
+   "excerpt": "Want to study in China? We have good news for you! The USTC Fellowship in China 2027 is an excellent opportunity for you. The University of Science and Technology of China (USTC) offers this fellowship for undergraduate, master’s, and doctoral programs to attract and support international students. The USTC scholarship in China 2027 is open […]",
+   "link": "https://www.opportunitiescircle.com/ustc-fellowship-in-china/",
+   "date": "2026-12-17",
+   "source": "Opportunities Circle"
+  },
+  {
+   "title": "EDHEC Financial Engineering Scholarships 2027 in France | How To Apply",
+   "excerpt": "The EDHEC Financial Engineering Scholarships give international students up to 60% off tuition on EDHEC Business School’s MSc in Financial Engineering in France. With tuition at €33,400, the top award is worth about €20,040, while the Academic Excellence Scholarship covers up to 50%. Every admitted student is considered automatically, so there is no separate scholarship […]",
+   "link": "https://www.scholarshipregion.com/edhec-financial-engineering-scholarships/",
+   "date": "2026-12-17",
+   "source": "Scholarship Region"
+  },
+  {
+   "title": "NNPC AKK Human Capital Development Programme for Nigerians 2027 | How To Apply",
+   "excerpt": "NNPC Limited in partnership with BrentexCPP is welcoming applications for the 2027 Abuja-Kaduna-Kano (AKK) Gas Pipeline Human Capital Development Programme (HCDP). The NNPC AKK Gas Pipeline Human Capital Development will provide a monthly stipend, hands-on gas pipeline training, as well as the networking and mentorship opportunities in oil and gas for young engineering graduates. More […]",
+   "link": "https://www.scholarshipregion.com/nnpc-akk-human-capital-development/",
+   "date": "2026-12-17",
+   "source": "Scholarship Region"
+  },
+  {
+   "title": "Dalhousie University Killam Doctoral Scholarship in Canada | $42,000 Award",
+   "excerpt": "Dalhousie University is welcoming applications for Canadian or international students to pursue doctoral degrees in Canada. The Dalhousie University Killam Doctoral Scholarship offers up to $42,000 per year for up to three years across all disciplines, including the sciences, engineering, humanities, and social sciences. In this post, we will highlight the details of the scholarship, […]",
+   "link": "https://www.scholarshipregion.com/dalhousie-university-killam-doctoral-scholarship/",
+   "date": "2026-12-17",
+   "source": "Scholarship Region"
+  },
+  {
+   "title": "African STARS ATT Fellowship 2027 in South Africa | How To Apply",
+   "excerpt": "The African STARS ATT Fellowship is a fully funded training programme for early-career African scientists in genomics, diagnostics, biotechnology and vaccine development. Fellows spend 4 to 6 months at CERI in South Africa or CARE in Senegal. The fellowship covers travel, visa support, accommodation and a monthly stipend. Nigerians and other Africans aged 35 or […]",
+   "link": "https://www.scholarshipregion.com/african-stars-att-fellowship/",
+   "date": "2026-12-17",
+   "source": "Scholarship Region"
+  },
+  {
+   "title": "Erasmus Mundus STEPS Scholarship 2027 in Europe | Fully Funded",
+   "excerpt": "The Erasmus Mundus STEPS Scholarship is a fully funded award for the Erasmus Mundus Joint Master in Sustainable Transportation and Electric Power Systems. Scholars study for two years across Spain, Germany, Italy and Portugal with tuition fully covered. They also receive €1,400 every month for up to 24 months, a total of €33,600. Engineering graduates […]",
+   "link": "https://www.scholarshipregion.com/erasmus-mundus-steps-scholarship/",
+   "date": "2026-12-17",
+   "source": "Scholarship Region"
+  },
+  {
+   "title": "University of Tokyo Summer Internship Program in Japan 2027 | Fully Funded",
+   "excerpt": "The University of Tokyo Summer Internship Program (UTSIP Kashiwa) is a funded seven-week research internship for undergraduate students from universities outside Japan. Interns work in a University of Tokyo laboratory on a real research project. The programme provides a ¥130,000 ($802) scholarship, accommodation and health insurance. Nigerian students do not need IELTS or TOEFL if […]",
+   "link": "https://www.scholarshipregion.com/university-of-tokyo-summer-internship/",
+   "date": "2026-12-17",
+   "source": "Scholarship Region"
   },
   {
    "title": "Instituut Gak Fellowship at NIAS 2027-2028 (Stipend available)",
@@ -692,6 +986,76 @@
    "link": "https://www.opportunitiescircle.com/jefferson-scholars-foundation-national-fellowship/",
    "date": "2026-12-16",
    "source": "Opportunities Circle"
+  },
+  {
+   "title": "EU Delegation to Cabo Verde Funded Traineeship 2027: Apply for a Six-Month Political, Press and Information Internship",
+   "excerpt": "The EU Delegation to Cabo Verde Funded Traineeship 2027 is offering young graduates an opportunity to gain practical professional experience within a European Union diplomatic mission. The traineeship is based in Cabo Verde and will be hosted by the Delegation’s Political, Press and Information (PPI) Section, where the selected trainee will support political reporting, communications, […]",
+   "link": "https://opportunitiesforyouth.org/2026/12/16/eu-delegation-to-cabo-verde-funded-traineeship-2027-apply-for-a-six-month-political-press-and-information-internship/",
+   "date": "2026-12-16",
+   "source": "Opportunities for Youth"
+  },
+  {
+   "title": "UNESCO Junior Professional Officer (JPO) Programme 2027 in the Netherlands: P-2 Position in Artificial Intelligence, Youth and Digital Environments",
+   "excerpt": "The UNESCO Junior Professional Officer (JPO) Programme 2027 – Young People and Digital Environments in the Age of Artificial Intelligence is an international career opportunity for qualified young Dutch professionals interested in artificial intelligence, digital governance, youth policy, education, public policy and international development. Offered under the Junior Professional Officer scheme s",
+   "link": "https://opportunitiesforyouth.org/2026/12/16/unesco-junior-professional-officer-jpo-programme-2027-in-the-netherlands-p-2-position-in-artificial-intelligence-youth-and-digital-environments/",
+   "date": "2026-12-16",
+   "source": "Opportunities for Youth"
+  },
+  {
+   "title": "2027 IRTS Summer Fellowship Program in New York: Fully Funded 9-Week Media Internship with Travel, Accommodation and Professional Mentorship",
+   "excerpt": "The 2027 IRTS Summer Fellowship Program is now accepting applications from ambitious university students who are interested in building careers in the media, communications, journalism, advertising, public relations, technology, and related industries. Organized by the International Radio and Television Society (IRTS) Foundation, this prestigious nine-week programme offers participants an opportun",
+   "link": "https://opportunitiesforyouth.org/2026/12/16/2027-irts-summer-fellowship-program-in-new-york-fully-funded-9-week-media-internship-with-travel-accommodation-and-professional-mentorship/",
+   "date": "2026-12-16",
+   "source": "Opportunities for Youth"
+  },
+  {
+   "title": "CERN Opportunities 2027-2 in Switzerland: Earn Up to CHF 3,907 Monthly Through Fully Funded Technical, Administrative and Doctoral Student Programmes",
+   "excerpt": "The European Organization for Nuclear Research (CERN) is inviting applications for its 2027-2 Technical Studentship, Administrative Student Programme, and Doctoral Student Programme in Geneva, Switzerland. These opportunities provide students and doctoral researchers with the chance to gain practical experience, contribute to advanced scientific and engineering projects, and work alongside interna",
+   "link": "https://opportunitiesforyouth.org/2026/12/16/cern-opportunities-2027-2-in-switzerland-earn-up-to-chf-3907-monthly-through-fully-funded-technical-administrative-and-doctoral-student-programmes/",
+   "date": "2026-12-16",
+   "source": "Opportunities for Youth"
+  },
+  {
+   "title": "BRAC Internships 2027 in Bangladesh: Apply for Human Resources, Finance and IT HelpDesk Internships with a Monthly Stipend of BDT 8,000",
+   "excerpt": "BRAC is offering three internship opportunities for students and recent graduates interested in gaining practical professional experience in Human Resources, Finance and Accounts, and Information Technology. These internships provide an opportunity to work with one of the world’s largest non-governmental development organisations while developing industry-relevant skills, gaining workplace experie",
+   "link": "https://opportunitiesforyouth.org/2026/12/16/brac-internships-2027-in-bangladesh-apply-for-human-resources-finance-and-it-helpdesk-internships-with-a-monthly-stipend-of-bdt-8000/",
+   "date": "2026-12-16",
+   "source": "Opportunities for Youth"
+  },
+  {
+   "title": "Women’s Entrepreneurship EXPO 2026: Open Call for Volunteer Mentors – Support Women Entrepreneurs and Share Your Professional Expertise",
+   "excerpt": "The Women’s Entrepreneurship EXPO 2026 has announced an open call for experienced professionals, business leaders, technology specialists, investment experts, and other qualified individuals to join its volunteer mentorship program. This initiative seeks passionate mentors who are willing to share their professional knowledge, provide strategic guidance, and support women entrepreneurs as they dev",
+   "link": "https://opportunitiesforyouth.org/2026/12/16/womens-entrepreneurship-expo-2026-open-call-for-volunteer-mentors-support-women-entrepreneurs-and-share-your-professional-expertise/",
+   "date": "2026-12-16",
+   "source": "Opportunities for Youth"
+  },
+  {
+   "title": "Changemakers for Responsible Tech & AI 2026–2027: Apply for a Global Programme Supporting Innovators Building Ethical, Inclusive and Sustainable Artificial Intelligence",
+   "excerpt": "As artificial intelligence (AI) continues to transform economies, industries, education systems and everyday life, the need for responsible, inclusive and sustainable technological innovation has become increasingly important. While AI presents enormous opportunities for addressing some of the world’s most pressing challenges, it also raises critical questions about data privacy, digital rights, a",
+   "link": "https://opportunitiesforyouth.org/2026/12/16/changemakers-for-responsible-tech-ai-2026-2027-apply-for-a-global-programme-supporting-innovators-building-ethical-inclusive-and-sustainable-artificial-intelligence/",
+   "date": "2026-12-16",
+   "source": "Opportunities for Youth"
+  },
+  {
+   "title": "Atlantic Fellows for Racial Equity (AFRE) Fellowship 2027–2028: Apply for Up to $10,000 in Funding, International Leadership Training and Fully Supported Travel to Ghana and South Africa",
+   "excerpt": "Are you a passionate leader, social impact professional, community advocate, activist, or change-maker committed to promoting racial equity, social justice, and the advancement of Black communities? Are you interested in strengthening your leadership skills, connecting with influential leaders from around the world, and developing solutions to challenges affecting Black communities? Here is an exc",
+   "link": "https://opportunitiesforyouth.org/2026/12/16/atlantic-fellows-for-racial-equity-afre-fellowship-2027-2028-apply-for-up-to-10000-in-funding-international-leadership-training-and-fully-supported-travel-to-ghana-and-south-africa/",
+   "date": "2026-12-16",
+   "source": "Opportunities for Youth"
+  },
+  {
+   "title": "OSCE Junior Professional Officer Programme 2027–2029: 29 Paid, Government-Funded International Career Opportunities for Young Professionals in Peace, Security and Diplomacy",
+   "excerpt": "The Organization for Security and Co-operation in Europe (OSCE) has opened applications for its Junior Professional Officer (JPO) Programme 2027–2029, offering 29 professional opportunities for young graduates and early-career professionals interested in building an international career in peace, security, diplomacy and cooperation. The two-year programme provides a structured entry point into int",
+   "link": "https://opportunitiesforyouth.org/2026/12/16/osce-junior-professional-officer-programme-2027-2029-29-paid-government-funded-international-career-opportunities-for-young-professionals-in-peace-security-and-diplomacy/",
+   "date": "2026-12-16",
+   "source": "Opportunities for Youth"
+  },
+  {
+   "title": "Smithsonian National Air and Space Museum Summer Internships 2027 in the USA – Fully Paid Internship with $8,000 Stipend",
+   "excerpt": "The Smithsonian National Air and Space Museum Summer Internships 2027 offer an excellent opportunity for undergraduate and graduate students to gain professional experience at one of the world’s most renowned museums. These paid internships provide students with hands-on experience in museum operations, scientific research, aviation, space exploration, education, communications, digital media, cur",
+   "link": "https://opportunitiesforyouth.org/2026/12/16/smithsonian-national-air-and-space-museum-summer-internships-2027-in-the-usa-fully-paid-internship-with-8000-stipend/",
+   "date": "2026-12-16",
+   "source": "Opportunities for Youth"
   },
   {
    "title": "Stipendium Hungaricum Scholarship 2027-28 | Study in Hungary – Fully Funded",
@@ -19328,6 +19692,13 @@
    "source": "fundsforNGOs"
   },
   {
+   "title": "Erasmus Mundus Scholarship 2027 | Fully Funded | Study Free in Europe",
+   "excerpt": "Applications for the most awaited fully funded master’s scholarship program, which is Erasmus Mundus Scholarship are open! The European scholarship is a prestigious scholarship offered to international students to pursue master’s degree programs in at least two European countries and universities for free. Erasmus is Europe’s most significant scholarship for international students. European Union ",
+   "link": "https://www.opportunitiescircle.com/erasmus-mundus-scholarship/",
+   "date": "2026-09-21",
+   "source": "Opportunities Circle"
+  },
+  {
    "title": "WHO Health Department Internship 2027 in Switzerland (Funded)",
    "excerpt": "The applications are now open for the WHO Health Department Internship 2027 in Switzerland. World Health Organization (WHO) is offering an internship opportunity in Geneva, Switzerland, for students and recent graduates interested in public health, health data, research, tobacco control, and global health. The internship runs from 1 February 2027 to 16 July 2027 and […]",
    "link": "https://opportunitiescorners.com/who-health-department-internship-2027-in-switzerland/",
@@ -20425,13 +20796,6 @@
    "link": "https://opportunitiesnexus.com/mit-free-online-courses-2026/",
    "date": "2026-08-20",
    "source": "Opportunities Nexus"
-  },
-  {
-   "title": "Federal Government Digital Training Academy (DTA) Program 2026 | How To Apply",
-   "excerpt": "The Federal Government has launched the Digital Training Academy (DTA) portal for young Nigerians. The Digital Training Academy (DTA) program will train 32,000 young Nigerians in highly-demanded 21st century tech skills, provide them with certificates, and mentorship that will make them top professionals in a few years. In this post, we will highlight the details […]",
-   "link": "https://www.scholarshipregion.com/digital-training-academy-dta/",
-   "date": "2026-08-19",
-   "source": "Scholarship Region"
   }
  ]
 }
