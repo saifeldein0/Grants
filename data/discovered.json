@@ -1,26 +1,47 @@
 {
- "generated": "2026-12-18T10:42:13+00:00",
+ "generated": "2026-12-19T10:10:40+00:00",
  "sources": {
-  "Opportunity Desk": "ok (+18)",
+  "Opportunity Desk": "failed: TimeoutError",
   "Opportunities for Africans": "ok (+55)",
   "Scholars4Dev": "ok (+5)",
   "Opportunities Corners": "ok (+32)",
-  "ProFellow": "ok (+57)",
-  "Opportunities for Youth": "ok (+20)",
-  "After School Africa": "ok (+19)",
+  "ProFellow": "ok (+56)",
+  "Opportunities for Youth": "ok (+21)",
+  "After School Africa": "ok (+24)",
   "Opportunities Feed": "ok (+9)",
-  "Opportunities Radar": "ok (+22)",
-  "Opportunities Circle": "ok (+20)",
+  "Opportunities Radar": "ok (+23)",
+  "Opportunities Circle": "ok (+18)",
   "Opportunities Nexus": "ok (+25)",
-  "Oya Opportunities": "ok (+33)",
+  "Oya Opportunities": "ok (+34)",
   "Persmind": "ok (+2)",
   "Mladiinfo": "ok (+116)",
-  "Scholarship Region": "ok (+20)",
+  "Scholarship Region": "ok (+16)",
   "Greatyop": "ok (+93)",
-  "fundsforNGOs": "ok (+29)",
+  "fundsforNGOs": "ok (+9)",
   "&Purpose": "ok (+49)"
  },
  "items": [
+  {
+   "title": "Youth Empowerment Fellowship Türkiye 2027 (Fully Funded)",
+   "excerpt": "Applications are now open for the fully funded Youth Empowerment Fellowship Türkiye 2027, an international youth gathering hosted by Global Youth Network (GYN) and UNU Global Health. The four-day fellowship will take place in Istanbul, Türkiye, from 15 to 18 April 2027, bringing together 120 young leaders, students, professionals, changemakers, and emerging policymakers from around […]",
+   "link": "https://opportunitiescorners.com/yef-turkiye-2027/",
+   "date": "2026-12-19",
+   "source": "Opportunities Corners"
+  },
+  {
+   "title": "NATO Assistant Jobs 2027: Multiple Administrative and Programme Support Positions in Brussels, Belgium – International Recruitment and Reserve Lists",
+   "excerpt": "Are you an experienced administrative professional, programme assistant, project support specialist, finance assistant, or organisational support professional looking for an opportunity to work with an internationally recognised organisation? The North Atlantic Treaty Organization (NATO) is inviting qualified candidates to apply for multiple Assistant positions at its Headquarters in Brussels, Bel",
+   "link": "https://opportunitiesforyouth.org/2026/12/19/nato-assistant-jobs-2027-multiple-administrative-and-programme-support-positions-in-brussels-belgium-international-recruitment-and-reserve-lists/",
+   "date": "2026-12-19",
+   "source": "Opportunities for Youth"
+  },
+  {
+   "title": "NUS IRIS Internship 2027 in Singapore – Fully Funded",
+   "excerpt": "Want to conduct research at one of Asia’s leading research institutes this summer? Pack your bags. Singapore is calling! Applications are now open for the NUS IRIS Internship 2027, a fully funded research internship for international students, organized by the NUS Graduate School at the National University of Singapore (NUS). The internship welcomes applications from talented […]",
+   "link": "https://opportunitiesradar.com/nus-iris-internship-2027/",
+   "date": "2026-12-19",
+   "source": "Opportunities Radar"
+  },
   {
    "title": "WiDS Scholarship and CGAI Fellowship 2027",
    "excerpt": "Deadline: December 31, 2026 Applications are open for the WiDS Scholarship and CGAI Fellowship 2027. The Annual WiDS Scholarship fund was established in 2006 with a mandate to encourage women to further their educational objectives and pursue careers related to Canada’s defence and/or security. Since 2006, over $100,000 has been awarded in amounts ranging from",
@@ -195,6 +216,153 @@
    "link": "https://www2.fundsforngos.org/fellowships/test-public-call-for-project-funding-opportunity-for-projects-brazil/",
    "date": "2026-12-18",
    "source": "fundsforNGOs"
+  },
+  {
+   "title": "NUS IRIS Internship 2027 in Singapore (Fully Funded)",
+   "excerpt": "Are you ready for the Fully Funded Summer Internship at the National University of Singapore? Applications are now open for the NUS Singapore IRIS Internship 2027. The NUS IRIS Internship 2027 is a fully funded internship opportunity for international students from around the world. The internship lasts 2 months and is open to Bachelor’s and […]",
+   "link": "https://opportunitiescorners.com/iris-internship-2027-in-singapore/",
+   "date": "2026-12-18",
+   "source": "Opportunities Corners"
+  },
+  {
+   "title": "UNIDIR Women in AI Bootcamp 2027 in Nairobi, Kenya: Apply for a Free International Training Programme on Artificial Intelligence, Military Applications and Global Security",
+   "excerpt": "Women diplomats and government representatives interested in artificial intelligence, international security, disarmament and emerging technologies have an opportunity to participate in the UNIDIR Women in AI Bootcamp: Nairobi Edition 2027. Organised by the United Nations Institute for Disarmament Research (UNIDIR) in collaboration with Kenya’s Ministry of Defence, the intensive training programme",
+   "link": "https://opportunitiesforyouth.org/2026/12/18/unidir-women-in-ai-bootcamp-2027-in-nairobi-kenya-apply-for-a-free-international-training-programme-on-artificial-intelligence-military-applications-and-global-security/",
+   "date": "2026-12-18",
+   "source": "Opportunities for Youth"
+  },
+  {
+   "title": "St. Gallen Global Ideas Competition 2027: Win a Share of CHF 20,000 and Attend the Fully Funded 56th St. Gallen Symposium in Switzerland",
+   "excerpt": "The St. Gallen Global Ideas Competition 2027 offers outstanding graduate and postgraduate students from around the world an opportunity to present innovative solutions to pressing global challenges, compete for a share of CHF 20,000 in prize money, and qualify for an expenses-covered participation at the prestigious 56th St. Gallen Symposium in Switzerland. Previously known as […]",
+   "link": "https://opportunitiesforyouth.org/2026/12/18/st-gallen-global-ideas-competition-2027-win-a-share-of-chf-20000-and-attend-the-fully-funded-56th-st-gallen-symposium-in-switzerland/",
+   "date": "2026-12-18",
+   "source": "Opportunities for Youth"
+  },
+  {
+   "title": "UNESCO Global Awards for Innovation in TVET 2027: Applications Open for Innovative Training Providers and Research Institutes Worldwide",
+   "excerpt": "Celebrating Innovation, Inclusion and Sustainability in Technical and Vocational Education and Training Technical and Vocational Education and Training (TVET) plays a critical role in preparing individuals for employment, entrepreneurship and meaningful participation in rapidly changing economies and societies. As technological advancements, climate change, digital transformation and evolving labo",
+   "link": "https://opportunitiesforyouth.org/2026/12/18/unesco-global-awards-for-innovation-in-tvet-2027-applications-open-for-innovative-training-providers-and-research-institutes-worldwide/",
+   "date": "2026-12-18",
+   "source": "Opportunities for Youth"
+  },
+  {
+   "title": "Westminster Foundation for Democracy Programme Manager, Africa Team 2027: UK-Based International Development Job Paying £40,000 Per Year",
+   "excerpt": "Are you an experienced programme management professional passionate about democracy, good governance, international development, and strengthening democratic institutions across Africa? Would you like to contribute to international development programmes that promote accountability, transparency, political participation, and sustainable development? The Westminster Foundation for Democracy (WFD) i",
+   "link": "https://opportunitiesforyouth.org/2026/12/18/westminster-foundation-for-democracy-programme-manager-africa-team-2027-uk-based-international-development-job-paying-40000-per-year/",
+   "date": "2026-12-18",
+   "source": "Opportunities for Youth"
+  },
+  {
+   "title": "Erasmus Mundus Human Response Joint Master Scholarship 2027–2029 in Europe and Africa – Fully Funded, €1,400 Monthly Stipend",
+   "excerpt": "The Erasmus Mundus Joint Master in Coordinated Humanitarian Response, Health and Displacement (Human Response) is now accepting applications for its 2027–2029 edition. This international master’s programme, funded by the European Union, offers an excellent opportunity for graduates and professionals interested in humanitarian action, global health, forced displacement, emergency response, and inte",
+   "link": "https://opportunitiesforyouth.org/2026/12/18/erasmus-mundus-human-response-joint-master-scholarship-2027-2029-in-europe-and-africa-fully-funded-e1400-monthly-stipend/",
+   "date": "2026-12-18",
+   "source": "Opportunities for Youth"
+  },
+  {
+   "title": "UNESCO Prize for Global Citizenship Education 2027: Apply for a US$50,000 Global Award Recognising Outstanding Initiatives Promoting Peace, Equality and Inclusive Education",
+   "excerpt": "The UNESCO Prize for Global Citizenship Education (GCED) 2027 is now open for applications and nominations, offering an important international opportunity for youth-led organisations, individuals, educational institutions, non-governmental organisations (NGOs) and other entities working to promote global citizenship education. Established in 2024 with the support of the Republic of Korea, the Pri",
+   "link": "https://opportunitiesforyouth.org/2026/12/18/unesco-prize-for-global-citizenship-education-2027-apply-for-a-us50000-global-award-recognising-outstanding-initiatives-promoting-peace-equality-and-inclusive-education/",
+   "date": "2026-12-18",
+   "source": "Opportunities for Youth"
+  },
+  {
+   "title": "Bayes Business School PhD Scholarships and Studentships 2027: Fully Funded Research Opportunities in Accounting, Finance, Actuarial Science and Management",
+   "excerpt": "Are you an ambitious graduate looking to pursue a PhD in Accounting, Finance, Actuarial Science, or Management at a leading UK business school? Bayes Business School is inviting applications for its October 2027 MPhil/PhD intake, offering prospective doctoral researchers the opportunity to undertake advanced academic research across four major disciplines. The PhD programme provides an […]",
+   "link": "https://opportunitiesforyouth.org/2026/12/18/bayes-business-school-phd-scholarships-and-studentships-2027-fully-funded-research-opportunities-in-accounting-finance-actuarial-science-and-management/",
+   "date": "2026-12-18",
+   "source": "Opportunities for Youth"
+  },
+  {
+   "title": "List of Christ Church, University of Oxford Graduate Scholarships in the UK 2027/28 Academic Year",
+   "excerpt": "Christ Church seeks academically exceptional applicants and offers a conducive environment for study. For tuition and funding details, refer to the University’s fees section. The college prioritizes financial support with various scholarships for new graduate students, including the BAME Scholarship in Law, Black Academic Futures Scholarships, and fully-funded options for Black and Refugee student",
+   "link": "https://www.afterschoolafrica.com/124773/christ-church-graduate-scholarships/",
+   "date": "2026-12-18",
+   "source": "After School Africa"
+  },
+  {
+   "title": "Imperial College London Skempton PhD Scholarships 2027–2028 in the UK",
+   "excerpt": "Imperial Home offers the Skempton Scholarship for postgraduate doctoral students, covering full tuition fees at the Home rate and providing a stipend at the UKRI rate annually. The scholarships are open to both Home and Overseas students, allowing full or part-time study. Applications are due by January 11, 2027, and are specifically available for applicants … Read more",
+   "link": "https://www.afterschoolafrica.com/124809/imperial-college-london-skempton-phd-scholarships/",
+   "date": "2026-12-18",
+   "source": "After School Africa"
+  },
+  {
+   "title": "DCU Empower Programme PhD Scholarships 2027 in Ireland (Research Ireland / Government of Ireland PhD Funding — €25,000/Year Stipend & Full Tuition)",
+   "excerpt": "Dublin City University’s Empower programme invites applications for the 2027 Futures Scholars and Futures Fellows Programmes, aimed at exceptional early career researchers. The initiative provides an outstanding experience to support a successful research journey, with PhD scholarships available across various research areas starting in September 2027. Application Deadline & Key Dates (September 2",
+   "link": "https://www.afterschoolafrica.com/124789/dublin-city-universitys-empower-programme/",
+   "date": "2026-12-18",
+   "source": "After School Africa"
+  },
+  {
+   "title": "Stipendium Hungaricum Scholarship 2027/2028 for Nigerians in Hungary (Tuition-Free, €120–€495/Month Stipend, Accommodation & Medical Insurance)",
+   "excerpt": "The Federal Government of Nigeria has opened applications for the 2027/2028 Stipendium Hungaricum Scholarship Programme, which offers eligible students tuition-free education and monthly stipends of €120 to €495 for undergraduate, master’s, and doctoral degrees at Hungarian universities. Funded by Hungary, the scholarship also covers accommodation and medical insurance. The Department of Scholarsh",
+   "link": "https://www.afterschoolafrica.com/124757/stipendium-hungaricum-scholarship-for-nigerians/",
+   "date": "2026-12-18",
+   "source": "After School Africa"
+  },
+  {
+   "title": "Woods Hole (WHOI) Summer Student Fellowship 2027 in the USA ($743/Week Stipend, Free Housing & $740 Travel Allowance)",
+   "excerpt": "Woods Hole (WHOI) Summer Student Fellowships are awarded to undergraduate students who will have completed their junior year at colleges or universities by the start of the fellowship period. The program is designed for students to participate in the last summer of their undergraduate years. Application Deadline & Key Dates (Summer 2027 Cohort): Application Closing … Read more",
+   "link": "https://www.afterschoolafrica.com/124785/woods-hole-whoi-summer-student-fellowship/",
+   "date": "2026-12-18",
+   "source": "After School Africa"
+  },
+  {
+   "title": "Atlantic Fellows for Racial Equity (AFRE) Fellowship Experience 2027–2028 at 21Hundred (Up to $10,000)",
+   "excerpt": "Applications are open to join the Atlantic Fellows for Racial Equity (AFRE) programme at 21Hundred. The Fellowship Experience is a journey of learning, imagination and growth. It is designed to support racial justice leaders to deepen their leadership, grapple with the global complexities of race, and nurture their vision for Black flourishing. Application Deadline & … Read more",
+   "link": "https://www.afterschoolafrica.com/78010/atlantic-fellows-programme/",
+   "date": "2026-12-18",
+   "source": "After School Africa"
+  },
+  {
+   "title": "SPI Summer Peacebuilding Institute 2027 in USA (Funded)",
+   "excerpt": "To all young, aspiring professionals working to create positive change in their communities and seeking international opportunities to strengthen their peacebuilding skills, we are here with an exciting summer program in the United States designed for you! Applications are invited for SPI Summer Peacebuilding Institute 2027, a month-long intensive program offered by Eastern Mennonite University […",
+   "link": "https://opportunitiesradar.com/spi-summer-peacebuilding-institute-2027/",
+   "date": "2026-12-18",
+   "source": "Opportunities Radar"
+  },
+  {
+   "title": "Youth Development Forum 2027 in New York, USA (Funded)",
+   "excerpt": "To all the young changemakers seeking international opportunities to strengthen their leadership skills, we are here with an exciting international conference in the United States, designed for you. Call for applications to the Youth Development Forum 2027 in the United States. A fully funded international youth leadership conference organized by the Center for Global Dialogue and Leadership (CGDL",
+   "link": "https://opportunitiesradar.com/youth-development-forum-2027/",
+   "date": "2026-12-18",
+   "source": "Opportunities Radar"
+  },
+  {
+   "title": "NIG Summer Internship 2027 in Japan | NIG-INTERN2027",
+   "excerpt": "The National Institute of Genetics (NIG) and Genetics program (Sokendai) offers this research internship in Japan. NIG Internship 2027 is open to both undergraduate and graduate students. International students from all over the world can apply for this research internship program. The NIG internship for international students in Japan is highly competitive. Students who are […]",
+   "link": "https://www.opportunitiescircle.com/nig-summer-internship-program-in-japan/",
+   "date": "2026-12-18",
+   "source": "Opportunities Circle"
+  },
+  {
+   "title": "University of Debrecen Stipendium Hungaricum Scholarship 2027 | Fully Funded",
+   "excerpt": "University of Debrecen Stipendium Hungaricum Scholarship 2027 is an excellent opportunity for undergraduate, master’s, and doctoral (Ph.D.) students who want to study in Hungary. The University of Debrecen Scholarship in Hungary is a fully funded scholarship in Europe that will allow students to study in Europe for free. The University of Debrecen is a top […]",
+   "link": "https://www.opportunitiescircle.com/university-of-debrecen-stipendium-hungaricum-scholarship/",
+   "date": "2026-12-18",
+   "source": "Opportunities Circle"
+  },
+  {
+   "title": "TechLeaders Critical Emerging Technologies Exchange 2027 in the USA (Fully Funded)",
+   "excerpt": "TechLeaders Critical Emerging Technologies Exchange 2027 in the USA (Fully Funded) The TechLeaders: Critical Emerging Technologies Exchange 2027 is a fully funded professional exchange programme sponsored by the U.S. Department of State and implemented by American Councils for International Education. The programme brings together emerging technology professionals aged 25–40 from 16 eligible count",
+   "link": "https://oyaop.com/opportunity/exchange-programs/techleaders-critical-emerging-technologies-exchange-2027-in-the-usa-fully-funded-2/",
+   "date": "2026-12-18",
+   "source": "Oya Opportunities"
+  },
+  {
+   "title": "SOAS University of London CAMHRA Scholarship in UK 2027 | Fully Funded",
+   "excerpt": "The SOAS University of London CAMHRA Scholarship covers full tuition fees for a master’s degree in the anthropology of mental health in London. It is offered by the Centre for Anthropology and Mental Health Research in Action (CAMHRA), a research centre at SOAS funded by UK Research and Innovation (UKRI). Scholars study the MA Medical […]",
+   "link": "https://www.scholarshipregion.com/soas-university-of-london-camhra-scholarship/",
+   "date": "2026-12-18",
+   "source": "Scholarship Region"
+  },
+  {
+   "title": "2027 Erasmus Mundus SPOT Scholarship in Europe | Fully Funded",
+   "excerpt": "The Erasmus Mundus SPOT Scholarship fully funds a two-year master’s in Social Psychology of Transformation across Europe. Scholars receive €1,400 every month for up to 24 months, a total of €33,600, and pay no tuition, insurance or administrative fees. Visa and residence permit costs are reimbursed as well. Psychology graduates from every country can […]",
+   "link": "https://www.scholarshipregion.com/erasmus-mundus-spot-scholarship/",
+   "date": "2026-12-18",
+   "source": "Scholarship Region"
   },
   {
    "title": "2027 TKA Solid Foundation Scholarship for Nigerian University/Polytechnic Students",
@@ -559,6 +727,69 @@
    "link": "https://www.scholarshipregion.com/university-of-tokyo-summer-internship/",
    "date": "2026-12-17",
    "source": "Scholarship Region"
+  },
+  {
+   "title": "CodePath Spring 2027: Free Online Coding and AI Engineering Courses to Launch Your Tech Career",
+   "excerpt": "Are you an aspiring software engineer, computer science student, recent graduate, or early-career professional looking to break into the technology industry? Do you want to develop in-demand technical skills, gain practical coding experience, and prepare for employment at leading technology companies without paying expensive course fees? The CodePath Spring 2027 Programme offers an exciting opport",
+   "link": "https://opportunitiesforyouth.org/2026/12/17/codepath-spring-2027-free-online-coding-and-ai-engineering-courses-to-launch-your-tech-career/",
+   "date": "2026-12-17",
+   "source": "Opportunities for Youth"
+  },
+  {
+   "title": "Fully Funded PhD Opportunities at Imperial College London 2027: Explore 50+ Research Projects in Climate Change, Sustainability and Environmental Science",
+   "excerpt": "Are you an aspiring researcher passionate about climate change, environmental sustainability, clean energy, or tackling global environmental challenges? Imperial College London is inviting applications for its 2027 Grantham Foundation-funded PhD opportunities, offering an exciting opportunity to pursue doctoral research at one of the world’s leading universities. Through its Grantham Institute – C",
+   "link": "https://opportunitiesforyouth.org/2026/12/17/fully-funded-phd-opportunities-at-imperial-college-london-2027-explore-50-research-projects-in-climate-change-sustainability-and-environmental-science/",
+   "date": "2026-12-17",
+   "source": "Opportunities for Youth"
+  },
+  {
+   "title": "SOAS CAMHRA Master’s Scholarships 2027/2028: Fully Funded Tuition for MA and MRes Students in Medical Anthropology and Mental Health",
+   "excerpt": "Are you interested in pursuing postgraduate studies in medical anthropology, mental health research or social anthropology? The Centre for Anthropology and Mental Health Research in Action (CAMHRA) at SOAS University of London is inviting applications for its 2027/2028 CAMHRA Master’s Scholarships, offering successful applicants full tuition fee support to undertake selected MA and MRes programmes",
+   "link": "https://opportunitiesforyouth.org/2026/12/17/soas-camhra-masters-scholarships-2027-2028-fully-funded-tuition-for-ma-and-mres-students-in-medical-anthropology-and-mental-health/",
+   "date": "2026-12-17",
+   "source": "Opportunities for Youth"
+  },
+  {
+   "title": "Aspen Institute Germany RESET 2027 Exchange Program: Fully Funded Transatlantic Democracy Program in Germany and the USA for Young Political Leaders (Travel, Accommodation and Meals Covered)",
+   "excerpt": "Applications are now open for the RESET 2027 – Reimagining the Transatlantic Future: Strategic Exchange for Political Youth from the Heartlands to the Hinterlands, an international exchange program organized by Aspen Institute Germany. The program brings together young political leaders from Germany and the United States to explore the future of democracy, strengthen transatlantic cooperation, […]",
+   "link": "https://opportunitiesforyouth.org/2026/12/17/aspen-institute-germany-reset-2027-exchange-program-fully-funded-transatlantic-democracy-program-in-germany-and-the-usa-for-young-political-leaders-travel-accommodation-and-meals-covered/",
+   "date": "2026-12-17",
+   "source": "Opportunities for Youth"
+  },
+  {
+   "title": "Columbia Climate School Global Impact Lab Accelerator 2027: Apply for Up to $50,000 in Grant Funding to Develop Innovative Climate and Sustainability Solutions",
+   "excerpt": "Overview: Columbia University Opens Applications for the Global Impact Lab Accelerator Fall 2027 Are you a researcher, entrepreneur, startup founder, nonprofit leader, or impact-driven professional working on innovative solutions to climate change, environmental sustainability, or pressing societal challenges? The Columbia Climate School Global Impact Lab Accelerator 2027 offers an opportunity to ",
+   "link": "https://opportunitiesforyouth.org/2026/12/17/columbia-climate-school-global-impact-lab-accelerator-2027-apply-for-up-to-50000-in-grant-funding-to-develop-innovative-climate-and-sustainability-solutions/",
+   "date": "2026-12-17",
+   "source": "Opportunities for Youth"
+  },
+  {
+   "title": "WHO Internship 2027 in Switzerland: Performance, Financing and Delivery – A 24-Week Opportunity in Global Health Policy and Health Economics",
+   "excerpt": "Are you a university student or recent graduate interested in global health, health economics, public health policy, healthcare financing, and international development? The World Health Organization (WHO) is offering an exciting 24-week internship opportunity within its Performance, Financing and Delivery (PFD) Department at its headquarters in Geneva, Switzerland. The WHO Internship – Performanc",
+   "link": "https://opportunitiesforyouth.org/2026/12/17/who-internship-2027-in-switzerland-performance-financing-and-delivery-a-24-week-opportunity-in-global-health-policy-and-health-economics/",
+   "date": "2026-12-17",
+   "source": "Opportunities for Youth"
+  },
+  {
+   "title": "Columbia University SPS CUNY Fellowship 2027: Fully Funded Master’s Scholarship in the United States for Recent CUNY Graduates",
+   "excerpt": "The Columbia University School of Professional Studies (SPS) CUNY Fellowship 2027 is an exciting graduate funding opportunity designed to support outstanding recent graduates of the City University of New York (CUNY) who wish to pursue postgraduate education at one of the world’s leading universities. Through this prestigious fellowship, eligible students can access fully funded master’s-level […]",
+   "link": "https://opportunitiesforyouth.org/2026/12/17/columbia-university-sps-cuny-fellowship-2027-fully-funded-masters-scholarship-in-the-united-states-for-recent-cuny-graduates/",
+   "date": "2026-12-17",
+   "source": "Opportunities for Youth"
+  },
+  {
+   "title": "Master of Science in Global Health Delivery (MGHD) at UGHE: An 18-Month Advanced Programme Preparing Global Health Leaders to Transform Healthcare Worldwide",
+   "excerpt": "The University of Global Health Equity (UGHE) offers the Master of Science in Global Health Delivery (MGHD), its flagship academic programme designed to develop a new generation of skilled, innovative and multidisciplinary leaders capable of transforming healthcare delivery across the world. Modelled after a similar programme at Harvard Medical School, the MGHD provides a distinctive […]",
+   "link": "https://opportunitiesforyouth.org/2026/12/17/master-of-science-in-global-health-delivery-mghd-at-ughe-an-18-month-advanced-programme-preparing-global-health-leaders-to-transform-healthcare-worldwide/",
+   "date": "2026-12-17",
+   "source": "Opportunities for Youth"
+  },
+  {
+   "title": "World Bank Group Pioneers Spring/Summer Cycle 2027: Internship Information Session for Students and Aspiring International Development Professionals",
+   "excerpt": "The World Bank Group Pioneers Spring/Summer Cycle 2027 Internship Information Session offers students and aspiring professionals an opportunity to learn more about career opportunities at the World Bank Group, understand the organisation’s recruitment expectations, and gain insights into the skills required to build a career in international development, economics, finance, and other professional ",
+   "link": "https://opportunitiesforyouth.org/2026/12/17/world-bank-group-pioneers-spring-summer-cycle-2027-internship-information-session-for-students-and-aspiring-international-development-professionals/",
+   "date": "2026-12-17",
+   "source": "Opportunities for Youth"
   },
   {
    "title": "Instituut Gak Fellowship at NIAS 2027-2028 (Stipend available)",
@@ -1054,6 +1285,13 @@
    "title": "Smithsonian National Air and Space Museum Summer Internships 2027 in the USA – Fully Paid Internship with $8,000 Stipend",
    "excerpt": "The Smithsonian National Air and Space Museum Summer Internships 2027 offer an excellent opportunity for undergraduate and graduate students to gain professional experience at one of the world’s most renowned museums. These paid internships provide students with hands-on experience in museum operations, scientific research, aviation, space exploration, education, communications, digital media, cur",
    "link": "https://opportunitiesforyouth.org/2026/12/16/smithsonian-national-air-and-space-museum-summer-internships-2027-in-the-usa-fully-paid-internship-with-8000-stipend/",
+   "date": "2026-12-16",
+   "source": "Opportunities for Youth"
+  },
+  {
+   "title": "Nkabom @UG Research Grants 2027: Apply for Up to GHS 50,000 to Support Your PhD Research in Agriculture, Nutrition and Agri-Food Systems at the University of Ghana",
+   "excerpt": "The Nkabom Collaborative at the University of Ghana (UG), in partnership with the Mastercard Foundation, has announced a new call for applications for its Nkabom @UG Research Grants for PhD Candidates in Agri-Food Systems. The initiative seeks to support Ghanaian doctoral researchers working on innovative research projects that address challenges and create opportunities within Ghana’s […]",
+   "link": "https://opportunitiesforyouth.org/2026/12/16/nkabom-ug-research-grants-2027-apply-for-up-to-ghs-50000-to-support-your-phd-research-in-agriculture-nutrition-and-agri-food-systems-at-the-university-of-ghana/",
    "date": "2026-12-16",
    "source": "Opportunities for Youth"
   },
@@ -2687,13 +2925,6 @@
    "link": "https://www.opportunitiesforafricans.com/the-twas-fapesp-postdoctoral-fellowship-programme-2027-for-developing-countries/",
    "date": "2026-12-10",
    "source": "Opportunities for Africans"
-  },
-  {
-   "title": "Youth Empowerment Fellowship Türkiye 2027 (Fully Funded)",
-   "excerpt": "Applications are now open for the Youth Empowerment Fellowship Türkiye 2027, an international youth gathering hosted by Global Youth Network (GYN) and UNU Global Health. The four-day fellowship will take place in Istanbul, Türkiye, from 15 to 18 April 2027, bringing together 120 young leaders, students, professionals, changemakers, and emerging policymakers from around the world. […]",
-   "link": "https://opportunitiescorners.com/yef-turkiye-2027/",
-   "date": "2026-12-10",
-   "source": "Opportunities Corners"
   },
   {
    "title": "AstraZeneca Graduate Programmes 2027: 15+ Graduate Job Opportunities in the UK, Sweden and USA",
@@ -20775,27 +21006,6 @@
    "link": "https://andpurpose.world/know-india-programme-89th-edition-for-scholars-and-innovators-guinea/",
    "date": "2026-08-21",
    "source": "&Purpose"
-  },
-  {
-   "title": "17 Climate Tech Fellowships for Scientists and Entrepreneurs",
-   "excerpt": "Climate technology is creating new opportunities for scientists, researchers, entrepreneurs, and emerging leaders to tackle urgent climate and energy challenges. This list of climate tech…",
-   "link": "https://www.profellow.com/fellowships/climate-tech-fellowships-for-scientists-and-entrepreneurs/",
-   "date": "2026-08-20",
-   "source": "ProFellow"
-  },
-  {
-   "title": "Google PhD Student Researcher Program 2026 | Paid Internship",
-   "excerpt": "Good news for those looking for Google internships! Google PhD Student Researcher Program 2026 is an excellent opportunity. This program is open to students enrolled in a PhD program in Computer Science or a relevant field. Through this Student Researcher Program, applicants will be able to work at one of the top organizations in the world and gain […]",
-   "link": "https://www.opportunitiescircle.com/google-phd-student-researcher-program/",
-   "date": "2026-08-20",
-   "source": "Opportunities Circle"
-  },
-  {
-   "title": "MIT Free Online Courses 2026 | Learn from MIT for Free (With and Without Certificates)",
-   "excerpt": "Access MIT free online courses 2026 from the world’s #1 university. MIT OpenCourseWare offers 2,500+ free courses with no registration. MITx Online offers MIT certificates for a low fee. Start learning at ocw.mit.edu — no deadline, no fees, open worldwide.",
-   "link": "https://opportunitiesnexus.com/mit-free-online-courses-2026/",
-   "date": "2026-08-20",
-   "source": "Opportunities Nexus"
   }
  ]
 }
