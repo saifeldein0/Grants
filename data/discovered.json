@@ -1,26 +1,47 @@
 {
- "generated": "2026-12-19T10:10:40+00:00",
+ "generated": "2026-12-20T10:17:17+00:00",
  "sources": {
-  "Opportunity Desk": "failed: TimeoutError",
+  "Opportunity Desk": "ok (+17)",
   "Opportunities for Africans": "ok (+55)",
   "Scholars4Dev": "ok (+5)",
-  "Opportunities Corners": "ok (+32)",
-  "ProFellow": "ok (+56)",
-  "Opportunities for Youth": "ok (+21)",
-  "After School Africa": "ok (+24)",
+  "Opportunities Corners": "ok (+31)",
+  "ProFellow": "ok (+57)",
+  "Opportunities for Youth": "ok (+5)",
+  "After School Africa": "ok (+18)",
   "Opportunities Feed": "ok (+9)",
-  "Opportunities Radar": "ok (+23)",
+  "Opportunities Radar": "ok (+22)",
   "Opportunities Circle": "ok (+18)",
-  "Opportunities Nexus": "ok (+25)",
+  "Opportunities Nexus": "ok (+27)",
   "Oya Opportunities": "ok (+34)",
   "Persmind": "ok (+2)",
   "Mladiinfo": "ok (+116)",
-  "Scholarship Region": "ok (+16)",
+  "Scholarship Region": "ok (+14)",
   "Greatyop": "ok (+93)",
-  "fundsforNGOs": "ok (+9)",
+  "fundsforNGOs": "ok (+10)",
   "&Purpose": "ok (+49)"
  },
  "items": [
+  {
+   "title": "Erasmus Mundus and European Joint Master’s Opportunities 2027: Applications Open for FIPDes and BIOCEB Programmes",
+   "excerpt": "Students seeking international higher education opportunities in Europe can explore two specialised European joint master’s programmes currently accepting applications for their upcoming 2027 academic intake. The FIPDes (Food Innovation and Product Design) and BIOCEB programmes offer opportunities for prospective applicants interested in developing advanced academic knowledge and professional expe",
+   "link": "https://opportunitiesforyouth.org/2026/12/20/erasmus-mundus-and-european-joint-masters-opportunities-2027-applications-open-for-fipdes-and-bioceb-programmes/",
+   "date": "2026-12-20",
+   "source": "Opportunities for Youth"
+  },
+  {
+   "title": "WiDS Scholarship and CGAI Fellowship 2027 in Canada – Up to CAD $10,000",
+   "excerpt": "WiDS Scholarship and CGAI Fellowship 2027 in Canada – Up to CAD $10,000 The 2027 Women in Defence and Security (WiDS) Scholarship and Canadian Global Affairs Institute (CGAI) Fellowship is an opportunity supporting women pursuing higher education and careers related to Canada’s defence, security and resilience sectors. Organized by Women in Defence and Security (WiDS), […]",
+   "link": "https://oyaop.com/opportunity/scholarships-and-fellowships/wids-scholarship-and-cgai-fellowship-2027-in-canada-up-to-cad-10000/",
+   "date": "2026-12-20",
+   "source": "Oya Opportunities"
+  },
+  {
+   "title": "20+ Small Grants for Women’s Rights, Leadership & Gender Equality – Up to USD 50,000",
+   "excerpt": "[December 2026] Women’s empowerment goes beyond equal rights – it also means creating opportunities for women to lead, learn, earn and participate in decision-making. This collection brings together 20+ funding opportunities supporting initiatives focused on women’s rights, leadership, education, economic independence and gender equality. With grants of up to USD 50,000, these opportunities can he",
+   "link": "https://www2.fundsforngos.org/listing/20-small-grants-for-womens-rights-leadership-gender-equality-up-to-usd-50000/",
+   "date": "2026-12-20",
+   "source": "fundsforNGOs"
+  },
   {
    "title": "Youth Empowerment Fellowship Türkiye 2027 (Fully Funded)",
    "excerpt": "Applications are now open for the fully funded Youth Empowerment Fellowship Türkiye 2027, an international youth gathering hosted by Global Youth Network (GYN) and UNU Global Health. The four-day fellowship will take place in Istanbul, Türkiye, from 15 to 18 April 2027, bringing together 120 young leaders, students, professionals, changemakers, and emerging policymakers from around […]",
@@ -41,6 +62,55 @@
    "link": "https://opportunitiesradar.com/nus-iris-internship-2027/",
    "date": "2026-12-19",
    "source": "Opportunities Radar"
+  },
+  {
+   "title": "NIG Summer Internship 2027 in Japan (Funded)",
+   "excerpt": "Another Summer Internship in Japan has been announced. Applications are now open for the NIG Summer Internship 2027 in Japan. This Summer Internship is open to international students worldwide. The internship lasts approximately 40 days, from June 14 to July 23, 2027. The Internship is open to bachelor’s and Master’s students who wish to gain research experience. All Interns will conduct […]",
+   "link": "https://opportunitiescorners.com/nig-summer-internship-2027/",
+   "date": "2026-12-19",
+   "source": "Opportunities Corners"
+  },
+  {
+   "title": "Emerson Collective Summer Internship Programme 2027: Earn $25 Per Hour Working on Education, Climate, Health, Social Impact and More",
+   "excerpt": "The Emerson Collective Summer Internship Programme 2027 offers college students an opportunity to gain hands-on professional experience through paid summer placements with Emerson Collective and its established partner organisations. Successful interns will work on projects connected to important social challenges, including education, health, climate, public policy, community development, technol",
+   "link": "https://opportunitiesforyouth.org/2026/12/19/emerson-collective-summer-internship-programme-2027-earn-25-per-hour-working-on-education-climate-health-social-impact-and-more/",
+   "date": "2026-12-19",
+   "source": "Opportunities for Youth"
+  },
+  {
+   "title": "NIG Summer Internship 2027 in Japan (Funded) – Open to All Nationals",
+   "excerpt": "One of the most anticipated summer internships for international students in Japan is now open for applications. You heard it right! The National Institute of Genetics (NIG) is pleased to announce the call for applications for its flagship “NIG Summer Internship 2027”. A fully funded summer internship in Japan, organized by the NIG, is designed […]",
+   "link": "https://opportunitiesradar.com/nig-summer-internship-2027/",
+   "date": "2026-12-19",
+   "source": "Opportunities Radar"
+  },
+  {
+   "title": "USTC Fellowship Program 2027 in China – Fully Funded",
+   "excerpt": "Want to pursue your higher education at one of China’s leading research institutes with financial support? Here is an exciting opportunity. The University of Science & Technology (USTC) has announced applications for its flagship “USTC Fellowship Program 2027.” Under this fellowship scheme, USTC offers funding opportunities to international students to study undergraduate, master’s, and PhD […]",
+   "link": "https://opportunitiesradar.com/ustc-fellowship-program-2027/",
+   "date": "2026-12-19",
+   "source": "Opportunities Radar"
+  },
+  {
+   "title": "BDSY Summer Program 2027 in USA | Fully Funded",
+   "excerpt": "The BDSY Summer Program 2027 at Yale University is now open and invites international students and U.S. students to apply for a funded summer program in the USA. Yale University offers the Big Data Summer Immersion (BDSY) Program as an intensive, interdisciplinary six-week summer research program that begins with a virtual component on June 14, […]",
+   "link": "https://www.opportunitiescircle.com/bdsy-summer-program/",
+   "date": "2026-12-19",
+   "source": "Opportunities Circle"
+  },
+  {
+   "title": "Master Mind Scholarships 2027-2028 in Belgium",
+   "excerpt": "Good news for all those looking to study in Belgium. The Master Mind Scholarships 2027-2028 are an excellent opportunity to pursue higher education in Europe. This funded scholarship in Belgium is available to international students from all over the world to start their master’s degree in a European country. The Flemish Ministry of Education and […]",
+   "link": "https://www.opportunitiescircle.com/master-mind-scholarships-in-belgium/",
+   "date": "2026-12-19",
+   "source": "Opportunities Circle"
+  },
+  {
+   "title": "Branco Weiss Fellowship 2027: Up to CHF 600,000 for Early-Career Postdocs Worldwide",
+   "excerpt": "Branco Weiss Fellowship 2027: a project grant of up to CHF 600,000 over up to five years for postdocs of any nationality and discipline, at any academic host worldwide. Administered by ETH Zurich. Eligibility, documents, timeline and the 15 January 2027 deadline.",
+   "link": "https://opportunitiesnexus.com/branco-weiss-fellowship/",
+   "date": "2026-12-19",
+   "source": "Opportunities Nexus"
   },
   {
    "title": "WiDS Scholarship and CGAI Fellowship 2027",
@@ -20964,48 +21034,6 @@
    "link": "https://opportunitiesradar.com/ec-blue-book-traineeship-program-2027/",
    "date": "2026-08-22",
    "source": "Opportunities Radar"
-  },
-  {
-   "title": "KAUST Scholarship 2027 in Saudi Arabia (Fully Funded)",
-   "excerpt": "Looking for a fully funded scholarship to study in Saudi Arabia? Apply now for the KAUST Scholarship 2027. Applications for the King Abdullah University of Science and Technology (KAUST) 2027 entry are now open. KAUST is one of Saudi Arabia’s leading research universities, offering graduate programs in science, engineering, technology, and related fields. The KAUST […]",
-   "link": "https://opportunitiescorners.com/kaust-scholarship-2027/",
-   "date": "2026-08-21",
-   "source": "Opportunities Corners"
-  },
-  {
-   "title": "CRG Undergraduate and Master’s Fellowships 2026/2027: 10 Funded Research Opportunities in Barcelona",
-   "excerpt": "The Centre for Genomic Regulation (CRG) in Barcelona, Spain, is offering 10 fellowship opportunities for undergraduate and MSc students for the 2026/2027 academic year. The opportunities are designed for motivated students who want to gain hands-on research experience in an international scientific environment and develop skills relevant to future scientific and research careers. The CRG […]",
-   "link": "https://opportunitiesforyouth.org/2026/08/21/undergraduate-masters-research-centre-for-genomic-regulation-crg-barcelona/",
-   "date": "2026-08-21",
-   "source": "Opportunities for Youth"
-  },
-  {
-   "title": "Kaggle Free Data Science Course Applications Open 2026",
-   "excerpt": "Kaggle Free has highlighted a collection of free Data Science and Machine Learning courses from some…",
-   "link": "https://opportunitiesfeed.com/2026/08/21/kaggle-free/",
-   "date": "2026-08-21",
-   "source": "Opportunities Feed"
-  },
-  {
-   "title": "Russian Open Doors Scholarship 2027 | Study Free in Russia",
-   "excerpt": "Want to pursue higher education in Russia without worrying about finances? Applications are now open for the Russian Open Doors Scholarship 2027, a prestigious Russian scholarship program that offers a chance for tuition-free education and a research career in Russia. Organized by the Global University Association, the scholarship offers talented international students and researchers from […]",
-   "link": "https://opportunitiesradar.com/russian-open-doors-scholarship-2027/",
-   "date": "2026-08-21",
-   "source": "Opportunities Radar"
-  },
-  {
-   "title": "APSIG 2026 Fellowship | Asia Pacific School on Internet Governance",
-   "excerpt": "APSIG 2026 Fellowship | Asia Pacific School on Internet Governance The Asia Pacific School on Internet Governance (APSIG) 2026 Fellowship is an opportunity for young professionals, emerging leaders and Internet Governance enthusiasts from the Asia-Pacific region to develop their knowledge, skills and networks in the rapidly evolving field of Internet Governance. APSIG is a regional […]",
-   "link": "https://oyaop.com/opportunity/scholarships-and-fellowships/apsig-2026-fellowship-asia-pacific-school-on-internet-governance/",
-   "date": "2026-08-21",
-   "source": "Oya Opportunities"
-  },
-  {
-   "title": "Know India Programme 89th Edition for Scholars and Innovators (Guinea)",
-   "excerpt": "[vc_row type=”in_container” full_screen_row_position=”middle” column_margin=”default” column_direction=”default” column_direction_tablet=”default” column_direction_phone=”default” scene_position=”center” scale_desktop=”0.8″ text_color=”dark” text_align=”center” row_border_radius=”none” row_border_radius_applies=”bg” zindex=”auto” overflow=”hidden” advanced_gradient_angle=”0″ overlay_strength=”0.3″",
-   "link": "https://andpurpose.world/know-india-programme-89th-edition-for-scholars-and-innovators-guinea/",
-   "date": "2026-08-21",
-   "source": "&Purpose"
   }
  ]
 }
