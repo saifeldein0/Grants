@@ -1,26 +1,194 @@
 {
- "generated": "2026-12-20T10:17:17+00:00",
+ "generated": "2026-12-21T11:55:17+00:00",
  "sources": {
-  "Opportunity Desk": "ok (+17)",
-  "Opportunities for Africans": "ok (+55)",
-  "Scholars4Dev": "ok (+5)",
-  "Opportunities Corners": "ok (+31)",
-  "ProFellow": "ok (+57)",
+  "Opportunity Desk": "failed: TimeoutError",
+  "Opportunities for Africans": "failed: TimeoutError",
+  "Scholars4Dev": "ok (+7)",
+  "Opportunities Corners": "ok (+30)",
+  "ProFellow": "failed: HTTPError",
   "Opportunities for Youth": "ok (+5)",
-  "After School Africa": "ok (+18)",
-  "Opportunities Feed": "ok (+9)",
-  "Opportunities Radar": "ok (+22)",
-  "Opportunities Circle": "ok (+18)",
-  "Opportunities Nexus": "ok (+27)",
-  "Oya Opportunities": "ok (+34)",
+  "After School Africa": "ok (+20)",
+  "Opportunities Feed": "failed: HTTPError",
+  "Opportunities Radar": "failed: HTTPError",
+  "Opportunities Circle": "failed: HTTPError",
+  "Opportunities Nexus": "failed: URLError",
+  "Oya Opportunities": "ok (+36)",
   "Persmind": "ok (+2)",
-  "Mladiinfo": "ok (+116)",
-  "Scholarship Region": "ok (+14)",
-  "Greatyop": "ok (+93)",
-  "fundsforNGOs": "ok (+10)",
-  "&Purpose": "ok (+49)"
+  "Mladiinfo": "failed: URLError",
+  "Scholarship Region": "ok (+16)",
+  "Greatyop": "failed: HTTPError",
+  "fundsforNGOs": "ok (+25)",
+  "&Purpose": "failed: URLError"
  },
  "items": [
+  {
+   "title": "TaiwanICDF International Higher Education Scholarship Program",
+   "excerpt": "2027 TaiwanICDF Scholarships are open to citizens of TaiwanICDF partner countries. The fully funded scholarships are towards English-taught Bachelor’s, Master’s and PhD programmes at partner universities in Taiwan. Deadline is 15 March 2027. Read more »",
+   "link": "https://www.scholars4dev.com/taiwan-scholarships-for-international-students/",
+   "date": "2026-12-21",
+   "source": "Scholars4Dev"
+  },
+  {
+   "title": "Joint Japan World Bank Graduate Scholarship Program",
+   "excerpt": "2027-28 Joint Japan/World Bank Graduate Scholarships are open to mid-career professionals from eligible developing countries. The scholarships are towards development-related Master’s programmes at participating universities in the USA, Europe, Africa, Japan and Australia. Application windows are 18 January to 26 February 2027 and 29 March to 21 May 2027, depending on the programme. Read more »",
+   "link": "https://www.scholars4dev.com/japan-world-bank-graduate-scholarships-for-development-related-studies/",
+   "date": "2026-12-21",
+   "source": "Scholars4Dev"
+  },
+  {
+   "title": "Top 10 Scholarships in Denmark for International Students",
+   "excerpt": "Do you want to study in Denmark in 2027? Know more about the top 10 scholarships in Denmark for international students from outside the EU/EEA, which waive tuition fees and in many cases add a monthly grant for living costs. Read more »",
+   "link": "https://www.scholars4dev.com/scholarships-in-denmark-for-international-students/",
+   "date": "2026-12-21",
+   "source": "Scholars4Dev"
+  },
+  {
+   "title": "Global Undergraduate Exchange Program (Global UGRAD)",
+   "excerpt": "Global UGRAD scholarships for 2027-28 are open to undergraduate students from participating countries. The scholarships cover one semester of non-degree study at a US college or university, with travel, tuition, room and board, insurance and a stipend. Deadline is 11 January 2027. Read more »",
+   "link": "https://www.scholars4dev.com/global-undergraduate-exchange-program-global-ugrad/",
+   "date": "2026-12-21",
+   "source": "Scholars4Dev"
+  },
+  {
+   "title": "Government of Flanders Master Mind Scholarships for International Students",
+   "excerpt": "2027-2028 Master Mind Scholarships are open to international students from all countries except Russia. The scholarships are towards a Masters Degree in eligible fields of study offered at participating Flemish institutions in Belgium. Each host institution sets its own deadline, for example 15 January 2027 at KU Leuven and 1 February 2027 at the University of Antwerp. Read more »",
+   "link": "https://www.scholars4dev.com/government-of-flanders-master-mind-scholarships-for-international-students/",
+   "date": "2026-12-21",
+   "source": "Scholars4Dev"
+  },
+  {
+   "title": "Summer Peacebuilding Institute (SPI) 2027 in the USA – Scholarships and Fully Funded Fellowships",
+   "excerpt": "Summer Peacebuilding Institute (SPI) 2027 in the USA – Scholarships and Fully Funded Fellowships The Summer Peacebuilding Institute (SPI) 2027 at Eastern Mennonite University offers an international learning and professional development opportunity for people working in peacebuilding, conflict transformation, social justice and community development. Organized through EMU’s Center for Justice and ",
+   "link": "https://oyaop.com/opportunity/exchange-programs/summer-peacebuilding-institute-spi-2027-in-the-usa-scholarships-and-fully-funded-fellowships/",
+   "date": "2026-12-21",
+   "source": "Oya Opportunities"
+  },
+  {
+   "title": "2027 Loughborough Development Trust Africa Scholarship in UK | Fully Funded",
+   "excerpt": "The Loughborough Development Trust Africa Scholarship is a fully funded award for African students who want to study a master’s degree in the UK. Now called the Loughborough-Ferguson Trust African Scholarship, it covers 100% of tuition fees and provides money for living expenses for one year. Outstanding graduates who live in Africa and hold an […]",
+   "link": "https://www.scholarshipregion.com/development-trust-africa-scholarship/",
+   "date": "2026-12-21",
+   "source": "Scholarship Region"
+  },
+  {
+   "title": "AQT Quantum PhD Studentships in UK 2027 | Fully Funded",
+   "excerpt": "The AQT Quantum PhD Studentships offer fully funded four-year PhDs in quantum science and technology in Scotland. They are run by the University of Glasgow, Heriot-Watt University and the University of Strathclyde, with funding from UKRI EPSRC. Each studentship covers full tuition fees, including the international rate, a tax-free stipend of about £21,805 a year […]",
+   "link": "https://www.scholarshipregion.com/aqt-quantum-phd-studentships/",
+   "date": "2026-12-21",
+   "source": "Scholarship Region"
+  },
+  {
+   "title": "Call for Applications: IOTPD Philippe Braunschweig Grant",
+   "excerpt": "The IOTPD Philippe Braunschweig Grant, offered by the International Organization for the Transition of Professional Dancers (IOTPD), provides financial support to professional dancers who are transitioning to a new career. Designed for dancers with international careers who do not qualify for retraining support in any single country, this annual grant offers up to €5,000. Applications are due by 3",
+   "link": "https://www2.fundsforngos.org/employment-labor-2/call-for-applications-iotpd-philippe-braunschweig-grant/",
+   "date": "2026-12-21",
+   "source": "fundsforNGOs"
+  },
+  {
+   "title": "CFPs: International Leading Researchers Program",
+   "excerpt": "The 2232-A Uluslararası Lider Araştırmacılar Programı, offered by the Scientific and Technological Research Council of Turkey (TÜBİTAK), aims to attract international researchers with significant scientific and technological expertise to work in Turkey. The 2026 call for this program is now open, with applications accepted until 22 February 2027.",
+   "link": "https://www2.fundsforngos.org/fellowships/cfps-international-leading-researchers-program/",
+   "date": "2026-12-21",
+   "source": "fundsforNGOs"
+  },
+  {
+   "title": "Call for Proposals: Research Grants on University Ecosystems",
+   "excerpt": "The Council for the Development of Social Science Research in Africa (CODESRIA) invites African researchers to submit proposals for research grants on university ecosystems. This initiative, funded by the Andrew Carnegie Foundation, supports research in higher education, gender, academic freedom, and associational life in African universities. The deadline for submission is 16 January 2027.",
+   "link": "https://www2.fundsforngos.org/fellowships/call-for-proposals-research-grants-on-university-ecosystems/",
+   "date": "2026-12-21",
+   "source": "fundsforNGOs"
+  },
+  {
+   "title": "Apply for International Young Researchers Programme",
+   "excerpt": "The 2232-B International Young Researchers Program, offered by the Scientific and Technological Research Council of Turkey (TÜBİTAK), aims to encourage young researchers under the age of 40, who have significant international experience, to continue their scientific and technological research in Turkey. The application deadline for the 2026 call is 22 February 2027.",
+   "link": "https://www2.fundsforngos.org/fellowships/apply-for-international-young-researchers-programme/",
+   "date": "2026-12-21",
+   "source": "fundsforNGOs"
+  },
+  {
+   "title": "Submissions Open for Innovation Transfer Grants in Sustainable Food Systems",
+   "excerpt": "The Innovation Transfer Grant under the STREAMING project is now open for applications. This opportunity aims to support the transfer, validation, and scaling of innovative solutions that contribute to sustainable food systems and enhance EU-Africa cooperation. The grant is provided by the Hochschule Weihenstephan-Triesdorf, University of Applied Sciences, in collaboration with the STREAMING conso",
+   "link": "https://www2.fundsforngos.org/fellowships/submissions-open-for-innovation-transfer-grants-in-sustainable-food-systems/",
+   "date": "2026-12-21",
+   "source": "fundsforNGOs"
+  },
+  {
+   "title": "Applications Open for SEARCA Regional Professorial Chair Grants",
+   "excerpt": "The Southeast Asian Regional Center for Graduate Study and Research in Agriculture (SEARCA) is inviting nominations for its Regional Professorial Chair Grants for the academic year 2026-2027. This prestigious opportunity aims to recognize and support outstanding academics in Southeast Asia who are leading transformative changes in agriculture and rural development. The deadline for nominations is ",
+   "link": "https://www2.fundsforngos.org/environment-2/applications-open-for-searca-regional-professorial-chair-grants/",
+   "date": "2026-12-21",
+   "source": "fundsforNGOs"
+  },
+  {
+   "title": "Apply Now: Community Facility Enhancement Program – Small (Canada)",
+   "excerpt": "The Community Facility Enhancement Program (CFEP) Small provides financial assistance of up to $125,000 to Alberta-based non-profit organizations. It aims to enhance public-use community facilities such as arts, cultural, heritage, recreational, and sport facilities. The program is funded by the Government of Alberta and has several application periods throughout the year.",
+   "link": "https://www2.fundsforngos.org/fellowships/apply-now-community-facility-enhancement-program-small-canada/",
+   "date": "2026-12-21",
+   "source": "fundsforNGOs"
+  },
+  {
+   "title": "CFAs: Conference Support Program for Mathematical Science Conferences",
+   "excerpt": "The International Mathematical Union’s Commission for Developing Countries (IMU-CDC) offers partial financial support for conferences and research schools in mathematical sciences held in developing countries. This Conference Support Program aims to assist conference organizers in covering travel and accommodation costs for invited speakers and participants from developing countries. The next appl",
+   "link": "https://www2.fundsforngos.org/fellowships/cfas-conference-support-program-for-mathematical-science-conferences/",
+   "date": "2026-12-21",
+   "source": "fundsforNGOs"
+  },
+  {
+   "title": "KHLA Open Call for Projects for Children",
+   "excerpt": "NPH Kinderhilfe Latinoamérica is inviting local non-profit organizations in Spanish-speaking Latin American countries to apply for funding. Grants of up to €50,000 per project are available for initiatives that directly benefit children and adolescents aged 0 to 18. The application period is from April to December 2027, with project durations up to nine months.",
+   "link": "https://www2.fundsforngos.org/fellowships/khla-open-call-for-projects-for-children/",
+   "date": "2026-12-21",
+   "source": "fundsforNGOs"
+  },
+  {
+   "title": "Call for Proposals: Mobilising Innovation Collaboration with Ukraine (Sweden)",
+   "excerpt": "Vinnova invites applications for a collaborative hub aimed at fostering innovation between Sweden and Ukraine, focusing on breakthrough digital technologies. Organizations can apply for funding up to SEK 7 million over three years. Applications close on 16 February 2027.",
+   "link": "https://www2.fundsforngos.org/fellowships/call-for-proposals-mobilising-innovation-collaboration-with-ukraine-sweden/",
+   "date": "2026-12-21",
+   "source": "fundsforNGOs"
+  },
+  {
+   "title": "Nominations Open for Graduate Study Programme",
+   "excerpt": "The United Nations Office at Geneva is offering the 65th Graduate Study Programme (GSP) from 28 June to 9 July 2027. This intensive two-week seminar allows participants to deepen their understanding of the United Nations and “International Geneva.” Conducted under the theme “From Geneva to the World: Communicating Multilateralism in the Age of AI,” the program is designed to explore the challenges",
+   "link": "https://www2.fundsforngos.org/fellowships/nominations-open-for-graduate-study-programme/",
+   "date": "2026-12-21",
+   "source": "fundsforNGOs"
+  },
+  {
+   "title": "NIHCM Foundation Television and Audio Journalism Award (United States)",
+   "excerpt": "The NIHCM Foundation is inviting applications for the 20th Annual Television and Audio Journalism Award. This prestigious award recognizes outstanding television and audio reporting that enhances the understanding of health care affordability, accessibility, and quality in the United States. The application deadline is 3 February 2027 at 11:59 pm ET.",
+   "link": "https://www2.fundsforngos.org/fellowships/nihcm-foundation-television-and-audio-journalism-award-united-states/",
+   "date": "2026-12-21",
+   "source": "fundsforNGOs"
+  },
+  {
+   "title": "Apply Now: 33rd Annual Policy Research Award (United States)",
+   "excerpt": "The NIHCM Foundation announces the 33rd Annual Policy Research Award, offering a $20,000 prize for excellence in policy-relevant research. This award aims to recognize research that contributes to improving the affordability, accessibility, and quality of health care in the United States. Applications are open until 3 February 2027, at 11:59 pm ET.",
+   "link": "https://www2.fundsforngos.org/fellowships/apply-now-33rd-annual-policy-research-award-united-states/",
+   "date": "2026-12-21",
+   "source": "fundsforNGOs"
+  },
+  {
+   "title": "Call for Proposals: Supporting New Art and Health Projects (Ireland)",
+   "excerpt": "The CultureAndHealth Platform announces a national call for proposals to support new art and health projects in Ireland. Emerging artists can apply for one of three grants of €4,000 each to develop projects that enhance health and well-being through interdisciplinary collaborations. The deadline for applications is 8:00 p.m., Sunday, 17 January 2027.",
+   "link": "https://www2.fundsforngos.org/fellowships/call-for-proposals-supporting-new-art-and-health-projects-ireland/",
+   "date": "2026-12-21",
+   "source": "fundsforNGOs"
+  },
+  {
+   "title": "CFAs: AnimaLingo Language Grant for Underfunded Schools (US)",
+   "excerpt": "The AnimaLingo Language Grant offers five Title I schools in the United States the opportunity to receive three years of access to the full AnimaLingo language program at no cost, enhancing English and multilingual skills for ESL students and English learners. Applications are open until 31 January 2027.",
+   "link": "https://www2.fundsforngos.org/individuals/cfas-animalingo-language-grant-for-underfunded-schools-us/",
+   "date": "2026-12-21",
+   "source": "fundsforNGOs"
+  },
+  {
+   "title": "Call for Proposal: Summer Schools 2027",
+   "excerpt": "The European Union’s 28DIGITAL initiative invites proposals for the Summer Schools 2027 program. This opportunity aims to support innovative educational projects that enhance digital skills and promote technology-driven learning. The deadline to submit proposals is 30 September 2026.",
+   "link": "https://www2.fundsforngos.org/information-technology-2/call-for-proposal-summer-schools-2027/",
+   "date": "2026-12-21",
+   "source": "fundsforNGOs"
+  },
   {
    "title": "Erasmus Mundus and European Joint Master’s Opportunities 2027: Applications Open for FIPDes and BIOCEB Programmes",
    "excerpt": "Students seeking international higher education opportunities in Europe can explore two specialised European joint master’s programmes currently accepting applications for their upcoming 2027 academic intake. The FIPDes (Food Innovation and Product Design) and BIOCEB programmes offer opportunities for prospective applicants interested in developing advanced academic knowledge and professional expe",
@@ -41,6 +209,34 @@
    "link": "https://www2.fundsforngos.org/listing/20-small-grants-for-womens-rights-leadership-gender-equality-up-to-usd-50000/",
    "date": "2026-12-20",
    "source": "fundsforNGOs"
+  },
+  {
+   "title": "Universitas Nusa Putra International Undergraduate Scholarships 2027 in Indonesia",
+   "excerpt": "International Undergraduate Scholarships at Nusa Putra University offer full and partial funding for exceptional global talents seeking internationally accredited bachelor’s degree programmes in Indonesia. The university blends these programmes with the warm hospitality of Sukabumi, West Java. Application Deadlines & Key Dates (2027/2028 Intake): Application / Registration Period: 1 November 2026 ",
+   "link": "https://www.afterschoolafrica.com/124830/universitas-nusa-putra-international-undergraduate-scholarships/",
+   "date": "2026-12-20",
+   "source": "After School Africa"
+  },
+  {
+   "title": "Johnson & Wales University (JWU) Global Full Tuition Scholarship 2027 in the USA (100% Tuition)",
+   "excerpt": "JWU Global Full Tuition Scholarship is offered to incoming, non-U.S. citizen, undergraduate, full-time students. Eligible candidates are new F-1 international applicants who demonstrate leadership through extracurricular, volunteer, or entrepreneurial activities. Application Deadline & Key Dates (Fall 2027 Intake): Early Action 2 Undergraduate Admission File Deadline: 3 January 2027 (Early Action ",
+   "link": "https://www.afterschoolafrica.com/124828/jwu-global-full-tuition-scholarship/",
+   "date": "2026-12-20",
+   "source": "After School Africa"
+  },
+  {
+   "title": "IRIS@NUS 2027 in Singapore – Fully Funded Research Internship at National University of Singapore",
+   "excerpt": "IRIS@NUS 2027 in Singapore – Fully Funded Research Internship at National University of Singapore The Internship and Research Immersion in Singapore (IRIS)@NUS 2027 is a fully funded international research internship organized by the National University of Singapore (NUS) Graduate School. The programme welcomes outstanding undergraduate and master’s students from ASEAN countries and around the wor",
+   "link": "https://oyaop.com/opportunity/internships/irisnus-2027-in-singapore-fully-funded-research-internship-at-national-university-of-singapore/",
+   "date": "2026-12-20",
+   "source": "Oya Opportunities"
+  },
+  {
+   "title": "NIG-INTERN 2027 in Japan – International Summer Research Internship",
+   "excerpt": "NIG-INTERN 2027 in Japan – International Summer Research Internship The NIG-INTERN 2027 is an international summer research internship offered by the National Institute of Genetics (NIG) in Japan, in collaboration with the Genetics Program of SOKENDAI. The programme provides undergraduate and postgraduate students with an opportunity to gain hands-on research experience in genetics and related […]",
+   "link": "https://oyaop.com/opportunity/internships/nig-intern-2027-in-japan-international-summer-research-internship/",
+   "date": "2026-12-20",
+   "source": "Oya Opportunities"
   },
   {
    "title": "Youth Empowerment Fellowship Türkiye 2027 (Fully Funded)",
@@ -111,6 +307,13 @@
    "link": "https://opportunitiesnexus.com/branco-weiss-fellowship/",
    "date": "2026-12-19",
    "source": "Opportunities Nexus"
+  },
+  {
+   "title": "Jewish Healthcare Foundation (JHF) Summer Internship Program 2027: Paid Graduate Internship in Pittsburgh, USA",
+   "excerpt": "The Jewish Healthcare Foundation (JHF) Summer Internship Program 2027 offers graduate students an opportunity to gain practical experience in healthcare innovation, public health, programme management, and policy while contributing to projects designed to improve healthcare systems and community well-being. Based in Pittsburgh, Pennsylvania, the programme provides a 12-week paid internship where p",
+   "link": "https://opportunitiesforyouth.org/2026/12/19/jewish-healthcare-foundation-jhf-summer-internship-program-2027-paid-graduate-internship-in-pittsburgh-usa/",
+   "date": "2026-12-19",
+   "source": "Opportunities for Youth"
   },
   {
    "title": "WiDS Scholarship and CGAI Fellowship 2027",
@@ -11782,13 +11985,6 @@
    "source": "Scholars4Dev"
   },
   {
-   "title": "TaiwanICDF International Higher Education Scholarship Program",
-   "excerpt": "TaiwanICDF Scholarships are open to citizens of TaiwanICDF partner countries. The fully funded scholarships are towards English-taught Bachelor’s, Master’s and PhD programmes at partner universities in Taiwan. Applications usually run from 1 December to 15 March. Read more »",
-   "link": "https://www.scholars4dev.com/taiwan-scholarships-for-international-students/",
-   "date": "2026-11-12",
-   "source": "Scholars4Dev"
-  },
-  {
    "title": "Hubert Humphrey Fellowships in USA for International Students",
    "excerpt": "Hubert Humphrey Fellowships are open to mid-career professionals from 148 eligible countries. The ten-month non-degree fellowships are for graduate study and professional development at US universities in fields such as economic development, public policy and public health. Deadlines vary by country, and nominations close in mid-September each year. Read more »",
    "link": "https://www.scholars4dev.com/hubert-humphrey-fellowships-for-international-students/",
@@ -12641,13 +12837,6 @@
    "link": "https://www.scholarshipregion.com/ucc-futures-scholars-programme-goi/",
    "date": "2026-11-11",
    "source": "Scholarship Region"
-  },
-  {
-   "title": "Joint Japan World Bank Graduate Scholarship Program",
-   "excerpt": "2027-28 Joint Japan/World Bank Graduate Scholarships are open to mid-career professionals from eligible developing countries. The scholarships are towards development-related Master’s programmes at participating universities in the USA, Europe, Africa, Japan and Australia. Application windows are 18 January to 26 February 2027 and 29 March to 21 May 2027, depending on the programme. Read more »",
-   "link": "https://www.scholars4dev.com/japan-world-bank-graduate-scholarships-for-development-related-studies/",
-   "date": "2026-11-10",
-   "source": "Scholars4Dev"
   },
   {
    "title": "Rockefeller University USA Summer Fellowship 2027 (Fully Funded)",
@@ -18152,13 +18341,6 @@
    "source": "fundsforNGOs"
   },
   {
-   "title": "Top 10 Scholarships in Denmark for International Students",
-   "excerpt": "Do you want to study in Denmark in 2027? Know more about the top 10 scholarships in Denmark for international students from outside the EU/EEA, which waive tuition fees and in many cases add a monthly grant for living costs. Read more »",
-   "link": "https://www.scholars4dev.com/scholarships-in-denmark-for-international-students/",
-   "date": "2026-10-15",
-   "source": "Scholars4Dev"
-  },
-  {
    "title": "Call for Proposals – Rockefeller Foundation Cities Deliver: AI Solutions for Public Services 2026",
    "excerpt": "Deadline: November 29, 2026 Proposals are invited for the Rockefeller Foundation Cities Deliver: AI Solutions for Public Services. Nearly half of the world’s population lives in cities. Public services shape those residents’ everyday lives. They affect whether they can get health care, find meaningful work, live safely, and have a voice in local decisions. City",
    "link": "https://opportunitydesk.org/2026/10/15/rockefeller-foundation-cities-deliver-ai-solutions-for-public-services-2026/",
@@ -21013,27 +21195,6 @@
    "link": "https://www.opportunitiescircle.com/google-artificial-intelligence-free-courses-with-certificates/",
    "date": "2026-08-23",
    "source": "Opportunities Circle"
-  },
-  {
-   "title": "NUS IRIS Internship 2027 in Singapore (Fully Funded)",
-   "excerpt": "Are you ready for the Fully Funded Summer Internship at the National University of Singapore? Applications are now open for the NUS Singapore IRIS Internship 2027. The NUS IRIS Internship 2027 is a fully funded internship opportunity for international students from around the world. The internship lasts 2 months and is open to Bachelor’s and […]",
-   "link": "https://opportunitiescorners.com/nus-iris-internship-2027/",
-   "date": "2026-08-22",
-   "source": "Opportunities Corners"
-  },
-  {
-   "title": "NUS IRIS Internship Program 2027 in Singapore – Fully Funded",
-   "excerpt": "What could be better than gaining immersive research experience at one of Singapore’s leading research institutes before your graduation? Doesn’t that sound amazing? If so, here is an exciting opportunity. Applications are invited for the NUS IRIS Internship Program 2027. Hosted by the NUS Graduate School at the National University of Singapore, this fully funded internship […]",
-   "link": "https://opportunitiesradar.com/nus-iris-internship-program-2027/",
-   "date": "2026-08-22",
-   "source": "Opportunities Radar"
-  },
-  {
-   "title": "EC Blue Book Traineeship Program 2027 in Europe – Fully funded",
-   "excerpt": "Do you want to gain real-time work experience in Europe through a fully funded internship? Pack your bags, as Europe is calling. Applications are open for the EC Blue Book Traineeship Program 2027. Offered by the European Commission, the program provides an excellent opportunity for graduates and vocational education students from around the world to gain […]",
-   "link": "https://opportunitiesradar.com/ec-blue-book-traineeship-program-2027/",
-   "date": "2026-08-22",
-   "source": "Opportunities Radar"
   }
  ]
 }
