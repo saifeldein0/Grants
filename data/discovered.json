@@ -1,26 +1,222 @@
 {
- "generated": "2026-12-21T11:55:17+00:00",
+ "generated": "2026-12-22T11:43:26+00:00",
  "sources": {
-  "Opportunity Desk": "failed: TimeoutError",
-  "Opportunities for Africans": "failed: TimeoutError",
-  "Scholars4Dev": "ok (+7)",
-  "Opportunities Corners": "ok (+30)",
-  "ProFellow": "failed: HTTPError",
-  "Opportunities for Youth": "ok (+5)",
-  "After School Africa": "ok (+20)",
-  "Opportunities Feed": "failed: HTTPError",
-  "Opportunities Radar": "failed: HTTPError",
-  "Opportunities Circle": "failed: HTTPError",
-  "Opportunities Nexus": "failed: URLError",
-  "Oya Opportunities": "ok (+36)",
+  "Opportunity Desk": "ok (+122)",
+  "Opportunities for Africans": "ok (+56)",
+  "Scholars4Dev": "ok (+5)",
+  "Opportunities Corners": "ok (+32)",
+  "ProFellow": "ok (+57)",
+  "Opportunities for Youth": "ok (+12)",
+  "After School Africa": "ok (+18)",
+  "Opportunities Feed": "ok (+10)",
+  "Opportunities Radar": "ok (+23)",
+  "Opportunities Circle": "ok (+20)",
+  "Opportunities Nexus": "ok (+27)",
+  "Oya Opportunities": "ok (+35)",
   "Persmind": "ok (+2)",
-  "Mladiinfo": "failed: URLError",
+  "Mladiinfo": "ok (+116)",
   "Scholarship Region": "ok (+16)",
-  "Greatyop": "failed: HTTPError",
-  "fundsforNGOs": "ok (+25)",
-  "&Purpose": "failed: URLError"
+  "Greatyop": "ok (+93)",
+  "fundsforNGOs": "ok (+28)",
+  "&Purpose": "ok (+50)"
  },
  "items": [
+  {
+   "title": "Stipendium Hungaricum Scholarship 2027/2028 for Nigerians in Hungary (Tuition-Free, €120–€495/Month Stipend, Accommodation & Medical Insurance)",
+   "excerpt": "The Federal Government of Nigeria has opened applications for the 2027/2028 Stipendium Hungaricum Scholarship Programme, which offers eligible students tuition-free education and monthly stipends of €120 to €495 for undergraduate, master’s, and doctoral degrees at Hungarian universities. Funded by Hungary, the scholarship also covers accommodation and medical insurance. The Department of Scholarsh",
+   "link": "https://www.afterschoolafrica.com/124757/stipendium-hungaricum-scholarship-for-nigerians/",
+   "date": "2026-12-22",
+   "source": "After School Africa"
+  },
+  {
+   "title": "The Africa Centre for Energy Policy (ACEP) Next Generation Resource Governance Leaders Program Cohort 12 for young Africans (Fully Funded to Accra)",
+   "excerpt": "Application Deadline: 18 January 2027. Applications are now open for the Africa Centre for Energy Policy (ACEP) Next Generation Resource Governance Leaders Program. The Next Generation Resource Governance Leaders Program…",
+   "link": "https://www.opportunitiesforafricans.com/the-africa-centre-for-energy-policy-acep-next-generation-resource-governance-leaders-program-cohort-12/",
+   "date": "2026-12-22",
+   "source": "Opportunities for Africans"
+  },
+  {
+   "title": "19th APNG Camp 2027 in Malaysia (Fully Funded)",
+   "excerpt": "Well, not a typical conference. It’s a fully funded youth camp. Applications are now open for the 19th APNG Camp 2027 in Malaysia. The three-day camp will take place from 5 to 7 March 2027 at Sunway University in Greater Kuala Lumpur, Malaysia. Under the theme Future Internet, Future Leaders: Building a Trusted, Resilient and Inclusive […]",
+   "link": "https://opportunitiescorners.com/19th-apng-camp-2027-in-malaysia/",
+   "date": "2026-12-22",
+   "source": "Opportunities Corners"
+  },
+  {
+   "title": "NUS IRIS Internship 2027 in Singapore",
+   "excerpt": "The NUS IRIS Internship 2027 in Singapore is an excellent opportunity for undergraduate and master’s students who want to gain international research experience. The Internship and Research Immersion in Singapore (IRIS)@NUS is organized by NUS Graduate School and welcomes exceptional students from ASEAN countries and around the world. This fully funded internship in Singapore lasts for two or […]",
+   "link": "https://www.opportunitiescircle.com/nus-iris-internship/",
+   "date": "2026-12-22",
+   "source": "Opportunities Circle"
+  },
+  {
+   "title": "Belgium Government Scholarships 2027-2028: Master Mind, VLIR-UOS and ARES Explained",
+   "excerpt": "Belgium government scholarship 2027-2028 guide: the Flemish Government’s Master Mind Scholarship (EUR 5,375 or EUR 10,750 plus the EEA tuition rate, all nationalities except Russian), VLIR-UOS scholarships (EUR 1,400 a month for 25 countries) and ARES (closed until August 2027). Eligibility, deadlines by university and how to apply.",
+   "link": "https://opportunitiesnexus.com/belgium-government-scholarship/",
+   "date": "2026-12-22",
+   "source": "Opportunities Nexus"
+  },
+  {
+   "title": "MATS Summer 2027 Fellowship – Fully Funded AI Research",
+   "excerpt": "MATS Summer 2027 Research Fellowship – Fully Funded AI Safety Program The MATS Summer 2027 Fellowship offers an opportunity for international researchers to conduct research in AI safety, machine learning alignment, AI governance, and related fields. The 12-week program will take place in Berkeley, California, and London, UK. Opportunity Overview Details Information Host Organization MATS […]",
+   "link": "https://oyaop.com/opportunity/scholarships-and-fellowships/mats-summer-2027-fellowship-fully-funded-ai-research/",
+   "date": "2026-12-22",
+   "source": "Oya Opportunities"
+  },
+  {
+   "title": "2027 MATS Summer Fellowship in USA and UK | Fully Funded",
+   "excerpt": "The MATS Summer Fellowship is a fully funded 12-week research programme on making artificial intelligence safe. Fellows receive a $6,400 monthly stipend, free housing, travel and meals, plus up to $16,000 a month for compute and research. About 220 fellows from all over the world will work with more than 100 mentors in Berkeley (USA) […]",
+   "link": "https://www.scholarshipregion.com/mats-summer-fellowship/",
+   "date": "2026-12-22",
+   "source": "Scholarship Region"
+  },
+  {
+   "title": "Call for Proposals: Advanced Computing Projects A0 and A1 (Portugal)",
+   "excerpt": "The Portuguese Foundation for Science and Technology (FCT) invites applications for the 7th Edition of the Call for Advanced Computing Projects under access types A0 (experimental) and A1 (development). This initiative aims to consolidate national advanced computing resources and foster collaboration between national and international entities. Applications are open until 17 November 2026, 17:00 (",
+   "link": "https://www2.fundsforngos.org/fellowships/call-for-proposals-advanced-computing-projects-a0-and-a1-portugal/",
+   "date": "2026-12-22",
+   "source": "fundsforNGOs"
+  },
+  {
+   "title": "Apply for Little Princess Trust New Ideas Grants",
+   "excerpt": "The Little Princess Trust offers the New Ideas Grants to support innovative research in childhood and young adult cancers. This funding opportunity is designed to help researchers develop preliminary data and validate hypotheses that could transform cancer treatment for young patients. The deadline for applications is 14:00 on 17 February 2027.",
+   "link": "https://www2.fundsforngos.org/fellowships/apply-for-little-princess-trust-new-ideas-grants/",
+   "date": "2026-12-22",
+   "source": "fundsforNGOs"
+  },
+  {
+   "title": "CFPs: Master’s Degree in Law and Human Rights Scholarship",
+   "excerpt": "The Faculty of Law at Universitas Jember, in partnership with the Centre for Human Rights, Multiculturalism, and Migration (CHRM2), offers scholarships for Indonesian and international candidates to pursue a Master’s Degree in Law and Human Rights. This program provides comprehensive education through coursework, research, and practical experiences aimed at developing expertise in human rights law",
+   "link": "https://www2.fundsforngos.org/fellowships/cfps-masters-degree-in-law-and-human-rights-scholarship/",
+   "date": "2026-12-22",
+   "source": "fundsforNGOs"
+  },
+  {
+   "title": "Abel Visiting Scholar Program for Graduate Students",
+   "excerpt": "The Abel Visiting Scholar Program for Graduate Students, administered by the Commission for Developing Countries (CDC) of the International Mathematical Union (IMU), provides funding for mathematics graduate students from developing countries to conduct one-month research visits with international collaborators. The next application deadline is 1 June 2027, for visits scheduled between February an",
+   "link": "https://www2.fundsforngos.org/fellowships/abel-visiting-scholar-program-for-graduate-students/",
+   "date": "2026-12-22",
+   "source": "fundsforNGOs"
+  },
+  {
+   "title": "RFPs: Nuclear Reactor Safety Training and Workforce Development Program (US)",
+   "excerpt": "The U.S. Department of Energy’s Idaho Field Office is inviting applications for the Nuclear Reactor Safety Training and Workforce Development Program. This initiative aims to address the growing need for skilled professionals in the nuclear energy sector. The program supports university-led partnerships to develop training programs that enhance workforce capabilities in nuclear reactor safety. The",
+   "link": "https://www2.fundsforngos.org/fellowships/rfps-nuclear-reactor-safety-training-and-workforce-development-program-us/",
+   "date": "2026-12-22",
+   "source": "fundsforNGOs"
+  },
+  {
+   "title": "Open Call for Quantum Technologies Grand Solutions Phase 1 (Denmark)",
+   "excerpt": "Innovation Fund Denmark has announced its Grand Solutions 2027 (Phase 1) call, focusing on projects that maintain and advance Denmark’s strengths in quantum technologies. This opportunity encourages collaboration with key international partners. Applications open on 18 December 2026 and close on 2 March 2027.",
+   "link": "https://www2.fundsforngos.org/fellowships/open-call-for-quantum-technologies-grand-solutions-phase-1-denmark/",
+   "date": "2026-12-22",
+   "source": "fundsforNGOs"
+  },
+  {
+   "title": "Local Creation Grant for Artists in Portugal",
+   "excerpt": "The Bolsa de Criação Local 2027, organized by OUT.RA, invites local artists from the Barreiro, Moita, Seixal, Sesimbra, and Palmela municipalities to submit their applications. This opportunity supports emerging artists in Music, Sound, Sound Arts, and Multimedia with a grant of €1,000. The deadline for applications is 17 January 2027.",
+   "link": "https://www2.fundsforngos.org/fellowships/local-creation-grant-for-artists-in-portugal/",
+   "date": "2026-12-22",
+   "source": "fundsforNGOs"
+  },
+  {
+   "title": "RFAs: Wipro Foundation Education Fellowship Program (India)",
+   "excerpt": "The Wipro Foundation Education Fellowship Program aims to enhance the Indian school education system by empowering early-stage Civil Society Organizations (CSOs). This initiative supports founding team members in establishing educational organizations that contribute to systemic improvements in education. The fellowship provides a three-year stipend and various capacity-building opportunities. App",
+   "link": "https://www2.fundsforngos.org/fellowships/rfas-wipro-foundation-education-fellowship-program-india/",
+   "date": "2026-12-22",
+   "source": "fundsforNGOs"
+  },
+  {
+   "title": "Apply Now: European Cybersecurity Fellowship",
+   "excerpt": "The Virtual Routes European Cybersecurity Fellowship 2027 is a prestigious nine-month program designed to empower young European professionals in the field of cybersecurity policy. This fellowship offers participants the chance to engage with industry experts, develop practical skills, and expand their professional networks. Applications are open until 15 February 2027.",
+   "link": "https://www2.fundsforngos.org/fellowships/apply-now-european-cybersecurity-fellowship/",
+   "date": "2026-12-22",
+   "source": "fundsforNGOs"
+  },
+  {
+   "title": "Call for Nominations Open for Human Rights Press Awards",
+   "excerpt": "The Human Rights Press Awards (HRPA) are open for entries in 2027, after a two-year hiatus. Organized by the Alliance for Journalists’ Freedom and supported by the Foreign Correspondents’ Club of Thailand, Human Rights Watch, and Mosaic, these awards celebrate outstanding journalism that highlights human rights issues in the Asia-Pacific region. Entries are accepted starting 10 December 2026, with",
+   "link": "https://www2.fundsforngos.org/fellowships/call-for-nominations-open-for-human-rights-press-awards/",
+   "date": "2026-12-22",
+   "source": "fundsforNGOs"
+  },
+  {
+   "title": "Applications Open: Climate Education in Upper Secondary Schools (Denmark)",
+   "excerpt": "Villum Fonden offers a funding opportunity aimed at enhancing climate education in Denmark’s upper secondary schools (stx, htx, and hhx). With a total funding pool of 30 million DKK, the initiative supports projects that equip future generations with the skills to tackle climate change challenges. The application deadline is 8 April 2027.",
+   "link": "https://www2.fundsforngos.org/cat/applications-open-climate-education-in-upper-secondary-schools-denmark/",
+   "date": "2026-12-22",
+   "source": "fundsforNGOs"
+  },
+  {
+   "title": "Call for LAC Researchers for Joint Use Cases",
+   "excerpt": "The European High Performance Computing Joint Undertaking (EuroHPC JU) has announced an open call for entities from Latin America and the Caribbean (LAC) to join the EU-LAC Supercomputing Network for AI as collaborating sites. This initiative aims to foster bi-regional collaboration in high-performance computing (HPC) and artificial intelligence (AI) applications. The deadline for applications is ",
+   "link": "https://www2.fundsforngos.org/fellowships/call-for-lac-researchers-for-joint-use-cases/",
+   "date": "2026-12-22",
+   "source": "fundsforNGOs"
+  },
+  {
+   "title": "Call for Applications: Research Facilities Act Program (United States)",
+   "excerpt": "The Research Facilities Act Program (RFAP) provides financial assistance to qualifying institutions for enhancing agricultural research facilities. Offered by the National Institute of Food and Agriculture (NIFA), this program supports the construction, modernization, and renovation of facilities to advance food and agricultural sciences. Applications are due by 15 March 2027.",
+   "link": "https://www2.fundsforngos.org/fellowships/call-for-applications-research-facilities-act-program-united-states/",
+   "date": "2026-12-22",
+   "source": "fundsforNGOs"
+  },
+  {
+   "title": "Submit Applications for Historic Resource Conservation Grants (Canada)",
+   "excerpt": "The Historic Resource Conservation Grants, part of Alberta’s Heritage Preservation Partnership Program, offer matching funding to support the conservation of historic places. These grants are designed for individuals and organizations engaging in preservation, rehabilitation, or restoration work. The current application window is open from 1 November 2026 to 1 February 2027.",
+   "link": "https://www2.fundsforngos.org/fellowships/submit-applications-for-historic-resource-conservation-grants-canada/",
+   "date": "2026-12-22",
+   "source": "fundsforNGOs"
+  },
+  {
+   "title": "Apply for Alice’s WonderDance Foundation – Individuals Grant in Liverpool City Region (United Kingdom)",
+   "excerpt": "Alice’s WonderDance Foundation offers grants to individuals and families in the Liverpool City Region to support access to dance. With funding up to £250, these grants aim to remove barriers for young people passionate about dance. Applications are open until 6 January 2027.",
+   "link": "https://www2.fundsforngos.org/fellowships/apply-for-alices-wonderdance-foundation-individuals-grant-in-liverpool-city-region-united-kingdom/",
+   "date": "2026-12-22",
+   "source": "fundsforNGOs"
+  },
+  {
+   "title": "CFAs: Alice’s WonderDance Foundation Grant for Liverpool City Region (United Kingdom)",
+   "excerpt": "Alice’s WonderDance Foundation, managed by the Community Foundation for Merseyside, offers grants to support dance initiatives in the Liverpool City Region. This opportunity provides financial assistance to community organizations and young individuals, promoting access to dance education and activities. Applications open on 17 November 2026 and close on 6 January 2027.",
+   "link": "https://www2.fundsforngos.org/fellowships/cfas-alices-wonderdance-foundation-grant-for-liverpool-city-region-united-kingdom/",
+   "date": "2026-12-22",
+   "source": "fundsforNGOs"
+  },
+  {
+   "title": "Applications Open for Literature Project Grants (Norway)",
+   "excerpt": "The Litteraturprosjekt grant offers funding for literary projects published in Norwegian, Sami, or national minority languages, managed by Kulturrådet (the Norwegian Arts Council). The primary goal is to enhance the diversity and quality of literature in Norway. The application deadline is 15 January at 13:00.",
+   "link": "https://www2.fundsforngos.org/fellowships/applications-open-for-literature-project-grants-norway-2/",
+   "date": "2026-12-22",
+   "source": "fundsforNGOs"
+  },
+  {
+   "title": "Open Call: Grant Assistance for Grass-roots Human Security Projects",
+   "excerpt": "The Embassy of Japan in the Republic of South Africa is accepting applications for its Grant Assistance for Grass-roots Human Security Projects, supporting small-scale development initiatives that directly improve the well-being of disadvantaged communities in South Africa and Lesotho. Focus Areas and Objectives The programme focuses on grassroots development, poverty reduction, community infrastr",
+   "link": "https://www2.fundsforngos.org/fellowships/open-call-grant-assistance-for-grass-roots-human-security-projects/",
+   "date": "2026-12-22",
+   "source": "fundsforNGOs"
+  },
+  {
+   "title": "Request for Applications: Creative Wicklow Grant Scheme (Ireland)",
+   "excerpt": "The 2027 Creative Wicklow Grants Scheme, offered by the Wicklow County Council’s Culture and Creativity Team, supports community projects in County Wicklow that creatively engage with arts, culture, heritage, climate action, and biodiversity. The program encourages innovative and dynamic initiatives with a focus on increasing community engagement. The application deadline is 28 January 2027, at 8:",
+   "link": "https://www2.fundsforngos.org/fellowships/request-for-applications-creative-wicklow-grant-scheme-ireland/",
+   "date": "2026-12-22",
+   "source": "fundsforNGOs"
+  },
+  {
+   "title": "Applications Invited for Anthony Lester Fellowship Scheme",
+   "excerpt": "The Anthony Lester Fellowships offer a unique opportunity for early-career lawyers and law students to engage in practical fieldwork related to human rights and the rule of law outside their home country. Sponsored by the Gatsby Charitable Foundation, the Sigrid Rausing Trust, and the Lester family, this fellowship aims to support projects that can bring about significant change. The application d",
+   "link": "https://www2.fundsforngos.org/fellowships/applications-invited-for-anthony-lester-fellowship-scheme/",
+   "date": "2026-12-22",
+   "source": "fundsforNGOs"
+  },
+  {
+   "title": "Applications Open: IMU-Simons Research Fellowship Program",
+   "excerpt": "The IMU-Simons Research Fellowship Program for Developing Countries offers mathematicians from developing nations the opportunity to engage in collaborative research at a mathematical institution abroad for up to three months. This fellowship, supported by the International Mathematical Union and the Simons Foundation, is designed to enhance academic networks and research outcomes. The program run",
+   "link": "https://www2.fundsforngos.org/fellowships/applications-open-imu-simons-research-fellowship-program/",
+   "date": "2026-12-22",
+   "source": "fundsforNGOs"
+  },
   {
    "title": "TaiwanICDF International Higher Education Scholarship Program",
    "excerpt": "2027 TaiwanICDF Scholarships are open to citizens of TaiwanICDF partner countries. The fully funded scholarships are towards English-taught Bachelor’s, Master’s and PhD programmes at partner universities in Taiwan. Deadline is 15 March 2027. Read more »",
@@ -190,6 +386,97 @@
    "source": "fundsforNGOs"
   },
   {
+   "title": "MATS Summer 2027 Fellowship in USA (Fully Funded)",
+   "excerpt": "Applications are now open for the fully-funded MATS Summer 2027 Research Fellowship, an international research opportunity for aspiring researchers interested in Artificial Intelligence (AI) safety, alignment, security, and governance. The Machine Learning Alignment & Theory Scholars (MATS) Program welcomes applicants from around the world, including both US and international candidates. The 12-we",
+   "link": "https://opportunitiescorners.com/mats-summer-2027-fellowship/",
+   "date": "2026-12-21",
+   "source": "Opportunities Corners"
+  },
+  {
+   "title": "DELTAS Africa Platform 2027: Apply for Up to US$6 Million in Research Grants to Advance African-Led Scientific Innovation, Health Research and Institutional Development",
+   "excerpt": "1. Overview of the DELTAS Africa Platform Funding Opportunity The DELTAS Africa Platform is a major pan-African research funding initiative intended to expand African-led scientific research, strengthen institutional capacity and improve the connection between research findings and real-world impact. The Science for Africa Foundation is inviting applications from eligible African research institut",
+   "link": "https://opportunitiesforyouth.org/2026/12/21/deltas-africa-platform-2027-apply-for-up-to-us6-million-in-research-grants-to-advance-african-led-scientific-innovation-health-research-and-institutional-development/",
+   "date": "2026-12-21",
+   "source": "Opportunities for Youth"
+  },
+  {
+   "title": "Free Online Course on UNFC and UNRMS: Learn Sustainable Resource Management and Critical Energy Transition Minerals",
+   "excerpt": "Are you interested in sustainable resource management, renewable energy, critical minerals, environmental governance and the global transition towards a low-carbon economy? An online course introducing the United Nations Framework Classification for Resources (UNFC) and the United Nations Resource Management System (UNRMS) offers an opportunity to develop knowledge and practical skills in the sust",
+   "link": "https://opportunitiesforyouth.org/2026/12/21/free-online-course-on-unfc-and-unrms-learn-sustainable-resource-management-and-critical-energy-transition-minerals/",
+   "date": "2026-12-21",
+   "source": "Opportunities for Youth"
+  },
+  {
+   "title": "Boston New Urban Mechanics Summer Fellowship 2027: Applications Now Open for a 10-Week Civic Innovation and Public Service Opportunity",
+   "excerpt": "The City of Boston has officially opened applications for the 2027 New Urban Mechanics (MONUM) Summer Fellowship, offering an exciting opportunity for creative, curious, innovative, and entrepreneurial individuals interested in public service, civic innovation, community development, policy research, and improving the delivery of government services. The highly selective fellowship invites individ",
+   "link": "https://opportunitiesforyouth.org/2026/12/21/boston-new-urban-mechanics-summer-fellowship-2027-applications-now-open-for-a-10-week-civic-innovation-and-public-service-opportunity/",
+   "date": "2026-12-21",
+   "source": "Opportunities for Youth"
+  },
+  {
+   "title": "BDSY Summer Programme 2027 at Yale in USA (Fully Funded)",
+   "excerpt": "Are you an undergraduate student interested in health, statistics, data science, or public health research? We’re excited to share an international summer research program offered by one of the leading research institutes in the United States, designed for you! Applications are invited for the BDSY Summer Programme 2027 at Yale in the USA. This month-long […]",
+   "link": "https://opportunitiesradar.com/bdsy-summer-programme-2027/",
+   "date": "2026-12-21",
+   "source": "Opportunities Radar"
+  },
+  {
+   "title": "CERN Technical Student Program 2027 in Switzerland (Fully Funded)",
+   "excerpt": "Are you an undergraduate or master’s student in computer science or a related technical field? Do you want to gain practical work experience at one of the leading European research organizations? If so, here is an exciting opportunity. Applications are open for the CERN Technical Student Program 2027 in Switzerland. It’s a 4- to 12-month, […]",
+   "link": "https://opportunitiesradar.com/cern-technical-student-program-2027/",
+   "date": "2026-12-21",
+   "source": "Opportunities Radar"
+  },
+  {
+   "title": "University of Pecs Scholarship 2027 in Hungary | Stipendium Hungaricum | Fully Funded",
+   "excerpt": "The University of Pecs Scholarship 2027 in Hungary is an excellent opportunity for international students to pursue higher education in Hungary for free. Applications are open for the Hungary scholarships for international students. The Stipendium Hungaricum Scholarship Program 2027 is offering this fully funded University of Pecs Hungary Scholarship 2027. Stipendium Hungaricum Scholarship provide",
+   "link": "https://www.opportunitiescircle.com/university-of-pecs-scholarship-in-hungary/",
+   "date": "2026-12-21",
+   "source": "Opportunities Circle"
+  },
+  {
+   "title": "University of York Online Courses",
+   "excerpt": "Good news for those looking to learn new skills through online courses. The University of York Online Courses offer an excellent opportunity to explore different subjects and gain knowledge from one of the leading universities in the United Kingdom. These short online courses cover a wide range of academic and professional fields, including artificial intelligence, […]",
+   "link": "https://www.opportunitiescircle.com/university-of-york-online-courses/",
+   "date": "2026-12-21",
+   "source": "Opportunities Circle"
+  },
+  {
+   "title": "University of Rochester Summer Program 2027 in USA",
+   "excerpt": "Are you looking for top summer programs? University of Rochester Summer Program 2027 in USA is an excellent opportunity. This international student summer research program is an initiative of the University of Rochester. It is a highly competitive research program for undergraduate and master’s students from around the globe. This research program offers talented students […]",
+   "link": "https://www.opportunitiescircle.com/university-of-rochester-summer-program/",
+   "date": "2026-12-21",
+   "source": "Opportunities Circle"
+  },
+  {
+   "title": "Erasmus Mundus DEAI Scholarship 2027: Master’s in Data Engineering and AI in Europe (EUR 1,400/Month)",
+   "excerpt": "Erasmus Mundus DEAI Scholarship 2027 guide: the Joint Master in Data Engineering and Artificial Intelligence (ULB, UPC, TU Wien, Padua, Lyon 1) pays tuition, insurance and EUR 1,400 a month. Eligibility, IELTS, documents, the January 2027 deadline and the current portal outage explained.",
+   "link": "https://opportunitiesnexus.com/erasmus-mundus-deai-scholarship/",
+   "date": "2026-12-21",
+   "source": "Opportunities Nexus"
+  },
+  {
+   "title": "Aalto University Master’s Scholarships 2027 in Finland – Study in Europe",
+   "excerpt": "Aalto University Master’s Scholarships 2027 in Finland – Study in Europe The Aalto University in Finland is inviting international students to apply for its English-taught master’s degree programmes for the 2027 academic year. Aalto University offers master’s programmes across business, technology, engineering, art, design and architecture. International students can also apply for the Aalto Unive",
+   "link": "https://oyaop.com/opportunity/scholarships-and-fellowships/aalto-university-masters-scholarships-2027-in-finland-study-in-europe/",
+   "date": "2026-12-21",
+   "source": "Oya Opportunities"
+  },
+  {
+   "title": "World Press Institute Fellowship 2027 in the USA – Fully Funded Journalism Fellowship",
+   "excerpt": "World Press Institute Fellowship 2027 in the USA – Fully Funded Journalism Fellowship The World Press Institute (WPI) Fellowship 2027 is an international professional development opportunity for experienced journalists interested in exploring American media, politics, culture, and journalism practices. Selected fellows will participate in an intensive nine-week program across the United States, me",
+   "link": "https://oyaop.com/opportunity/scholarships-and-fellowships/world-press-institute-fellowship-2027-in-the-usa-fully-funded-journalism-fellowship-2/",
+   "date": "2026-12-21",
+   "source": "Oya Opportunities"
+  },
+  {
+   "title": "2027 Bayes Business School PhD Studentships | Fully Funded",
+   "excerpt": "The Bayes Business School PhD Studentships are fully funded four-year PhD awards at one of the UK’s top business schools in London. Each studentship covers tuition fees and pays a maintenance stipend of £23,805 a year, which rises in line with UKRI rates. Fifteen studentships are available for October 2027 in Accounting, Actuarial Science, Finance […]",
+   "link": "https://www.scholarshipregion.com/bayes-business-school-phd-studentships/",
+   "date": "2026-12-21",
+   "source": "Scholarship Region"
+  },
+  {
    "title": "Erasmus Mundus and European Joint Master’s Opportunities 2027: Applications Open for FIPDes and BIOCEB Programmes",
    "excerpt": "Students seeking international higher education opportunities in Europe can explore two specialised European joint master’s programmes currently accepting applications for their upcoming 2027 academic intake. The FIPDes (Food Innovation and Product Design) and BIOCEB programmes offer opportunities for prospective applicants interested in developing advanced academic knowledge and professional expe",
    "link": "https://opportunitiesforyouth.org/2026/12/20/erasmus-mundus-and-european-joint-masters-opportunities-2027-applications-open-for-fipdes-and-bioceb-programmes/",
@@ -237,6 +524,41 @@
    "link": "https://oyaop.com/opportunity/internships/nig-intern-2027-in-japan-international-summer-research-internship/",
    "date": "2026-12-20",
    "source": "Oya Opportunities"
+  },
+  {
+   "title": "IIASA Young Scientists Summer Program (YSSP) 2027: Fully Funded Research Grants Worth Approximately €5,100 Available for International PhD Students",
+   "excerpt": "Are you a PhD student looking to advance your doctoral research, collaborate with internationally recognised scientists, and gain valuable research experience in an international academic environment? The Young Scientists Summer Program (YSSP) 2027, organised by the International Institute for Applied Systems Analysis (IIASA), offers an exceptional opportunity to undertake three months of mentored",
+   "link": "https://opportunitiesforyouth.org/2026/12/20/iiasa-young-scientists-summer-program-yssp-2027-fully-funded-research-grants-worth-approximately-e5100-available-for-international-phd-students/",
+   "date": "2026-12-20",
+   "source": "Opportunities for Youth"
+  },
+  {
+   "title": "European Commission Sport Supports Grant 2027: Apply for Up to €400,000 to Support Young People Affected by War and Humanitarian Crises",
+   "excerpt": "The European Commission has opened applications for the Sport Supports – Emergency Sport Actions for Youth funding opportunity, a European Union grant programme designed to use sport as a tool for supporting children and young people affected by humanitarian crises, war and forced displacement. Through this initiative, the European Commission seeks to support practical, community-based […]",
+   "link": "https://opportunitiesforyouth.org/2026/12/20/european-commission-sport-supports-grant-2027-apply-for-up-to-e400000-to-support-young-people-affected-by-war-and-humanitarian-crises/",
+   "date": "2026-12-20",
+   "source": "Opportunities for Youth"
+  },
+  {
+   "title": "Rosalynn Carter Fellowships for Mental Health Journalism 2027–2028: Apply for a $10,000 Journalism Fellowship",
+   "excerpt": "Applications are now open for the 2027–2028 Rosalynn Carter Fellowships for Mental Health Journalism, an international fellowship programme supporting professional journalists who want to produce impactful, evidence-based and solutions-focused reporting on mental health issues. Organised by The Carter Center, the fellowship provides selected journalists with a $10,000 stipend, professional develop",
+   "link": "https://opportunitiesforyouth.org/2026/12/20/rosalynn-carter-fellowships-for-mental-health-journalism-2027-2028-apply-for-a-10000-journalism-fellowship/",
+   "date": "2026-12-20",
+   "source": "Opportunities for Youth"
+  },
+  {
+   "title": "Harvard Cure Summer Program 2027 in USA (PAID)",
+   "excerpt": "Are you a high school or undergraduate student interested in cancer and scientific research? Harvard has something amazing to offer! Applications are open for the Harvard Cure Summer Program 2027 in the USA. A full-time, paid summer research program organized by the Harvard Cancer Consortium (HCC) is calling for applications from eligible students in Massachusetts, […]",
+   "link": "https://opportunitiesradar.com/harvard-cure-summer-program-2027/",
+   "date": "2026-12-20",
+   "source": "Opportunities Radar"
+  },
+  {
+   "title": "UCAS Scholarships 2027 in China: CSC, ANSO and UCAS Scholarship for International Students",
+   "excerpt": "UCAS Scholarship 2027 guide for the University of Chinese Academy of Sciences in Beijing: compare the Chinese Government (CSC) Scholarship, the CAS-ANSO Scholarship and the UCAS Scholarship for International Students for Master’s and PhD study, with stipends, age limits, documents and the 28 February 2027 deadline.",
+   "link": "https://opportunitiesnexus.com/ucas-scholarship-china/",
+   "date": "2026-12-20",
+   "source": "Opportunities Nexus"
   },
   {
    "title": "Youth Empowerment Fellowship Türkiye 2027 (Fully Funded)",
@@ -568,13 +890,6 @@
    "source": "After School Africa"
   },
   {
-   "title": "Stipendium Hungaricum Scholarship 2027/2028 for Nigerians in Hungary (Tuition-Free, €120–€495/Month Stipend, Accommodation & Medical Insurance)",
-   "excerpt": "The Federal Government of Nigeria has opened applications for the 2027/2028 Stipendium Hungaricum Scholarship Programme, which offers eligible students tuition-free education and monthly stipends of €120 to €495 for undergraduate, master’s, and doctoral degrees at Hungarian universities. Funded by Hungary, the scholarship also covers accommodation and medical insurance. The Department of Scholarsh",
-   "link": "https://www.afterschoolafrica.com/124757/stipendium-hungaricum-scholarship-for-nigerians/",
-   "date": "2026-12-18",
-   "source": "After School Africa"
-  },
-  {
    "title": "Woods Hole (WHOI) Summer Student Fellowship 2027 in the USA ($743/Week Stipend, Free Housing & $740 Travel Allowance)",
    "excerpt": "Woods Hole (WHOI) Summer Student Fellowships are awarded to undergraduate students who will have completed their junior year at colleges or universities by the start of the fellowship period. The program is designed for students to participate in the last summer of their undergraduate years. Application Deadline & Key Dates (Summer 2027 Cohort): Application Closing … Read more",
    "link": "https://www.afterschoolafrica.com/124785/woods-hole-whoi-summer-student-fellowship/",
@@ -636,6 +951,13 @@
    "link": "https://www.scholarshipregion.com/erasmus-mundus-spot-scholarship/",
    "date": "2026-12-18",
    "source": "Scholarship Region"
+  },
+  {
+   "title": "The Ford Family Foundation Visual Arts Funding 2026–2027: Grants, Fellowships and Artist Support Opportunities Worth Up to $50,000 in Oregon, USA",
+   "excerpt": "Are you a visual artist looking for financial support, professional development opportunities, and recognition for your artistic work? Are you interested in expanding your creative practice, exhibiting your artwork, participating in artist residencies, or accessing funding to advance your career? The Ford Family Foundation (TFFF) supports visual artists and strengthens the visual arts sector throu",
+   "link": "https://opportunitiesforyouth.org/2026/12/18/the-ford-family-foundation-visual-arts-funding-2026-2027-grants-fellowships-and-artist-support-opportunities-worth-up-to-50000-in-oregon-usa/",
+   "date": "2026-12-18",
+   "source": "Opportunities for Youth"
   },
   {
    "title": "2027 TKA Solid Foundation Scholarship for Nigerian University/Polytechnic Students",
@@ -1061,6 +1383,13 @@
    "title": "World Bank Group Pioneers Spring/Summer Cycle 2027: Internship Information Session for Students and Aspiring International Development Professionals",
    "excerpt": "The World Bank Group Pioneers Spring/Summer Cycle 2027 Internship Information Session offers students and aspiring professionals an opportunity to learn more about career opportunities at the World Bank Group, understand the organisation’s recruitment expectations, and gain insights into the skills required to build a career in international development, economics, finance, and other professional ",
    "link": "https://opportunitiesforyouth.org/2026/12/17/world-bank-group-pioneers-spring-summer-cycle-2027-internship-information-session-for-students-and-aspiring-international-development-professionals/",
+   "date": "2026-12-17",
+   "source": "Opportunities for Youth"
+  },
+  {
+   "title": "AILA International Fellowship 2027: Join a Global Network of Leaders for an Intensive Executive Leadership Programme at CSIS in Washington, D.C.",
+   "excerpt": "Are you an accomplished professional, emerging entrepreneur, or aspiring global leader looking to strengthen your leadership capabilities and make a meaningful impact on today’s complex international challenges? The AILA International Fellowship 2027, organised by the Center for Strategic and International Studies (CSIS), offers an exceptional opportunity to develop your leadership, communication,",
+   "link": "https://opportunitiesforyouth.org/2026/12/17/aila-international-fellowship-2027-join-a-global-network-of-leaders-for-an-intensive-executive-leadership-programme-at-csis-in-washington-d-c/",
    "date": "2026-12-17",
    "source": "Opportunities for Youth"
   },
@@ -19307,6 +19636,13 @@
    "source": "fundsforNGOs"
   },
   {
+   "title": "Kuwait Program Research Fellowship 2027-2028 at HKS Belfer Center ($65,000 stipend)",
+   "excerpt": "Deadline: December 1, 2026 Applications are open for the Kuwait Program Research Fellowship 2027-2028. The Kuwait Program Research Fellowship is designed for junior and mid-career policy-oriented scholars and faculty from Kuwait whose proposed research is both policy-relevant and aimed at appearing in peer-reviewed, internationally-ranked, Open Access journals. They are particularly interested in ",
+   "link": "https://opportunitydesk.org/2026/10/06/kuwait-program-research-fellowship-2027-2028/",
+   "date": "2026-10-06",
+   "source": "Opportunity Desk"
+  },
+  {
    "title": "NetHope Humanitarian AI Research Fellowship 2026/2027",
    "excerpt": "Deadline: October 9, 2026 Applications are invited for the NetHope Humanitarian AI Research Fellowship 2026/2027. NetHope is piloting a new, short-term Humanitarian AI Research Fellowship to grow the pool of researchers and practitioners who understand how AI can responsibly advance humanitarian and development work, and to produce research findings that NetHope’s Member organizations and the",
    "link": "https://opportunitydesk.org/2026/10/05/nethope-humanitarian-ai-research-fellowship-2026-2027/",
@@ -19648,6 +19984,13 @@
    "link": "https://www2.fundsforngos.org/individuals/fulbright-grants-for-scholars-2027-2028-denmark/",
    "date": "2026-09-30",
    "source": "fundsforNGOs"
+  },
+  {
+   "title": "Call for Papers: UNESCO x ENS-PSL Advancing Research on the Ethics of Artificial Intelligence 2026",
+   "excerpt": "Deadline: October 30, 2026 UNESCO and the AI and Society Institute at École normale supérieure (ENS-PSL), Paris, launch a call for papers inviting recent PhD graduates (within five years of graduation) to submit proposals presenting research on the ethics of artificial intelligence. Grounded in the UNESCO 2021 Recommendation on the Ethics of Artificial Intelligence, this",
+   "link": "https://opportunitydesk.org/2026/09/30/unesco-ens-psl-advancing-research-on-the-ethics-of-artificial-intelligence-2026/",
+   "date": "2026-09-30",
+   "source": "Opportunity Desk"
   },
   {
    "title": "AEGIX Emerging Scholars Program 2026",
@@ -20182,6 +20525,20 @@
    "source": "Opportunities Circle"
   },
   {
+   "title": "Partnership for Public Good (PPG) Research Fellowship 2026",
+   "excerpt": "Deadline: September 28, 2026 Applications are open for the Partnership for Public Good (PPG) Research Fellowship 2026. The PPG Research Fellowship is a six-month, project-based fellowship designed to support early career researchers interested in improving government effectiveness. Fellows will be paid to conduct policy-relevant background research, use rigorous methods to collect and analyze data",
+   "link": "https://opportunitydesk.org/2026/09/21/ppg-research-fellowship-2026/",
+   "date": "2026-09-21",
+   "source": "Opportunity Desk"
+  },
+  {
+   "title": "Perplexity Research Fellowship 2027 (paid)",
+   "excerpt": "Deadline: September 30, 2026 Applications are open for the Perplexity Research Fellowship 2027. Breakthroughs happen when brilliant minds with unique perspectives tackle the industry’s biggest challenges together. That’s why they created the Perplexity Research Fellowship. They welcome exceptional early-career researchers, engineers, and analysts from any technical or quantitative discipline to he",
+   "link": "https://opportunitydesk.org/2026/09/21/perplexity-research-fellowship-2027/",
+   "date": "2026-09-21",
+   "source": "Opportunity Desk"
+  },
+  {
    "title": "WHO Health Department Internship 2027 in Switzerland (Funded)",
    "excerpt": "The applications are now open for the WHO Health Department Internship 2027 in Switzerland. World Health Organization (WHO) is offering an internship opportunity in Geneva, Switzerland, for students and recent graduates interested in public health, health data, research, tobacco control, and global health. The internship runs from 1 February 2027 to 16 July 2027 and […]",
    "link": "https://opportunitiescorners.com/who-health-department-internship-2027-in-switzerland/",
@@ -20455,6 +20812,13 @@
    "source": "Opportunities Nexus"
   },
   {
+   "title": "NSF Institute for Artificial Intelligence and Fundamental Interactions (IAIFI) Fellowship 2027-2030",
+   "excerpt": "Deadline: October 7, 2026 Applications are open for the NSF Institute for Artificial Intelligence and Fundamental Interactions (IAIFI) Fellowship 2027-2030. The NSF Institute for Artificial Intelligence and Fundamental Interactions is one of the inaugural NSF AI research institutes. The IAIFI is enabling physics discoveries and advancing foundational AI through the development of novel AI approach",
+   "link": "https://opportunitydesk.org/2026/09/15/iaifi-fellowship-2027-2030/",
+   "date": "2026-09-15",
+   "source": "Opportunity Desk"
+  },
+  {
    "title": "ATRIUM Summer School 2027: Artificial Intelligence for the Humanities",
    "excerpt": "Deadline: November 30, 2026 Applications are open for the ATRIUM Summer School 2027: Artificial Intelligence for the Humanities. Artificial Intelligence is a popular and growing trend that is affecting many areas of life and academic disciplines, including the humanities and social sciences. In response to the growing importance of rapidly emerging computational technologies, this school",
    "link": "https://opportunitydesk.org/2026/09/14/atrium-summer-school-2027/",
@@ -20693,6 +21057,13 @@
    "source": "&Purpose"
   },
   {
+   "title": "Commonwealth Master’s Scholarships 2027/2028 (Fully-funded)",
+   "excerpt": "Deadline: October 20, 2026 Applications are open for the Commonwealth Master’s Scholarships 2027/2028. Funded by the UK Foreign, Commonwealth & Development Office (FCDO), Commonwealth Master’s Scholarships enable talented and motivated individuals to gain the knowledge and skills required for sustainable development and are aimed at those who could not otherwise afford to study in the",
+   "link": "https://opportunitydesk.org/2026/09/09/commonwealth-masters-scholarships-2027-2028/",
+   "date": "2026-09-09",
+   "source": "Opportunity Desk"
+  },
+  {
    "title": "The Centre for the Study of the Economies of Africa (CSEA) 2026 Africa’s Data Future Fellowship (US$1,500 stipend)",
    "excerpt": "Application Deadline: 18 September, 2026 Applications are now open for the Centre for the Study of the Economies of Africa (CSEA) 2026 Africa’s Data Future Fellowship. The 2026 Africa’s Data…",
    "link": "https://www.opportunitiesforafricans.com/the-centre-for-the-study-of-the-economies-of-africa-csea-2026-africas-data-future-fellowship/",
@@ -20924,6 +21295,20 @@
    "source": "Oya Opportunities"
   },
   {
+   "title": "FAI Artificial Intelligence Policy Team Internship 2026",
+   "excerpt": "Deadline: On Rolling Basis Applications are open for the FAI Artificial Intelligence Policy Team Internship 2026. The Foundation for American Innovation (FAI) champions the technology, talent, and ideas essential to American prosperity, security, and flourishing. They are builders, hackers, and scholars advancing an optimistic vision of the future—aligning technology with human ends to forge a",
+   "link": "https://opportunitydesk.org/2026/09/04/fai-artificial-intelligence-policy-team-internship-2026/",
+   "date": "2026-09-04",
+   "source": "Opportunity Desk"
+  },
+  {
+   "title": "Southeast Asia Research Group (SEAREG) Postdoctoral Fellowship Program 2027 (Funded)",
+   "excerpt": "Deadline: November 1, 2026 Applications are open for the Southeast Asia Research Group (SEAREG) Postdoctoral Fellowship Program 2027. The Southeast Asia Research Group (SEAREG) is launching a Postdoctoral Fellowship program that will begin in the summer of 2027 with one Fellow holding a 12-month position at one of four partner institutions located in Southeast Asia.",
+   "link": "https://opportunitydesk.org/2026/09/04/seareg-postdoctoral-fellowship-program-2027/",
+   "date": "2026-09-04",
+   "source": "Opportunity Desk"
+  },
+  {
    "title": "The Claude Campus Ambassador Program 2026 for students and researchers worldwide ($3,600 Stipend, Get API Credits & Lead AI Initiatives on Campus)",
    "excerpt": "Application Deadline: September 12, 2026 Applications are now open for the 2026 Claude Campus Ambassador Program. The programme supports student-led AI initiatives at universities and invites undergraduate students, graduate students, PhD…",
    "link": "https://www.opportunitiesforafricans.com/the-claude-anthropic-campus-ambassador-program-2026/",
@@ -20971,6 +21356,13 @@
    "link": "https://www.opportunitiescircle.com/hong-kong-phd-fellowship-scheme/",
    "date": "2026-09-03",
    "source": "Opportunities Circle"
+  },
+  {
+   "title": "NTU AI-for-X Postdoctoral Fellowship 2026 (SGD 250,000 research grant)",
+   "excerpt": "Deadline: October 30, 2026 Applications are open for the NTU AI-for-X Postdoctoral Fellowship 2026. The NTU AI-for-X Postdoctoral Fellowship (AI4X-PDF), jointly supported by Nanyang Technological University (NTU) and Singapore’s National Research Foundation (NRF), is a prestigious programme designed to attract and empower the world’s brightest early-career researchers. This fellowship supports out",
+   "link": "https://opportunitydesk.org/2026/09/03/ntu-ai-for-x-postdoctoral-fellowship-2026/",
+   "date": "2026-09-03",
+   "source": "Opportunity Desk"
   },
   {
    "title": "Iliad Fellowships in Applied Mathematics for AI Safety – Fall 2026 (up to $6,000)",
@@ -21036,6 +21428,20 @@
    "source": "&Purpose"
   },
   {
+   "title": "Bloomberg Data Science Ph.D. Fellowship 2027-2028 (Funded)",
+   "excerpt": "Deadline: September 25, 2026 Applications are open for the Bloomberg Data Science Ph.D. Fellowship 2027-2028. Bloomberg’s AI/ML researchers and engineers work on tough problems for the Bloomberg Terminal, bringing together scientific analysis and engineering firepower. Bloomberg invites exceptional Ph.D. students working in relevant fields of study to apply for the Bloomberg Data Science Ph.D. Fel",
+   "link": "https://opportunitydesk.org/2026/08/31/bloomberg-data-science-phd-fellowship-2027-2028/",
+   "date": "2026-08-31",
+   "source": "Opportunity Desk"
+  },
+  {
+   "title": "Mercor Research Fellowship 2026",
+   "excerpt": "Deadline: September 26, 2026 Applications are open for the Mercor Research Fellowship 2026. The Mercor Research Fellowship funds people to build the next generation of benchmarks, evaluation techniques, and economic analyses of AI. You can pitch a benchmark or eval methodology you want to build — a new domain, a harder task format, a better",
+   "link": "https://opportunitydesk.org/2026/08/31/mercor-research-fellowship-2026/",
+   "date": "2026-08-31",
+   "source": "Opportunity Desk"
+  },
+  {
    "title": "Healthcare Graduate Programs 2027 | Career Pathways Beyond Traditional Clinical Practice",
    "excerpt": "Healthcare Graduate Program careers are expanding beyond traditional patient care roles, creating opportunities for professionals who…",
    "link": "https://opportunitiesfeed.com/2026/08/30/healthcare-graduate-program/",
@@ -21078,6 +21484,13 @@
    "source": "Opportunities for Youth"
   },
   {
+   "title": "Defra Research and Development Fellowship Programme 2026",
+   "excerpt": "Deadline: September 14, 2026 Applications are open for the Defra Research and Development Fellowship Programme 2026. This programme provides an opportunity for scientists and analysts to gain experience in a policy focused environment and understand how evidence is used within government. Feedback from past cohorts of fellows highlights the opportunity the programme has afforded to form new networ",
+   "link": "https://opportunitydesk.org/2026/08/28/defra-research-and-development-fellowship-programme-2026/",
+   "date": "2026-08-28",
+   "source": "Opportunity Desk"
+  },
+  {
    "title": "Huawei Free Online Courses 2026 | 250+ ICT Courses with Free Certificate",
    "excerpt": "Enroll in 250+ Huawei free online courses with free certificates in 2026. Learn AI, 5G, Cloud Computing, Networking, Cybersecurity, Big Data, IoT, and more. Open to everyone worldwide — no deadline, no fees. Enroll anytime at e.huawei.com/en/talent/learning.",
    "link": "https://opportunitiesnexus.com/huawei-free-online-courses-2026/",
@@ -21090,6 +21503,13 @@
    "link": "https://www.scholarshipregion.com/stem-courses-you-can-study-in-south-korea/",
    "date": "2026-08-27",
    "source": "Scholarship Region"
+  },
+  {
+   "title": "Kenya Artificial Intelligence Accelerator Programme 2026",
+   "excerpt": "Deadline: September 6, 2026 Applications are open for the Kenya Artificial Intelligence Accelerator Programme 2026. The accelerator is a national initiative of the Ministry of Information, Communications and the Digital Economy (MICDE), the Technopolis Development Authority (TDA), and the United Nations Development Programme (UNDP) Kenya to identify and support safe, responsible and high-impact AI",
+   "link": "https://opportunitydesk.org/2026/08/27/kenya-artificial-intelligence-accelerator-programme-2026/",
+   "date": "2026-08-27",
+   "source": "Opportunity Desk"
   },
   {
    "title": "South African Master in Ocean Sciences (AOS-SAMOS) 2027: Fully Interdisciplinary Master’s Programme for Aspiring Ocean Professionals",
@@ -21141,6 +21561,13 @@
    "source": "&Purpose"
   },
   {
+   "title": "Jobberman Monitoring, Evaluation, Research and Learning (MERL) Fellowship 2026",
+   "excerpt": "Deadline: August 30, 2026 Applications are open for the Jobberman Monitoring, Evaluation, Research and Learning (MERL) Fellowship 2026. The Jobberman MERL Fellowship is a three-month (12-Weeks) capacity-building programme designed to equip aspiring and early-career development professionals between the ages of 18 and 35 years with the technical and practical skills required to excel in Monitoring,",
+   "link": "https://opportunitydesk.org/2026/08/26/jobberman-merl-fellowship-2026/",
+   "date": "2026-08-26",
+   "source": "Opportunity Desk"
+  },
+  {
    "title": "Kenya Artificial Intelligence Accelerator Programme 2026 for Kenyan Startups and Innovators",
    "excerpt": "Application Deadline: 6 September 2026 (23:59 EAT) Applications are now open for the 2026 Kenya Artificial Intelligence Accelerator Programme. A national initiative of the Ministry of Information, Communications and the Digital…",
    "link": "https://www.opportunitiesforafricans.com/kenya-artificial-intelligence-accelerator-programme-2026-for-kenyan-startups-and-innovators/",
@@ -21160,6 +21587,13 @@
    "link": "https://www2.fundsforngos.org/individuals/smithsonian-biodiversity-genomics-postdoctoral-fellowship-program/",
    "date": "2026-08-25",
    "source": "fundsforNGOs"
+  },
+  {
+   "title": "Center for Applied Artificial Intelligence (CAAI) Second Year AI Fellowship 2026-2027",
+   "excerpt": "Deadline: August 31, 2026 Applications are open for the Center for Applied Artificial Intelligence (CAAI) Second Year AI Fellowship 2026-2027. The CAAI Fellowship Program is a new initiative that supports Booth MBA students who want to take an active role in shaping the AI community at Chicago Booth. Through the program, fellows receive funding for",
+   "link": "https://opportunitydesk.org/2026/08/25/caai-second-year-ai-fellowship-2026-2027/",
+   "date": "2026-08-25",
+   "source": "Opportunity Desk"
   },
   {
    "title": "Google Student PhD Researcher Program 2026 | Fall Session",
@@ -21188,13 +21622,6 @@
    "link": "https://andpurpose.world/apply-now-for-aisls-dissertation-planning-grant-united-states/",
    "date": "2026-08-24",
    "source": "&Purpose"
-  },
-  {
-   "title": "Google Artificial Intelligence Free Courses 2027 With Free Certificates",
-   "excerpt": "Are you interested in Artificial Intelligence and want to increase your knowledge related to AI? Then the Google Artificial Intelligence Free Courses with Free Certificates 2027 are the best free courses for you. The Artificial Intelligence Free Courses with Free Certificates is an opportunity for all learners interested to know about the world of AI. […]",
-   "link": "https://www.opportunitiescircle.com/google-artificial-intelligence-free-courses-with-certificates/",
-   "date": "2026-08-23",
-   "source": "Opportunities Circle"
   }
  ]
 }
