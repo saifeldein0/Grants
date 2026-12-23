@@ -1,26 +1,194 @@
 {
- "generated": "2026-12-22T11:43:26+00:00",
+ "generated": "2026-12-23T11:38:16+00:00",
  "sources": {
-  "Opportunity Desk": "ok (+122)",
-  "Opportunities for Africans": "ok (+56)",
+  "Opportunity Desk": "failed: TimeoutError",
+  "Opportunities for Africans": "ok (+55)",
   "Scholars4Dev": "ok (+5)",
-  "Opportunities Corners": "ok (+32)",
+  "Opportunities Corners": "ok (+30)",
   "ProFellow": "ok (+57)",
-  "Opportunities for Youth": "ok (+12)",
-  "After School Africa": "ok (+18)",
+  "Opportunities for Youth": "ok (+4)",
+  "After School Africa": "failed: TimeoutError",
   "Opportunities Feed": "ok (+10)",
-  "Opportunities Radar": "ok (+23)",
-  "Opportunities Circle": "ok (+20)",
-  "Opportunities Nexus": "ok (+27)",
-  "Oya Opportunities": "ok (+35)",
+  "Opportunities Radar": "ok (+20)",
+  "Opportunities Circle": "ok (+18)",
+  "Opportunities Nexus": "ok (+25)",
+  "Oya Opportunities": "ok (+34)",
   "Persmind": "ok (+2)",
   "Mladiinfo": "ok (+116)",
   "Scholarship Region": "ok (+16)",
   "Greatyop": "ok (+93)",
-  "fundsforNGOs": "ok (+28)",
+  "fundsforNGOs": "failed: TimeoutError",
   "&Purpose": "ok (+50)"
  },
  "items": [
+  {
+   "title": "Youth Empowerment Fellowship Türkiye 2027 (YEF) – Fully Funded",
+   "excerpt": "Turkiye is calling Young leaders!. Applications are open for the Youth Empowerment Fellowship Türkiye 2027, a short-term fellowship program jointly organized by the United Nations University Institute for Global Health (UNU IIGH) in collaboration with the Global Youth Network (GYN). YEF Turkiye is an international gathering that will bring together 120 young leaders, students, graduates, […]",
+   "link": "https://opportunitiesradar.com/youth-empowerment-fellowship-turkiye-2027/",
+   "date": "2026-12-23",
+   "source": "Opportunities Radar"
+  },
+  {
+   "title": "Thriving Girls Fellowship 2027 – USD 5,000 Research Grant for African Women",
+   "excerpt": "Thriving Girls Fellowship 2027 – USD 5,000 Research Grant for African Women The Thriving Girls Fellowship 2027, organised by AMPLIFY Girls, is a nine-month research programme supporting early- to mid-career African women researchers working on issues affecting adolescent girls, gender equality, education, and women’s economic empowerment. Opportunity Overview Details Information Host Organization ",
+   "link": "https://oyaop.com/opportunity/scholarships-and-fellowships/thriving-girls-fellowship-2027-usd-5000-research-grant-for-african-women/",
+   "date": "2026-12-23",
+   "source": "Oya Opportunities"
+  },
+  {
+   "title": "HKU Summer Research Programme 2027 for International Students | Fully Funded",
+   "excerpt": "Applications for the 2027 HKU Summer Research Programme open on January 4, 2027. The HKU Summer Research Programme is a fully funded 10-week research training programme at the University of Hong Kong for outstanding students worldwide. It provides a HK$10,000 ($1,282) scholarship, airfare and accommodation support, and one-to-one mentorship from an eminent professor. Students from […]",
+   "link": "https://www.scholarshipregion.com/university-of-hong-kong-summer-internship/",
+   "date": "2026-12-23",
+   "source": "Scholarship Region"
+  },
+  {
+   "title": "Call for Proposals: Policy Review and Gap Analysis for Integrated Aquaculture–Horticulture and Small-Scale Fisheries (Namibia)",
+   "excerpt": "The NamiGreen programme invites qualified consulting firms and consortia to conduct a policy review and gap analysis covering integrated aquaculture–horticulture systems, aquaculture, and small-scale fisheries in Namibia. The six-month consultancy will identify policy and institutional gaps, support selected reforms, and produce a prioritized, costed roadmap for strengthening climate-resilient and",
+   "link": "https://www2.fundsforngos.org/fellowships/call-for-proposals-policy-review-and-gap-analysis-for-integrated-aquaculture-horticulture-and-small-scale-fisheries-namibia/",
+   "date": "2026-12-23",
+   "source": "fundsforNGOs"
+  },
+  {
+   "title": "Call for EOIs: Strengthening Remedial Learning for Grades 6-8 (India)",
+   "excerpt": "UNICEF invites qualified organizations to submit expressions of interest for a partnership that will strengthen state-led remedial learning in mathematics and science for Grades 6–8 in Maharashtra. The selected organization will help develop a statewide remediation strategy, Marathi-language learning resources, training systems, and monitoring tools between February 1 and August 31, 2027. Focus Ar",
+   "link": "https://www2.fundsforngos.org/fellowships/call-for-eois-strengthening-remedial-learning-for-grades-6-8-india/",
+   "date": "2026-12-23",
+   "source": "fundsforNGOs"
+  },
+  {
+   "title": "Call for EOIs: Enhance the Implementation, Coverage, and Quality of Nutrition Interventions for Women, Infants and Young Children (Indonesia)",
+   "excerpt": "UNICEF is inviting prospective partners to support provincial and district governments in Indonesia to improve the implementation, coverage and quality of nutrition interventions for women, infants and young children. Focus Areas and Objectives The partnership focuses on maternal nutrition, infant and young child feeding, micronutrient supplementation, nutrition counselling, community support and ",
+   "link": "https://www2.fundsforngos.org/fellowships/call-for-eois-enhance-the-implementation-coverage-and-quality-of-nutrition-interventions-for-women-infants-and-young-children-indonesia/",
+   "date": "2026-12-23",
+   "source": "fundsforNGOs"
+  },
+  {
+   "title": "50+ Grant Opportunities from UNICEF, UNESCO, UNDP & Other UN Agencies",
+   "excerpt": "[December 2026] Access 50+ grant opportunities from leading UN agencies, including UNICEF, UNESCO and UNDP. Explore funding calls across education, climate action, healthcare, humanitarian support and sustainable development. Identify relevant opportunities for your organisation and check which funding programmes align with your mission and project goals. UNDP Underground Utilities Mapping Challen",
+   "link": "https://www2.fundsforngos.org/listing/50-grant-opportunities-from-unicef-unesco-undp-other-un-agencies/",
+   "date": "2026-12-23",
+   "source": "fundsforNGOs"
+  },
+  {
+   "title": "Apply for Healthy Livelihoods for Community Health Workers Program (Zimbabwe)",
+   "excerpt": "UNICEF is inviting registered civil society organisations to implement the Healthy Livelihoods for Community Health Workers Program, strengthening the financial resilience, inclusion and economic well-being of approximately 6,500 community health workers across 13 districts in Zimbabwe. Focus Areas and Objectives The programme focuses on financial literacy, voluntary savings, financial inclusion, ",
+   "link": "https://www2.fundsforngos.org/fellowships/apply-for-healthy-livelihoods-for-community-health-workers-program-zimbabwe/",
+   "date": "2026-12-23",
+   "source": "fundsforNGOs"
+  },
+  {
+   "title": "Call for EOIs: Technical Partner for Integrating Child Protection in the Centrality of Protection and Accountability to Children (Italy)",
+   "excerpt": "UNICEF is inviting expressions of interest from qualified organisations to support the integration of child protection into country-level Centrality of Protection strategies and strengthen humanitarian accountability and participation mechanisms for children and adolescents. Focus Areas and Objectives The partnership focuses on child protection coordination, humanitarian protection strategies, chi",
+   "link": "https://www2.fundsforngos.org/fellowships/call-for-eois-technical-partner-for-integrating-child-protection-in-the-centrality-of-protection-and-accountability-to-children-italy/",
+   "date": "2026-12-23",
+   "source": "fundsforNGOs"
+  },
+  {
+   "title": "Call for Proposals: Women in STEM Grants",
+   "excerpt": "The United Nations Development Programme (UNDP) is inviting proposals for Women in STEM grants to support organizations advancing women’s participation in Science, Technology, Engineering, and Mathematics (STEM) across the Western Balkans. This initiative, part of the EU-funded Regional Programme “EU4 Gender Equality: Women’s Economic Empowerment and Ending Violence against Women,” aims to provide",
+   "link": "https://www2.fundsforngos.org/fellowships/call-for-proposals-women-in-stem-grants/",
+   "date": "2026-12-23",
+   "source": "fundsforNGOs"
+  },
+  {
+   "title": "Apply for Community Impact Grants for Ras Al Khaimah (United Arab Emirates)",
+   "excerpt": "The Al Qasimi Foundation’s Community Impact Grants aim to foster social, cultural, and economic development in Ras Al Khaimah, United Arab Emirates, by supporting local organizations and individuals in implementing innovative community projects. These grants are designed to enhance the quality of life in the emirate through collaborative and creative solutions. Applications are accepted on a rolli",
+   "link": "https://www2.fundsforngos.org/fellowships/apply-for-community-impact-grants-for-ras-al-khaimah-united-arab-emirates/",
+   "date": "2026-12-23",
+   "source": "fundsforNGOs"
+  },
+  {
+   "title": "Call for Applications: Arts Act Grant Scheme 2027 (Ireland)",
+   "excerpt": "The Tipperary County Council is currently accepting applications for the Arts Act Grant Scheme 2027. This annual grant aims to support organizations in Tipperary, Ireland, with costs related to arts programs, projects, or events that enhance arts experiences and engagement within the community. The deadline for applications is 12 noon on Thursday, 18 February 2027.",
+   "link": "https://www2.fundsforngos.org/fellowships/call-for-applications-arts-act-grant-scheme-2027-ireland/",
+   "date": "2026-12-23",
+   "source": "fundsforNGOs"
+  },
+  {
+   "title": "Request for Applications: European Festivals for Audiovisual Works Programme",
+   "excerpt": "The European Commission is offering funding under the CREA-MEDIA-2027-FEST initiative to support film festivals across Europe. This opportunity aims to enhance the visibility and diversity of European audiovisual works. Eligible applicants should submit their proposals by the deadline to benefit from this funding.",
+   "link": "https://www2.fundsforngos.org/fellowships/request-for-applications-european-festivals-for-audiovisual-works-programme/",
+   "date": "2026-12-23",
+   "source": "fundsforNGOs"
+  },
+  {
+   "title": "TWAS Awards: Recognizing Scientific Excellence in Developing Countries",
+   "excerpt": "The TWAS Awards are prestigious accolades given to individual scientists from developing countries who have made significant contributions to scientific knowledge and sustainable development. Offered by The World Academy of Sciences (TWAS), these awards recognize excellence in a variety of scientific fields. Nominations for the 2029 cycle are open until 15 November 2027.",
+   "link": "https://www2.fundsforngos.org/fellowships/twas-awards-recognizing-scientific-excellence-in-developing-countries/",
+   "date": "2026-12-23",
+   "source": "fundsforNGOs"
+  },
+  {
+   "title": "Apply Now: CSRI Post Doctoral Fellowship Program (India)",
+   "excerpt": "The Department of Science and Technology (DST), India, is accepting proposals for the CSRI-Post Doctoral Fellowship (CSRI-PDF) under the Cognitive Science Research Initiative (CSRI) Division. This fellowship supports independent research in various fields of Cognitive Science. The application deadline is 31 December 2026.",
+   "link": "https://www2.fundsforngos.org/fellowships/apply-now-csri-post-doctoral-fellowship-program-india/",
+   "date": "2026-12-23",
+   "source": "fundsforNGOs"
+  },
+  {
+   "title": "Call for Nominations: UNESCO-Uzbekistan Beruniy Prize for Scientific Research on AI Ethics",
+   "excerpt": "The 2027 UNESCO-Uzbekistan Beruniy Prize for Scientific Research on the Ethics of Artificial Intelligence (AI) recognizes outstanding contributions in AI ethics research and international cooperation. Organized by UNESCO, this biennial award seeks nominations for groundbreaking work that significantly impacts AI ethics on national, regional, or global scales. The deadline for nominations is 30 Jan",
+   "link": "https://www2.fundsforngos.org/fellowships/2027-unesco-uzbekistacall-for-nominations-unesco-uzbekistan-beruniy-prize-for-scientific-research-on-ai-ethicsn-beruniy-prize-for-scientific-research-on-ai-ethics/",
+   "date": "2026-12-23",
+   "source": "fundsforNGOs"
+  },
+  {
+   "title": "Call for Expressions of Interest for UNFPA Panama Implementing Partners",
+   "excerpt": "The United Nations Population Fund invites qualified organizations to express interest in joining its pool of potential implementing partners for the Panama Country Programme 2026–2030. Selected organizations may contribute expertise in sexual and reproductive health, maternal health, comprehensive sexuality education, gender-based violence prevention, demographic research, data analysis, institut",
+   "link": "https://www2.fundsforngos.org/fellowships/call-for-expressions-of-interest-for-unfpa-panama-implementing-partners/",
+   "date": "2026-12-23",
+   "source": "fundsforNGOs"
+  },
+  {
+   "title": "Call for Enhancing Refugee Access to National Services, Economic Empowerment Opportunities and RLO Capacity in South Africa",
+   "excerpt": "The United Nations High Commissioner for Refugees (UNHCR) invites qualified organizations to strengthen refugee-led organizations and improve access to protection, public services, livelihoods, employment, entrepreneurship, and financial inclusion in South Africa. The partnership will support refugees, asylum-seekers, and stateless persons while promoting community-based protection, social cohesio",
+   "link": "https://www2.fundsforngos.org/fellowships/call-for-enhancing-refugee-access-to-national-services-economic-empowerment-opportunities-and-rlo-capacity-in-south-africa/",
+   "date": "2026-12-23",
+   "source": "fundsforNGOs"
+  },
+  {
+   "title": "Call for EOIs: Potential Partnerships with Civil Society Organizations in Support of the UNICEF Country Programme 2027–2031 (Albania)",
+   "excerpt": "UNICEF invites civil society organizations to express interest in potential partnerships supporting its Albania Country Programme 2027–2031. Organizations may propose contributions to child protection, inclusive learning and skills, social protection, evidence-based governance, accountability, and partnerships for advancing children’s rights. Focus Areas and Objectives The call focuses on three pr",
+   "link": "https://www2.fundsforngos.org/fellowships/call-for-eois-potential-partnerships-with-civil-society-organizations-in-support-of-the-unicef-country-programme-2027-2031-albania/",
+   "date": "2026-12-23",
+   "source": "fundsforNGOs"
+  },
+  {
+   "title": "Call for EOIs: Accelerating Safely Managed Sanitation through Market Development and Innovative Financing in Indonesia",
+   "excerpt": "UNICEF is inviting a qualified civil society organisation to serve as an implementing partner for a programme strengthening sanitation businesses, expanding access to finance and increasing household demand for safely managed and climate-resilient sanitation services in Indonesia. Focus Areas and Objectives The partnership focuses on sanitation market development, SME finance, household affordabil",
+   "link": "https://www2.fundsforngos.org/fellowships/call-for-eois-accelerating-safely-managed-sanitation-through-market-development-and-innovative-financing-in-indonesia/",
+   "date": "2026-12-23",
+   "source": "fundsforNGOs"
+  },
+  {
+   "title": "Applications Open: UNFPA Tunisia 11th Country Programme NGO/CSO Partnership Call",
+   "excerpt": "The United Nations Population Fund is inviting eligible national and international NGOs and civil society organisations to submit partnership proposals supporting sexual and reproductive health, gender equality, demographic resilience and the rights of women, young people and vulnerable populations in Tunisia. Focus Areas and Objectives The call focuses on demographic data, rights-based public pol",
+   "link": "https://www2.fundsforngos.org/fellowships/applications-open-unfpa-tunisia-11th-country-programme-ngo-cso-partnership-call/",
+   "date": "2026-12-23",
+   "source": "fundsforNGOs"
+  },
+  {
+   "title": "Applications Open for APA International Humanitarian Award",
+   "excerpt": "The American Psychological Association (APA) invites nominations for the 2028 International Humanitarian Award, celebrating exceptional humanitarian service and activism by psychologists. This award acknowledges both professional and volunteer work aimed at supporting underserved populations globally. The deadline for nominations is 1 July 2027.",
+   "link": "https://www2.fundsforngos.org/cat/applications-open-for-apa-international-humanitarian-award/",
+   "date": "2026-12-23",
+   "source": "fundsforNGOs"
+  },
+  {
+   "title": "10+ U.S. Embassy Funding, Fellowship and Exchange Programmes",
+   "excerpt": "[December 2026] Explore a selection of funding opportunities, fellowships, academic exchange programmes, scholarships, and competitions supported by U.S. Embassies and international programmes. This December 2026 collection features opportunities for educators, students, researchers, and organisations across different countries, with application deadlines from December 2026 to July 2027. Study of ",
+   "link": "https://www2.fundsforngos.org/listing/10-u-s-embassy-funding-fellowship-and-exchange-programmes/",
+   "date": "2026-12-23",
+   "source": "fundsforNGOs"
+  },
+  {
+   "title": "CFAs: AWF-Wall Leadership & Management Fellowship for Conservation Professionals",
+   "excerpt": "The African Wildlife Foundation (AWF) invites applications for the AWF-Wall Leadership & Management Fellowship 2027. This fellowship aims to equip young African conservation professionals with the leadership and management skills necessary to enhance conservation efforts and organizational effectiveness. Applications open on 3 December 2026 and close on 15 January 2027.",
+   "link": "https://www2.fundsforngos.org/fellowships/cfas-awf-wall-leadership-management-fellowship-for-conservation-professionals/",
+   "date": "2026-12-23",
+   "source": "fundsforNGOs"
+  },
   {
    "title": "Stipendium Hungaricum Scholarship 2027/2028 for Nigerians in Hungary (Tuition-Free, €120–€495/Month Stipend, Accommodation & Medical Insurance)",
    "excerpt": "The Federal Government of Nigeria has opened applications for the 2027/2028 Stipendium Hungaricum Scholarship Programme, which offers eligible students tuition-free education and monthly stipends of €120 to €495 for undergraduate, master’s, and doctoral degrees at Hungarian universities. Funded by Hungary, the scholarship also covers accommodation and medical insurance. The Department of Scholarsh",
@@ -216,6 +384,62 @@
    "link": "https://www2.fundsforngos.org/fellowships/applications-open-imu-simons-research-fellowship-program/",
    "date": "2026-12-22",
    "source": "fundsforNGOs"
+  },
+  {
+   "title": "KI Global Masters Scholarships for International Students 2027 | How To Apply",
+   "excerpt": "Applications are now open for the 2027 KI Global Masters Scholarship. The KI Global Masters Scholarship pays the full tuition fees of international students admitted to Karolinska Institutet’s global master’s programmes in Sweden. One scholarship is awarded in each eligible programme to the applicant with the highest merit rating. Students apply for a KI programme […]",
+   "link": "https://www.scholarshipregion.com/ki-global-scholarship/",
+   "date": "2026-12-22",
+   "source": "Scholarship Region"
+  },
+  {
+   "title": "MEXT Teachers Training Student Scholarship 2027 in Japan",
+   "excerpt": "Are you looking for a chance to get international experience for free? Then you are at the right place. Opportunities Circle is here with the MEXT Teachers Training Student Scholarship in Japan. The MEXT Teachers Training Student Scholarship 2027 is a fully funded scholarship for international students. The Government of Japan offers this amazing opportunity. […]",
+   "link": "https://www.opportunitiescircle.com/mext-teachers-training-student-scholarship-in-japan/",
+   "date": "2026-12-22",
+   "source": "Opportunities Circle"
+  },
+  {
+   "title": "MATS Summer 2027 Fellowship in USA | Fully Funded",
+   "excerpt": "Are you interested in artificial intelligence, AI safety, machine learning, or reducing the risks of advanced AI systems? Then the MATS Summer 2027 Fellowship in USA is an excellent opportunity to gain research experience in this emerging field. This fully funded fellowship in USA invites researchers from different academic and professional backgrounds to work on […]",
+   "link": "https://www.opportunitiescircle.com/mats-summer-fellowship-in-usa/",
+   "date": "2026-12-22",
+   "source": "Opportunities Circle"
+  },
+  {
+   "title": "UNIQLO Global Management Program 2027 in Japan | Travel and Hotel Paid",
+   "excerpt": "UNIQLO Global Management Program 2027 (GMP 2027): a 6-day programme for Bachelor’s and Master’s students worldwide at Fast Retailing’s Tokyo headquarters, 25 to 30 July 2027. Round-trip travel to Japan, hotel, insurance and visa support provided. Eligibility, selection steps and the 28 February 2027 deadline.",
+   "link": "https://opportunitiesnexus.com/uniqlo-global-management-program/",
+   "date": "2026-12-22",
+   "source": "Opportunities Nexus"
+  },
+  {
+   "title": "Columbia SPS CUNY Fellowship 2027 in the USA – Fully Funded Master’s Scholarship",
+   "excerpt": "Columbia SPS CUNY Fellowship 2027 in the USA – Fully Funded Master’s Scholarship The Columbia SPS CUNY Fellowship 2027 provides outstanding recent graduates of the City University of New York (CUNY) with an opportunity to pursue a master’s degree at Columbia University, USA, with full tuition coverage and additional financial and professional support. Opportunity Overview […]",
+   "link": "https://oyaop.com/opportunity/scholarships-and-fellowships/columbia-sps-cuny-fellowship-2027-in-the-usa-fully-funded-masters-scholarship/",
+   "date": "2026-12-22",
+   "source": "Oya Opportunities"
+  },
+  {
+   "title": "GREAT Scholarship at Anglia Ruskin University 2027 | How To Apply",
+   "excerpt": "Applications are now open for the 2027 GREAT Scholarship at Anglia Ruskin University. The GREAT Scholarship at Anglia Ruskin University gives £10,000 towards the tuition fees of a master’s student from Nigeria, Egypt or Mexico. It is funded by ARU, the UK Government’s GREAT Britain campaign and the British Council. Nigerian passport holders starting a […]",
+   "link": "https://www.scholarshipregion.com/anglia-ruskin-great-scholarship/",
+   "date": "2026-12-22",
+   "source": "Scholarship Region"
+  },
+  {
+   "title": "Barcelona School of Economics Masters Scholarships 2027 | Fully Funded",
+   "excerpt": "Applications are now open for the 2027 Barcelona School of Economics Scholarships. The Barcelona School of Economics Scholarships offer tuition waivers of up to 100% and a limited number of fully funded awards for master’s students in Spain. About one in four BSE students receives full or partial funding each year. Students from all countries […]",
+   "link": "https://www.scholarshipregion.com/barcelona-school-of-economics-masters/",
+   "date": "2026-12-22",
+   "source": "Scholarship Region"
+  },
+  {
+   "title": "KU Leuven Scholarship for African Students in Belgium 2027 | Fully Funded",
+   "excerpt": "Applications are now open for the 2027 KU Leuven Scholarship for Africa. The KU Leuven Scholarship for Africa is a fully funded master’s award for an outstanding African student at KU Leuven, Belgium’s highest-ranked university. It waives the full tuition fee and gives the recipient €4,000 for the whole programme. African nationals living in Africa, […]",
+   "link": "https://www.scholarshipregion.com/ku-leuven-scholarship-for-africa/",
+   "date": "2026-12-22",
+   "source": "Scholarship Region"
   },
   {
    "title": "TaiwanICDF International Higher Education Scholarship Program",
@@ -3406,13 +3630,6 @@
    "title": "University of Oslo Summer Program 2027 | Fully Funded",
    "excerpt": "Today on Opportunities Radar, we’re bringing you another exciting international summer program from one of Europe’s leading institutions that you shouldn’t miss. Applications are now open for the University of Oslo Summer Program 2027. The summer school offers international students a range of bachelor’s, master’s, and Norwegian language courses. Summer school offers the opportunity to […]",
    "link": "https://opportunitiesradar.com/university-of-oslo-summer-program-2027/",
-   "date": "2026-12-11",
-   "source": "Opportunities Radar"
-  },
-  {
-   "title": "Youth Empowerment Fellowship Türkiye 2027 (YEF) – Fully Funded",
-   "excerpt": "Young leaders seeking short-term international opportunities, do you want to have an immersive experience in Istanbul through a fully funded fellowship? Here’s an exciting opportunity you shouldn’t skip. Applications are open for the Youth Empowerment Fellowship Türkiye 2027, a short-term fellowship program jointly organized by the United Nations University Institute for Global Health (UNU IIGH) [",
-   "link": "https://opportunitiesradar.com/youth-empowerment-fellowship-turkiye-2027/",
    "date": "2026-12-11",
    "source": "Opportunities Radar"
   },
@@ -18166,13 +18383,6 @@
    "source": "Scholarship Region"
   },
   {
-   "title": "2027 KI Global Scholarship in Sweden | Step-by-Step Process",
-   "excerpt": "Karolinska Institutet is inviting applications to the 2027 KI Global Scholarships for international students. The KI Global Masters Scholarships offer some tuition-fee scholarships to excellent students who have been admitted to one of the institute’s Global Master’s Programmes starting each Autumn semester. The Karolinska Institute is a leading global institution in the field of medicine. […]",
-   "link": "https://www.scholarshipregion.com/ki-global-scholarship/",
-   "date": "2026-10-22",
-   "source": "Scholarship Region"
-  },
-  {
    "title": "CFAs: NLM Institutional Grants for Research Training in Biomedical Informatics, Data Science, and AI (US)",
    "excerpt": "The National Library of Medicine (NLM) is offering grants to support innovative predoctoral and postdoctoral training programs in biomedical informatics, data science, and artificial intelligence/machine learning (AI/ML). These programs aim to prepare researchers to tackle complex health and biomedical challenges using advanced computational methods. Applications are accepted for both new training",
    "link": "https://www2.fundsforngos.org/science/nlm-institutional-grants-for-research-training-in-biomedical-informatics/",
@@ -21594,34 +21804,6 @@
    "link": "https://opportunitydesk.org/2026/08/25/caai-second-year-ai-fellowship-2026-2027/",
    "date": "2026-08-25",
    "source": "Opportunity Desk"
-  },
-  {
-   "title": "Google Student PhD Researcher Program 2026 | Fall Session",
-   "excerpt": "Are you an aspiring student looking for internship opportunities at renowned international organizations? If so, Google has something amazing to offer. Applications are open for the Google Student PhD Researcher Program for fall 2026, and we welcome talented, motivated students. This highly prestigious and competitive internship program is designed for talented PhD students in computer […]",
-   "link": "https://opportunitiesradar.com/google-student-phd-researcher-program-2026/",
-   "date": "2026-08-24",
-   "source": "Opportunities Radar"
-  },
-  {
-   "title": "Google Student Researcher Program 2026 | Paid",
-   "excerpt": "Good news for students looking for research opportunities at Google! The Google Student Researcher Program 2026 is an excellent opportunity for students pursuing a Bachelor’s or Master’s degree in Computer Science or a related field. Through this paid research program in USA, applicants will have the opportunity to work with one of the world’s leading technology companies and […]",
-   "link": "https://www.opportunitiescircle.com/google-student-researcher-program/",
-   "date": "2026-08-24",
-   "source": "Opportunities Circle"
-  },
-  {
-   "title": "Yenching Academy Scholars Program 2027 | Fully Funded Master’s at Peking University",
-   "excerpt": "Yenching Academy Scholars Program 2027 applications are OPEN at Peking University and close 30 November 2026 at 9:00 am Beijing time. Fully funded two-year Master’s in China Studies — tuition, accommodation, monthly stipend, round-trip travel and insurance covered. ~120 scholars, 75% international. Apply at apply.yca.pku.edu.cn.",
-   "link": "https://opportunitiesnexus.com/yenching-academy-scholars-program-2027/",
-   "date": "2026-08-24",
-   "source": "Opportunities Nexus"
-  },
-  {
-   "title": "Apply Now for AISLS Dissertation Planning Grant (United States)",
-   "excerpt": "[vc_row type=”in_container” full_screen_row_position=”middle” column_margin=”default” column_direction=”default” column_direction_tablet=”default” column_direction_phone=”default” scene_position=”center” scale_desktop=”0.8″ text_color=”dark” text_align=”left” row_border_radius=”none” row_border_radius_applies=”bg” zindex=”auto” overflow=”hidden” advanced_gradient_angle=”0″ overlay_strength=”0.3″ g",
-   "link": "https://andpurpose.world/apply-now-for-aisls-dissertation-planning-grant-united-states/",
-   "date": "2026-08-24",
-   "source": "&Purpose"
   }
  ]
 }
