@@ -1,26 +1,33 @@
 {
- "generated": "2026-12-24T11:35:57+00:00",
+ "generated": "2026-12-25T11:39:42+00:00",
  "sources": {
-  "Opportunity Desk": "ok (+107)",
+  "Opportunity Desk": "ok (+108)",
   "Opportunities for Africans": "ok (+55)",
   "Scholars4Dev": "ok (+5)",
-  "Opportunities Corners": "ok (+31)",
+  "Opportunities Corners": "ok (+30)",
   "ProFellow": "ok (+57)",
-  "Opportunities for Youth": "ok (+24)",
-  "After School Africa": "failed: TimeoutError",
+  "Opportunities for Youth": "ok (+4)",
+  "After School Africa": "ok (+22)",
   "Opportunities Feed": "ok (+10)",
-  "Opportunities Radar": "ok (+24)",
-  "Opportunities Circle": "ok (+18)",
-  "Opportunities Nexus": "ok (+24)",
-  "Oya Opportunities": "ok (+34)",
-  "Persmind": "failed: HTTPError",
+  "Opportunities Radar": "ok (+21)",
+  "Opportunities Circle": "ok (+19)",
+  "Opportunities Nexus": "ok (+25)",
+  "Oya Opportunities": "ok (+31)",
+  "Persmind": "ok (+2)",
   "Mladiinfo": "ok (+116)",
-  "Scholarship Region": "ok (+18)",
+  "Scholarship Region": "ok (+12)",
   "Greatyop": "ok (+93)",
-  "fundsforNGOs": "ok (+7)",
+  "fundsforNGOs": "ok (+6)",
   "&Purpose": "ok (+51)"
  },
  "items": [
+  {
+   "title": "FuSEP Summer Exchange Program in China 2027 | Fully Funded",
+   "excerpt": "Opportunities Circle is here with another exciting opportunity! The FuSEP Summer Exchange Program 2027 in China is currently accepting applications. This fully funded exchange program in China is an exciting opportunity for all young scientists from around the world. The Future Scientist Exchange Program (FuSEP) is an initiative of the USTC in China that allows […]",
+   "link": "https://www.opportunitiescircle.com/fusep-summer-exchange-program-in-china/",
+   "date": "2026-12-25",
+   "source": "Opportunities Circle"
+  },
   {
    "title": "Taiwan International Internship Program 2027 (TIIP) – Funded",
    "excerpt": "One of Taiwan’s most anticipated international internships for international students is now open. Applications are open for the Taiwan International Internship Program 2027. Offered by Academia Sinica, Taiwan, it’s a funded international research internship program for talented students enrolled in bachelor’s or master’s programs, or those who have recently completed their degrees and want practi",
@@ -83,6 +90,34 @@
    "link": "https://www2.fundsforngos.org/listing/high-value-grants-funding-opportunities-above-usd-1-million/",
    "date": "2026-12-24",
    "source": "fundsforNGOs"
+  },
+  {
+   "title": "Quantum Informatics CDT (QI CDT) PhD Studentships 2027/28 (Cohort 3 — University of Edinburgh & Partner Network, Fully Funded)",
+   "excerpt": "Applications are open for the Quantum Informatics CDT’s third cohort starting in September 2027. The programme invites students from diverse fields such as computer science, physics, and chemistry to investigate quantum technologies, with support from leading researchers, fostering a collaborative community at the forefront of quantum science and innovation. Application Deadline & Key Dates (Cohor",
+   "link": "https://www.afterschoolafrica.com/124827/quantum-informatics-cdt-qi-cdt-phd-studentships/",
+   "date": "2026-12-24",
+   "source": "After School Africa"
+  },
+  {
+   "title": "MATS Summer Research Fellowship 2027 in USA & UK (Fully Funded)",
+   "excerpt": "Applications are invited for the MATS Summer Research Fellowship 2027. Offered by MATS Research, this fully funded fellowship program is designed for talented researchers, students, and professionals interested in artificial intelligence, safety and security, and reducing the risks associated with advanced AI. It’s a 12-week short-term immersive research fellowship that will run from June 1 […]",
+   "link": "https://opportunitiesradar.com/mats-summer-research-fellowship-2027/",
+   "date": "2026-12-24",
+   "source": "Opportunities Radar"
+  },
+  {
+   "title": "NSTC International Internship 2027 in Taiwan | Paid Internships",
+   "excerpt": "Looking for an international internship? The NSTC International Internship 2027 in Taiwan is the perfect opportunity. This Taiwan Internship is open to international students from around the world. The International Internship Pilot Program (IIPP) is an initiative of the National Science and Technology Council (NSTC) that offers a platform for international researchers to intern in […]",
+   "link": "https://www.opportunitiescircle.com/nstc-international-internship/",
+   "date": "2026-12-24",
+   "source": "Opportunities Circle"
+  },
+  {
+   "title": "Renaissance Energy SIWES Internship Program 2027 | How To Apply",
+   "excerpt": "Applications are open for the 2027 Renaissance Energy SIWES Internship Program. Renaissance Africa Energy Company is offering Nigerian undergraduates hands-on industrial training in the energy sector. Interns gain technical skills, mentorship and real workplace experience with intakes in February, June and September 2027. Nigerian students in engineering, sciences, IT, social sciences, arts and bu",
+   "link": "https://www.scholarshipregion.com/renaissance-energy-siwes-it-program/",
+   "date": "2026-12-24",
+   "source": "Scholarship Region"
   },
   {
    "title": "Youth Empowerment Fellowship Türkiye 2027 (YEF) – Fully Funded",
@@ -342,6 +377,48 @@
    "link": "https://www2.fundsforngos.org/fellowships/call-for-applications-study-of-the-us-institutes-for-scholars-and-secondary-educators-in-nepal/",
    "date": "2026-12-23",
    "source": "fundsforNGOs"
+  },
+  {
+   "title": "Coe College Global Leadership Full-Tuition Scholarship 2027 | Study in the USA",
+   "excerpt": "Coe College offers a Global Leadership Scholarship, providing one full-tuition scholarship annually to a non-U.S. citizen high school student outside the U.S. This scholarship covers tuition for the year of entry and is renewable for three additional years. Read Also: Fembol Social Impact Grant (SIG) 2025 for Nigerian Students | Win Up to ₦3 Million … Read more",
+   "link": "https://www.afterschoolafrica.com/100610/coe-college-global-leadership-scholarship/",
+   "date": "2026-12-23",
+   "source": "After School Africa"
+  },
+  {
+   "title": "ELM Production Graduate Internship Programme 2027 at Chemo-Pharma Laboratories in Lagos, Nigeria (6-Month Paid Internship)",
+   "excerpt": "The Enabling Local Manufacturing (ELM) Programme, funded by the EU and AECID and implemented by UNICEF Nigeria, is offering training and six-month paid internships in pharmaceutical manufacturing for young Nigerians aged 18-29. The program aims to include recent graduates, out-of-school youth, women, persons with disabilities, and individuals from underserved communities, with interns working alon",
+   "link": "https://www.afterschoolafrica.com/124805/elm-production-graduate-internship-programme/",
+   "date": "2026-12-23",
+   "source": "After School Africa"
+  },
+  {
+   "title": "ACCE+ Doctoral Landscape Award (DLA) 2027–2028 in the UK: How to Apply",
+   "excerpt": "The University of Liverpool is inviting applications for the 2027–2028 Addressing the Challenges of Changing Environments – ACCE+ Doctoral Landscape Award (DLA), a competitive PhD funding programme supported by the Natural Environment Research Council (NERC). It offers funded doctoral research opportunities for graduates focused on major environmental challenges such as biodiversity loss, climate ",
+   "link": "https://www.afterschoolafrica.com/124801/acce-doctoral-landscape-award/",
+   "date": "2026-12-23",
+   "source": "After School Africa"
+  },
+  {
+   "title": "GIST International Undergraduate Scholarship 2027 in South Korea (Full Tuition + Up to ₩530,000/Month)",
+   "excerpt": "The GIST scholarship in South Korea is open to international students who desire to pursue their studies in South Korea. Apply Below: Application Deadline & Key Dates (Fall 2027 Entry): Application & Document / Referee Deadline: Friday, 29 January 2027 (portal open 1 December 2026 – 29 January 2027) Evaluation Period: 1 February – 31 … Read more",
+   "link": "https://www.afterschoolafrica.com/86524/fully-funded-gist-scholarship-in-south-korea-2024-25/",
+   "date": "2026-12-23",
+   "source": "After School Africa"
+  },
+  {
+   "title": "The Cardiff University Undergraduate International Excellence Scholarships in the UK 2027",
+   "excerpt": "The Cardiff University Undergraduate International Excellence scholarships offer several half-fee scholarships to undergraduate international students who can demonstrate their academic potential. Apply Now: Application Deadline: 23:59 on 2 April 2027 Tell Me About The Award: Cardiff University offers several half-fee scholarships for international undergraduate students starting in autumn 2027, b",
+   "link": "https://www.afterschoolafrica.com/91018/undergraduate-international-excellence-scholarships/",
+   "date": "2026-12-23",
+   "source": "After School Africa"
+  },
+  {
+   "title": "Iowa State University International Merit Scholarships 2027 in the USA (Up to US$40,000 First-Year)",
+   "excerpt": "Are you an international student aiming to study in the USA? Apply for Iowa State University’s merit scholarships, which are worth up to $40,000. Apply below: Application Deadline & Key Dates (2027 Entry): Fall 2027 (First-Year): Priority 15 February 2027 | Final & Offer Acceptance 1 May 2027 Fall 2027 (Transfer): Priority 1 March 2027 … Read more",
+   "link": "https://www.afterschoolafrica.com/97122/iowa-state-university-international-merit-scholarships/",
+   "date": "2026-12-23",
+   "source": "After School Africa"
   },
   {
    "title": "Stipendium Hungaricum Scholarship 2027/2028 for Nigerians in Hungary (Tuition-Free, €120–€495/Month Stipend, Accommodation & Medical Insurance)",
@@ -15730,13 +15807,6 @@
    "source": "After School Africa"
   },
   {
-   "title": "Coe College Global Leadership Full-Tuition Scholarship 2027 | Study in the USA",
-   "excerpt": "Coe College offers a Global Leadership Scholarship, providing one full-tuition scholarship annually to a non-U.S. citizen high school student outside the U.S. This scholarship covers tuition for the year of entry and is renewable for three additional years. Read Also: Application Deadline: Tell Me About The Program: The Coe College Global Leadership Scholarship is a … Read more",
-   "link": "https://www.afterschoolafrica.com/100610/coe-college-global-leadership-scholarship/",
-   "date": "2026-11-04",
-   "source": "After School Africa"
-  },
-  {
    "title": "University of Tokyo Amgen Scholars Program Japan 2027: Fully Funded Undergraduate Research Guide",
    "excerpt": "The Amgen Scholars Program at the University of Tokyo offers outstanding undergraduates from across Asia the opportunity to engage in advanced research at one of the region’s top universities. Students join a lab within one of the participating graduate schools or institutes: Medicine, Engineering, Science, Agricultural and Life Sciences, Arts and Sciences, Pharmaceutical Sciences, Industrial … Re",
    "link": "https://www.afterschoolafrica.com/100555/amgen-scholars-program/",
@@ -21985,62 +22055,6 @@
    "excerpt": "Deadline: September 6, 2026 Applications are open for the Kenya Artificial Intelligence Accelerator Programme 2026. The accelerator is a national initiative of the Ministry of Information, Communications and the Digital Economy (MICDE), the Technopolis Development Authority (TDA), and the United Nations Development Programme (UNDP) Kenya to identify and support safe, responsible and high-impact AI",
    "link": "https://opportunitydesk.org/2026/08/27/kenya-artificial-intelligence-accelerator-programme-2026/",
    "date": "2026-08-27",
-   "source": "Opportunity Desk"
-  },
-  {
-   "title": "South African Master in Ocean Sciences (AOS-SAMOS) 2027: Fully Interdisciplinary Master’s Programme for Aspiring Ocean Professionals",
-   "excerpt": "The South African Master in Ocean Sciences (AOS-SAMOS) is an innovative postgraduate programme designed to strengthen Ocean Sciences education, research capacity and professional opportunities in South Africa while supporting the sustainable development of the country’s growing Blue Economy. The programme brings together nine South African universities, national research institutions and European ",
-   "link": "https://opportunitiesforyouth.org/2026/08/26/south-african-master-in-ocean-sciences-aos-samos-2027-fully-interdisciplinary-masters-programme-for-aspiring-ocean-professionals/",
-   "date": "2026-08-26",
-   "source": "Opportunities for Youth"
-  },
-  {
-   "title": "UNSW International Student Scholarships 2026: Study Opportunities at the University of New South Wales Australia",
-   "excerpt": "The University of New South Wales (UNSW Sydney) offers a range of scholarships and financial support…",
-   "link": "https://opportunitiesfeed.com/2026/08/26/student-scholarships/",
-   "date": "2026-08-26",
-   "source": "Opportunities Feed"
-  },
-  {
-   "title": "Erasmus Mundus Scholarship 2027-29 | A Complete Guide",
-   "excerpt": "One of the most competitive and anticipated scholarships in Europe is finally accepting applications! You heard it right—fasten your seat belts as we share this amazing opportunity with you. Applications are open for the Erasmus Mundus Scholarship for the 2027-29 academic session. This fully funded scholarship in Europe is open to international students worldwide. Funded […]",
-   "link": "https://opportunitiesradar.com/erasmus-mundus-scholarship-2027/",
-   "date": "2026-08-26",
-   "source": "Opportunities Radar"
-  },
-  {
-   "title": "La Trobe University Project-Based Graduate Research Scholarships 2026/27",
-   "excerpt": "The La Trobe University Project-Based Graduate Research Scholarships 2026/27 are an excellent opportunity for students who want to pursue a PhD in Australia. These scholarships in Australia support students who wish to join specific funded research projects at La Trobe University. Successful applicants will receive a generous stipend of $36,000 per year at the 2026 […]",
-   "link": "https://www.opportunitiescircle.com/la-trobe-university-project-based-graduate-research-scholarships/",
-   "date": "2026-08-26",
-   "source": "Opportunities Circle"
-  },
-  {
-   "title": "10 In-Demand Courses To Study In Canada For Permanent Residency",
-   "excerpt": "Canada attracts international students with globally recognised education and opportunities to gain work experience after graduation. Its immigration system also prioritises workers in occupations linked to labour-market needs. Choosing a course in Canada should go beyond popularity. You must consider programmes that lead to realistic career opportunities, in-demand occupations and immigration pat",
-   "link": "https://www.scholarshipregion.com/in-demand-courses-to-study-in-canada-for-permanent-residency/",
-   "date": "2026-08-26",
-   "source": "Scholarship Region"
-  },
-  {
-   "title": "Funding a Greener Future: Environmental Grants and Opportunities",
-   "excerpt": "[August 2026] Discover environmental grants, awards, research programs, and funding opportunities supporting biodiversity, climate action, conservation, sustainable energy, and environmental innovation in August 2026. Applications Open for Rainforest Trust Program Deadline: 01-October-2026 Rainforest Trust provides conservation grants to non-profit organizations, Indigenous Peoples, and local comm",
-   "link": "https://www2.fundsforngos.org/listing/funding-a-greener-future-environmental-grants-and-opportunities/",
-   "date": "2026-08-26",
-   "source": "fundsforNGOs"
-  },
-  {
-   "title": "Submit Applications for Chevening Scholarship (Honduras)",
-   "excerpt": "[vc_row type=”in_container” full_screen_row_position=”middle” column_margin=”default” column_direction=”default” column_direction_tablet=”default” column_direction_phone=”default” scene_position=”center” scale_desktop=”0.8″ text_color=”dark” text_align=”center” row_border_radius=”none” row_border_radius_applies=”bg” zindex=”auto” overflow=”hidden” advanced_gradient_angle=”0″ overlay_strength=”0.3″",
-   "link": "https://andpurpose.world/submit-applications-for-chevening-scholarship-honduras/",
-   "date": "2026-08-26",
-   "source": "&Purpose"
-  },
-  {
-   "title": "Jobberman Monitoring, Evaluation, Research and Learning (MERL) Fellowship 2026",
-   "excerpt": "Deadline: August 30, 2026 Applications are open for the Jobberman Monitoring, Evaluation, Research and Learning (MERL) Fellowship 2026. The Jobberman MERL Fellowship is a three-month (12-Weeks) capacity-building programme designed to equip aspiring and early-career development professionals between the ages of 18 and 35 years with the technical and practical skills required to excel in Monitoring,",
-   "link": "https://opportunitydesk.org/2026/08/26/jobberman-merl-fellowship-2026/",
-   "date": "2026-08-26",
    "source": "Opportunity Desk"
   }
  ]
