@@ -1,32 +1,81 @@
 {
- "generated": "2026-12-25T11:39:42+00:00",
+ "generated": "2026-12-26T11:05:36+00:00",
  "sources": {
-  "Opportunity Desk": "ok (+108)",
+  "Opportunity Desk": "ok (+109)",
   "Opportunities for Africans": "ok (+55)",
   "Scholars4Dev": "ok (+5)",
   "Opportunities Corners": "ok (+30)",
   "ProFellow": "ok (+57)",
-  "Opportunities for Youth": "ok (+4)",
-  "After School Africa": "ok (+22)",
-  "Opportunities Feed": "ok (+10)",
-  "Opportunities Radar": "ok (+21)",
-  "Opportunities Circle": "ok (+19)",
+  "Opportunities for Youth": "ok (+5)",
+  "After School Africa": "ok (+16)",
+  "Opportunities Feed": "ok (+11)",
+  "Opportunities Radar": "ok (+24)",
+  "Opportunities Circle": "ok (+18)",
   "Opportunities Nexus": "ok (+25)",
   "Oya Opportunities": "ok (+31)",
-  "Persmind": "ok (+2)",
+  "Persmind": "failed: HTTPError",
   "Mladiinfo": "ok (+116)",
-  "Scholarship Region": "ok (+12)",
+  "Scholarship Region": "ok (+13)",
   "Greatyop": "ok (+93)",
-  "fundsforNGOs": "ok (+6)",
-  "&Purpose": "ok (+51)"
+  "fundsforNGOs": "ok (+7)",
+  "&Purpose": "ok (+52)"
  },
  "items": [
+  {
+   "title": "19th APNG Camp 2027 in Kuala Lumpur, Malaysia (Fully Funded)",
+   "excerpt": "The Asia Pacific Next Generation is pleased to announce the call for applications for its 19th APNG Camp 2027 in Malaysia. It’s a fully funded international learning opportunity designed for young people interested in Artificial Intelligence, cybersecurity, technology, and internet governance. It’s a 3-day international camp held from March 5 to 7, 2027, in Greater […]",
+   "link": "https://opportunitiesradar.com/19th-apng-camp-2027/",
+   "date": "2026-12-26",
+   "source": "Opportunities Radar"
+  },
+  {
+   "title": "BlueDot Deep Field Fellowship 2027 in USA (Fully Funded)",
+   "excerpt": "Are you interested in building a career in AI safety? Here is an exciting international fellowship you shouldn’t miss! Applications are open for the BlueDot Deep Field Fellowship 2027 in the United States. It’s an eight-week immersive fellowship program offered by BlueDot Impact in San Francisco, designed exclusively for students, graduates, and professionals interested in building careers in AI s",
+   "link": "https://opportunitiesradar.com/bluedot-deep-field-fellowship-2027/",
+   "date": "2026-12-26",
+   "source": "Opportunities Radar"
+  },
   {
    "title": "FuSEP Summer Exchange Program in China 2027 | Fully Funded",
    "excerpt": "Opportunities Circle is here with another exciting opportunity! The FuSEP Summer Exchange Program 2027 in China is currently accepting applications. This fully funded exchange program in China is an exciting opportunity for all young scientists from around the world. The Future Scientist Exchange Program (FuSEP) is an initiative of the USTC in China that allows […]",
    "link": "https://www.opportunitiescircle.com/fusep-summer-exchange-program-in-china/",
    "date": "2026-12-25",
    "source": "Opportunities Circle"
+  },
+  {
+   "title": "UNDP Seoul Policy Centre Internships 2027 in Korea (Paid)",
+   "excerpt": "Want to gain professional work experience with the United Nations in South Korea? Here is an exciting opportunity. Applications are open for the UNDP Seoul Policy Centre Internships 2027. The United Nations Development Programme (UNDP), through its official portal, has recently announced multiple internship positions across six areas, including administration, digital innovation, communication, gr",
+   "link": "https://opportunitiesradar.com/undp-seoul-policy-centre-internships-2027/",
+   "date": "2026-12-25",
+   "source": "Opportunities Radar"
+  },
+  {
+   "title": "OHCHR Minorities Fellowship Programme 2027 in Switzerland (Fully Funded)",
+   "excerpt": "Applications are open for the OHCHR Minorities Fellowship Programme 2027 in Switzerland. This fully funded international training opportunity, organized by the United Nations Office of the High Commissioner for Human Rights (OHCHR), is exclusively for human rights activists and community representatives from national, ethnic, religious, or linguistic minority groups who want to learn how to […]",
+   "link": "https://opportunitiesradar.com/ohchr-minorities-fellowship-programme-2027/",
+   "date": "2026-12-25",
+   "source": "Opportunities Radar"
+  },
+  {
+   "title": "University of Newcastle Industry PhD Scholarship 2027 | Fully Funded",
+   "excerpt": "Applications are open for the 2027 University of Newcastle Industry PhD Scholarship. The University of Newcastle Industry PhD Scholarship fully funds a PhD in health financing, working with NSW Health in Australia. It covers tuition and pays a A$38,938 ($25,300) yearly stipend, plus top-ups worth up to A$22,135 a year. Domestic and international students can […]",
+   "link": "https://www.scholarshipregion.com/university-of-newcastle-industry-phd/",
+   "date": "2026-12-25",
+   "source": "Scholarship Region"
+  },
+  {
+   "title": "BlueDot Impact Deep Field Fellowship in USA 2027 | Fully Funded",
+   "excerpt": "Applications are open for the 2027 BlueDot Impact Deep Field Fellowship. The BlueDot Impact Deep Field Fellowship is a fully funded, eight-week AI safety programme in San Francisco. It covers flights, housing and food and pays a $10,000 stipend. People from any background can apply until January 24, 2027. This post explains the eligibility requirements, […]",
+   "link": "https://www.scholarshipregion.com/bluedot-impact-deep-field-fellowship/",
+   "date": "2026-12-25",
+   "source": "Scholarship Region"
+  },
+  {
+   "title": "ISHLT 2027 Research Grants",
+   "excerpt": "[vc_row type=”in_container” full_screen_row_position=”middle” column_margin=”default” column_direction=”default” column_direction_tablet=”default” column_direction_phone=”default” scene_position=”center” scale_desktop=”0.8″ text_color=”dark” text_align=”left” row_border_radius=”none” row_border_radius_applies=”bg” zindex=”auto” row_position_desktop=”default” row_position_tablet=”inherit” row_posit",
+   "link": "https://andpurpose.world/ishlt-2027-research-grants/",
+   "date": "2026-12-25",
+   "source": "&Purpose"
   },
   {
    "title": "Taiwan International Internship Program 2027 (TIIP) – Funded",
@@ -2514,7 +2563,7 @@
    "source": "Opportunities Circle"
   },
   {
-   "title": "Stipendium Hungaricum Scholarship 2027-28 | Fully Funded | Deadline 15 January 2027",
+   "title": "Stipendium Hungaricum Scholarship 2027-28 | Fully Funded | Deadline 1 February 2027",
    "excerpt": "Applications are open for the Stipendium Hungaricum Scholarship 2027! This Hungarian scholarship is an excellent opportunity for international students to study at one of the top institutes in Hungary with financial support. Students from around the world can apply to pursue undergraduate, master’s, one-tier master’s, and non-degree programs in Hungary. The Hungary Government Scholarships are […]",
    "link": "https://www.opportunitiescircle.com/stipendium-hungaricum-scholarship/",
    "date": "2026-12-15",
@@ -22034,27 +22083,6 @@
    "excerpt": "Deadline: September 14, 2026 Applications are open for the Defra Research and Development Fellowship Programme 2026. This programme provides an opportunity for scientists and analysts to gain experience in a policy focused environment and understand how evidence is used within government. Feedback from past cohorts of fellows highlights the opportunity the programme has afforded to form new networ",
    "link": "https://opportunitydesk.org/2026/08/28/defra-research-and-development-fellowship-programme-2026/",
    "date": "2026-08-28",
-   "source": "Opportunity Desk"
-  },
-  {
-   "title": "Huawei Free Online Courses 2026 | 250+ ICT Courses with Free Certificate",
-   "excerpt": "Enroll in 250+ Huawei free online courses with free certificates in 2026. Learn AI, 5G, Cloud Computing, Networking, Cybersecurity, Big Data, IoT, and more. Open to everyone worldwide — no deadline, no fees. Enroll anytime at e.huawei.com/en/talent/learning.",
-   "link": "https://opportunitiesnexus.com/huawei-free-online-courses-2026/",
-   "date": "2026-08-27",
-   "source": "Opportunities Nexus"
-  },
-  {
-   "title": "10 STEM Courses You Can Study in South Korea as an International Student",
-   "excerpt": "South Korea has become one of Asia’s leading destinations for international students, particularly for those interested in science, technology and engineering. This country is generally known for its advanced technology sector, globally recognised universities, and strong investment in research and innovation. The country also offers international students the opportunity to study in a highly deve",
-   "link": "https://www.scholarshipregion.com/stem-courses-you-can-study-in-south-korea/",
-   "date": "2026-08-27",
-   "source": "Scholarship Region"
-  },
-  {
-   "title": "Kenya Artificial Intelligence Accelerator Programme 2026",
-   "excerpt": "Deadline: September 6, 2026 Applications are open for the Kenya Artificial Intelligence Accelerator Programme 2026. The accelerator is a national initiative of the Ministry of Information, Communications and the Digital Economy (MICDE), the Technopolis Development Authority (TDA), and the United Nations Development Programme (UNDP) Kenya to identify and support safe, responsible and high-impact AI",
-   "link": "https://opportunitydesk.org/2026/08/27/kenya-artificial-intelligence-accelerator-programme-2026/",
-   "date": "2026-08-27",
    "source": "Opportunity Desk"
   }
  ]
