@@ -1,26 +1,61 @@
 {
- "generated": "2026-12-26T11:05:36+00:00",
+ "generated": "2026-12-27T11:16:43+00:00",
  "sources": {
-  "Opportunity Desk": "ok (+109)",
-  "Opportunities for Africans": "ok (+55)",
+  "Opportunity Desk": "ok (+110)",
+  "Opportunities for Africans": "ok (+57)",
   "Scholars4Dev": "ok (+5)",
   "Opportunities Corners": "ok (+30)",
   "ProFellow": "ok (+57)",
-  "Opportunities for Youth": "ok (+5)",
-  "After School Africa": "ok (+16)",
+  "Opportunities for Youth": "ok (+7)",
+  "After School Africa": "ok (+18)",
   "Opportunities Feed": "ok (+11)",
-  "Opportunities Radar": "ok (+24)",
-  "Opportunities Circle": "ok (+18)",
-  "Opportunities Nexus": "ok (+25)",
-  "Oya Opportunities": "ok (+31)",
-  "Persmind": "failed: HTTPError",
+  "Opportunities Radar": "ok (+21)",
+  "Opportunities Circle": "ok (+20)",
+  "Opportunities Nexus": "ok (+28)",
+  "Oya Opportunities": "ok (+32)",
+  "Persmind": "ok (+2)",
   "Mladiinfo": "ok (+116)",
-  "Scholarship Region": "ok (+13)",
+  "Scholarship Region": "ok (+11)",
   "Greatyop": "ok (+93)",
   "fundsforNGOs": "ok (+7)",
-  "&Purpose": "ok (+52)"
+  "&Purpose": "ok (+51)"
  },
  "items": [
+  {
+   "title": "Stipendium Hungaricum Scholarship 2027/2028 for Nigerians in Hungary (Tuition-Free, €120–€495/Month Stipend, Accommodation & Medical Insurance)",
+   "excerpt": "The Federal Government of Nigeria has opened applications for the 2027/2028 Stipendium Hungaricum Scholarship Programme, which offers eligible students tuition-free education and monthly stipends of €120 to €495 for undergraduate, master’s, and doctoral degrees at Hungarian universities. Funded by Hungary, the scholarship also covers accommodation and medical insurance. The Department of Scholarsh",
+   "link": "https://www.afterschoolafrica.com/124757/stipendium-hungaricum-scholarship-for-nigerians/",
+   "date": "2026-12-27",
+   "source": "After School Africa"
+  },
+  {
+   "title": "Cambridge MBA 2027 Boustany Foundation MBA Scholarship & Admissions (75% Tuition + Monaco Internship)",
+   "excerpt": "Applications are now open for the 2024 Boustany Foundation Cambridge University MBA Scholarship. Qualified, interested candidates who want to expand their business knowledge can now submit their applications. Suggested: University Of Glasgow African Excellence Full Tuition Scholarships 2024/2025 For African Students Application Deadline & Key Dates: Round 3: 4 January 2027 Round 4: 22 March … Read",
+   "link": "https://www.afterschoolafrica.com/81956/boustany-foundation-cambridge-university-mba-scholarship/",
+   "date": "2026-12-27",
+   "source": "After School Africa"
+  },
+  {
+   "title": "Barcelona School of Economics (BSE) Master’s Scholarships & Tuition Waivers 2027–2028 in Spain (Up to €18,500–€20,000 Tuition Coverage)",
+   "excerpt": "International students who want to pursue their master’s degree are encouraged to apply for the Barcelona School Of Economics is Offering Fully Funded BSE Scholarships 2025 which offers complete and partial scholarship options for applicants. Apply below: Application Deadline & Key Dates (2027–2028 Entry): First-Round Application & Full Funding Consideration Deadline: Friday, 15 January 2027 … Rea",
+   "link": "https://www.afterschoolafrica.com/92848/barcelona-school-of-economics-bse-masters-scholarships/",
+   "date": "2026-12-27",
+   "source": "After School Africa"
+  },
+  {
+   "title": "UNSW Nuclear Engineering Scholarship and Awards Program in Australia (Up to AUD $10,000/yr)",
+   "excerpt": "Students pursuing careers in advanced energy systems and nuclear technologies can apply for the Nuclear Engineering Undergraduate Award 2026 at the University of New South Wales (UNSW). This award targets high-performing undergraduate students in their honours year, aiming to enhance the skilled workforce in the nuclear science and engineering sector amid rising global demand for … Read more",
+   "link": "https://www.afterschoolafrica.com/114549/nuclear-engineering-undergraduate-award/",
+   "date": "2026-12-27",
+   "source": "After School Africa"
+  },
+  {
+   "title": "Top 20 Fully Funded Master’s Scholarships in the UK for 2027",
+   "excerpt": "Top 20 Fully Funded Master’s Scholarships in the UK for 2027 Are you planning to pursue a master’s degree in the United Kingdom in 2027? Several prestigious UK universities, government programmes and international foundations offer fully funded scholarships for outstanding students from around the world. These scholarships can provide full tuition fee coverage, living allowances, […]",
+   "link": "https://oyaop.com/opportunity/scholarships-and-fellowships/top-20-fully-funded-masters-scholarships-in-the-uk-for-2027/",
+   "date": "2026-12-27",
+   "source": "Oya Opportunities"
+  },
   {
    "title": "19th APNG Camp 2027 in Kuala Lumpur, Malaysia (Fully Funded)",
    "excerpt": "The Asia Pacific Next Generation is pleased to announce the call for applications for its 19th APNG Camp 2027 in Malaysia. It’s a fully funded international learning opportunity designed for young people interested in Artificial Intelligence, cybersecurity, technology, and internet governance. It’s a 3-day international camp held from March 5 to 7, 2027, in Greater […]",
@@ -34,6 +69,55 @@
    "link": "https://opportunitiesradar.com/bluedot-deep-field-fellowship-2027/",
    "date": "2026-12-26",
    "source": "Opportunities Radar"
+  },
+  {
+   "title": "The West Africa Regional Public Health Emergency Management (PHEM) Intermediate Training Program 2027 for mid-career public health professionals.",
+   "excerpt": "Application Deadline: January 31st, 2027 Applications are now open for the 2027 West Africa Regional Public Health Emergency Management (PHEM) Intermediate Training Program. The program is designed for mid-career public…",
+   "link": "https://www.opportunitiesforafricans.com/the-west-africa-regional-public-health-emergency-management-phem-intermediate-training-program-2027/",
+   "date": "2026-12-26",
+   "source": "Opportunities for Africans"
+  },
+  {
+   "title": "The Public Health Emergency Preparedness, Response and Recovery (PHEPRR) Fellowship Program 2027 for public health professionals (Fully Funded)",
+   "excerpt": "Application Deadline: 31 January 2027 Applications are now open for the 2027 Public Health Emergency Preparedness, Response and Recovery (PHEPRR) Fellowship Program. The PHEPRR Fellowship is a 6-month training program…",
+   "link": "https://www.opportunitiesforafricans.com/the-public-health-emergency-preparedness-response-and-recovery-pheprr-fellowship-program-2027/",
+   "date": "2026-12-26",
+   "source": "Opportunities for Africans"
+  },
+  {
+   "title": "FuSEP Summer Exchange Program 2027 in China – Fully Funded",
+   "excerpt": "Are you an undergraduate or graduate student? Do you want to gain practical research experience at one of China’s leading research institutes before graduation, with all your expenses covered? The FuSEP Summer Exchange Program 2027 in China is an opportunity you shouldn’t miss. FUSEP, also known as the Future Scientist Exchange Programme, is a flagship […]",
+   "link": "https://opportunitiesradar.com/fusep-summer-exchange-program-2027/",
+   "date": "2026-12-26",
+   "source": "Opportunities Radar"
+  },
+  {
+   "title": "Sophie Germain Scholarship 2027 in France | Funded",
+   "excerpt": "Are you looking for an international scholarship to pursue your master’s in Europe? If yes, then you are at the right place. Applications are open for the Sophie Germain Scholarship 2027 in France. The Sophie German Scholarship is a funded master’s scholarship in Europe. The European scholarship is open to international students from all over […]",
+   "link": "https://www.opportunitiescircle.com/sophie-germain-scholarship/",
+   "date": "2026-12-26",
+   "source": "Opportunities Circle"
+  },
+  {
+   "title": "University of St Andrews Global Fellowship 2027-28 in UK",
+   "excerpt": "Are you an outstanding researcher or academic looking for an international research opportunity in the UK? If yes, then the University of St Andrews Global Fellowship 2027-28 is an excellent opportunity to collaborate with leading academics and advance your research. This international fellowship in UK welcomes emerging and established scholars from around the world who […]",
+   "link": "https://www.opportunitiescircle.com/university-of-st-andrews-global-fellowship/",
+   "date": "2026-12-26",
+   "source": "Opportunities Circle"
+  },
+  {
+   "title": "Taiwan International Internship Program 2027 | NTD 30,000/Month",
+   "excerpt": "Taiwan International Internship Program 2027 (TIIP) at Academia Sinica, Taipei: a 2-month research internship for non-Taiwanese bachelor’s students graduating in 2027 or 2028, master’s students and graduates. NTD 30,000 a month before tax and 50% of the cheapest round-trip fare (up to NTD 15,000). No application fee. Deadline: 15 January 2027, 23:59 Taiwan time.",
+   "link": "https://opportunitiesnexus.com/taiwan-international-internship-program/",
+   "date": "2026-12-26",
+   "source": "Opportunities Nexus"
+  },
+  {
+   "title": "ISSBD 2 × 2 Grant 2027",
+   "excerpt": "[vc_row type=”in_container” full_screen_row_position=”middle” column_margin=”default” column_direction=”default” column_direction_tablet=”default” column_direction_phone=”default” scene_position=”center” scale_desktop=”0.8″ text_color=”dark” text_align=”left” row_border_radius=”none” row_border_radius_applies=”bg” zindex=”auto” row_position_desktop=”default” row_position_tablet=”inherit” row_posit",
+   "link": "https://andpurpose.world/issbd-2-x-2-grant-2027/",
+   "date": "2026-12-26",
+   "source": "&Purpose"
   },
   {
    "title": "FuSEP Summer Exchange Program in China 2027 | Fully Funded",
@@ -470,11 +554,18 @@
    "source": "After School Africa"
   },
   {
-   "title": "Stipendium Hungaricum Scholarship 2027/2028 for Nigerians in Hungary (Tuition-Free, €120–€495/Month Stipend, Accommodation & Medical Insurance)",
-   "excerpt": "The Federal Government of Nigeria has opened applications for the 2027/2028 Stipendium Hungaricum Scholarship Programme, which offers eligible students tuition-free education and monthly stipends of €120 to €495 for undergraduate, master’s, and doctoral degrees at Hungarian universities. Funded by Hungary, the scholarship also covers accommodation and medical insurance. The Department of Scholarsh",
-   "link": "https://www.afterschoolafrica.com/124757/stipendium-hungaricum-scholarship-for-nigerians/",
-   "date": "2026-12-22",
-   "source": "After School Africa"
+   "title": "Canadian Water Resources Association (CWRA) Scholarships 2027: Apply for Graduate Funding Worth Up to $5,000 in Canada",
+   "excerpt": "Are you a graduate student passionate about water resources research, environmental sustainability, water management, and the development of solutions to global water challenges? Are you looking for financial support to advance your postgraduate education and contribute to research that promotes sustainable water resources? The Canadian Water Resources Association (CWRA) Scholarships 2027 are now ",
+   "link": "https://opportunitiesforyouth.org/2026/12/23/canadian-water-resources-association-cwra-scholarships-2027-apply-for-graduate-funding-worth-up-to-5000-in-canada/",
+   "date": "2026-12-23",
+   "source": "Opportunities for Youth"
+  },
+  {
+   "title": "British Council English Language Assistants Programme 2027–2028: Paid Teaching Opportunities Abroad",
+   "excerpt": "The British Council English Language Assistants (ELA) Programme 2027–2028 is inviting applications from eligible candidates interested in teaching English overseas while gaining international work experience and cultural exposure. Established in 1905, the programme is one of the British Council’s major international mobility initiatives. Every year, it sends approximately 1,800 English Language As",
+   "link": "https://opportunitiesforyouth.org/2026/12/23/british-council-english-language-assistants-programme-2027-2028-paid-teaching-opportunities-abroad/",
+   "date": "2026-12-23",
+   "source": "Opportunities for Youth"
   },
   {
    "title": "The Africa Centre for Energy Policy (ACEP) Next Generation Resource Governance Leaders Program Cohort 12 for young Africans (Fully Funded to Accra)",
@@ -4607,13 +4698,6 @@
    "source": "After School Africa"
   },
   {
-   "title": "Cambridge MBA 2027 Boustany Foundation MBA Scholarship & Admissions (75% Tuition + Monaco Internship)",
-   "excerpt": "Applications are now open for the 2024 Boustany Foundation Cambridge University MBA Scholarship. Qualified, interested candidates who want to expand their business knowledge can now submit their applications. Suggested: University Of Glasgow African Excellence Full Tuition Scholarships 2024/2025 For African Students Application Deadline & Key Dates: Round 3: 4 January 2027 Round 4: 22 March … Read",
-   "link": "https://www.afterschoolafrica.com/81956/boustany-foundation-cambridge-university-mba-scholarship/",
-   "date": "2026-12-09",
-   "source": "After School Africa"
-  },
-  {
    "title": "Global Burden of Disease Fellowship 2027: Research Training and Career Development for Health Data Professionals",
    "excerpt": "The Global Burden of Disease Fellowship (GBD Fellowship) at the University of Washington’s Institute for Health…",
    "link": "https://opportunitiesfeed.com/2026/12/09/gbd-fellowship/",
@@ -5840,7 +5924,7 @@
   },
   {
    "title": "Woven Toyota Japan Internship 2027 (Fully Funded)",
-   "excerpt": "Applications are open for the Woven Toyota Japan Internship 2027. It is a Fully Funded International Internship in Japan for International and Japanese students. The Internship is open to currently enrolled Bachelor’s, Master’s, and PhD students from all around the world. The Duration of the Internship is 3 Months. Participants will work at Woven Toyota […]",
+   "excerpt": "Applications are open for the Woven Toyota Japan Internship 2027. It is a Fully Funded International Internship in Japan for International and Japanese students. The Internship is open to currently enrolled Bachelor’s, Master’s, and PhD students from all around the world. The internship lasts 3 Months. Participants will work at Woven Toyota Nihonbashi (Headquarters). The Office is […]",
    "link": "https://opportunitiescorners.com/woven-toyota-japan-internship-2027/",
    "date": "2026-12-06",
    "source": "Opportunities Corners"
@@ -21016,7 +21100,7 @@
   },
   {
    "title": "Emirates Group Elevate Internship 2027 | AED 5,000/Month | Complete Guide",
-   "excerpt": "Apply for the Emirates Group Elevate Internship 2027 in Dubai — a paid six-month internship with AED 5,000 monthly salary, company accommodation or AED 2,000 allowance, sponsored flights, visa, Emirates ID and medical insurance. For final-year students and recent graduates. Deadline: 28 September 2026. Apply at emiratesgroupcareers.com.",
+   "excerpt": "Apply for the Emirates Group Elevate Internship 2027 in Dubai — a paid six-month internship with AED 5,000 monthly salary, company accommodation or AED 2,000 allowance, sponsored flights, visa, Emirates ID and medical insurance. For final-year students and recent graduates. Applications for the 2027 intake closed on 28 September 2026; the next round will be posted at emiratesgroupcareers.com.",
    "link": "https://opportunitiesnexus.com/emirates-group-elevate-internship-2027/",
    "date": "2026-09-22",
    "source": "Opportunities Nexus"
@@ -21099,7 +21183,7 @@
    "source": "Opportunities Radar"
   },
   {
-   "title": "Islamic University of Madinah Scholarship 2027 | Best Fully Funded Guide",
+   "title": "Islamic University of Madinah Scholarship 2027 | Fully Funded Guide",
    "excerpt": "Apply for the Islamic University of Madinah Scholarship 2027 — fully funded scholarship for international Muslim students from 180+ countries. Monthly stipend + free accommodation + annual flights + healthcare + Umrah trips. Bachelor’s and Master’s programs. Applications NOW OPEN for 1447 AH entry. Apply at studyinsaudi.sa/en.",
    "link": "https://opportunitiesnexus.com/islamic-university-of-madinah-scholarship-2027/",
    "date": "2026-09-21",
@@ -21975,7 +22059,7 @@
   },
   {
    "title": "Free Public Health Courses 2026–2027: Online Training in Health Data, Research and Public Health",
-   "excerpt": "10 December 2026 update. The Global Health Network provides online learning in global health research. Check…",
+   "excerpt": "Reviewed 27 December 2026. The Global Health Network and HDR UK offer different ways to study…",
    "link": "https://opportunitiesfeed.com/2026/09/02/online-training-2/",
    "date": "2026-09-02",
    "source": "Opportunities Feed"
@@ -22063,27 +22147,6 @@
    "link": "https://opportunitiesradar.com/chicago-booth-residence-programme-2027/",
    "date": "2026-08-29",
    "source": "Opportunities Radar"
-  },
-  {
-   "title": "Open Doors Scholarship 2027 in Russia (Fully Funded)",
-   "excerpt": "Study in Russia on a fully funded scholarship through the Open Doors Scholarship 2027. The Open Doors Scholarship is an international competition organized by the Global Universities Association under the auspices of Russia’s Ministry of Science and Higher Education. It offers international students and young researchers the opportunity to pursue Bachelor’s, Master’s, Doctoral (PhD), or […]",
-   "link": "https://opportunitiescorners.com/open-doors-scholarship-2027/",
-   "date": "2026-08-28",
-   "source": "Opportunities Corners"
-  },
-  {
-   "title": "ACT-PREP PhD and Postdoctoral Fellowships 2026: Apply for 25 Funded Research Opportunities in Africa",
-   "excerpt": "Apply for 15 ACT-PREP PhD and 10 postdoctoral research fellowships in clinical trials and epidemic preparedness. Review funding, eligibility, research themes, documents, partner universities and September 2026 deadlines. Applications are open for 25 ACT-PREP research fellowships designed to strengthen Africa’s capacity in clinical trials, infectious-disease surveillance, epidemic preparedness and ",
-   "link": "https://opportunitiesforyouth.org/2026/08/28/act-prep-phd-and-postdoctoral-fellowships-2026-apply-for-25-funded-research-opportunities-in-africa/",
-   "date": "2026-08-28",
-   "source": "Opportunities for Youth"
-  },
-  {
-   "title": "Defra Research and Development Fellowship Programme 2026",
-   "excerpt": "Deadline: September 14, 2026 Applications are open for the Defra Research and Development Fellowship Programme 2026. This programme provides an opportunity for scientists and analysts to gain experience in a policy focused environment and understand how evidence is used within government. Feedback from past cohorts of fellows highlights the opportunity the programme has afforded to form new networ",
-   "link": "https://opportunitydesk.org/2026/08/28/defra-research-and-development-fellowship-programme-2026/",
-   "date": "2026-08-28",
-   "source": "Opportunity Desk"
   }
  ]
 }
