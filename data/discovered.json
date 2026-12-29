@@ -1,26 +1,355 @@
 {
- "generated": "2026-12-28T13:14:18+00:00",
+ "generated": "2026-12-29T12:39:01+00:00",
  "sources": {
-  "Opportunity Desk": "ok (+111)",
-  "Opportunities for Africans": "ok (+55)",
-  "Scholars4Dev": "ok (+6)",
-  "Opportunities Corners": "ok (+30)",
+  "Opportunity Desk": "ok (+110)",
+  "Opportunities for Africans": "ok (+56)",
+  "Scholars4Dev": "ok (+5)",
+  "Opportunities Corners": "ok (+28)",
   "ProFellow": "ok (+57)",
-  "Opportunities for Youth": "ok (+12)",
-  "After School Africa": "ok (+19)",
+  "Opportunities for Youth": "ok (+7)",
+  "After School Africa": "ok (+16)",
   "Opportunities Feed": "ok (+11)",
-  "Opportunities Radar": "ok (+24)",
-  "Opportunities Circle": "ok (+19)",
+  "Opportunities Radar": "ok (+21)",
+  "Opportunities Circle": "ok (+17)",
   "Opportunities Nexus": "ok (+28)",
   "Oya Opportunities": "ok (+34)",
   "Persmind": "ok (+2)",
   "Mladiinfo": "ok (+116)",
-  "Scholarship Region": "ok (+11)",
+  "Scholarship Region": "ok (+12)",
   "Greatyop": "ok (+93)",
-  "fundsforNGOs": "ok (+36)",
+  "fundsforNGOs": "ok (+54)",
   "&Purpose": "ok (+50)"
  },
  "items": [
+  {
+   "title": "La Trobe University Baker Department PhD Scholarship 2027 in Melbourne, Australia (A$36,800/Year Stipend + Tuition Coverage)",
+   "excerpt": "The Baker Department of Cardiovascular Research at La Trobe University offers a PhD scholarship worth $36,800 annually for three and a half years, plus further tuition relief. In order to better understand the risks associated with cardiovascular and cardiometabolic disorders, the department focuses on research on diabetes, cardiovascular disease, and public health. Application Deadline & … Read m",
+   "link": "https://www.afterschoolafrica.com/125001/la-trobe-university-baker-department-phd-scholarship/",
+   "date": "2026-12-29",
+   "source": "After School Africa"
+  },
+  {
+   "title": "St Andrews Blue Carbon Summer Program 2027 in UK (Fully Funded)",
+   "excerpt": "Previously, we shared information about the University of St Andrews Global Fellowship 2027 in the UK; yet again, we are here with another exciting international opportunity from the same institute you must consider. Applications are invited for the St Andrews Blue Carbon Summer Program 2027 in the United Kingdom. Hosted by the University of St Andrews, this […]",
+   "link": "https://opportunitiesradar.com/st-andrews-blue-carbon-summer-program-2027/",
+   "date": "2026-12-29",
+   "source": "Opportunities Radar"
+  },
+  {
+   "title": "Blue Carbon Scholarship 2027 at the University of St Andrews, UK (Fully Funded)",
+   "excerpt": "Blue Carbon Scholarship 2027 at the University of St Andrews, UK (Fully Funded) Applications are now open for the Blue Carbon Scholarship 2027 at the University of St Andrews. The scholarship provides one fully funded place for an international student to attend the two-week Blue Carbon: Science and Policy summer programme in Scotland. The programme […]",
+   "link": "https://oyaop.com/opportunity/scholarships-and-fellowships/blue-carbon-scholarship-2027-at-the-university-of-st-andrews-uk-fully-funded/",
+   "date": "2026-12-29",
+   "source": "Oya Opportunities"
+  },
+  {
+   "title": "FuSEP Summer Research Program 2027 in China | Fully Funded Summer Research Opportunity",
+   "excerpt": "FuSEP Summer Research Program 2027 in China | Fully Funded Summer Research Opportunity Applications are open for the Future Scientist Exchange Program (FuSEP) 2027, a six-week summer research programme hosted by the University of Science and Technology of China (USTC). The programme offers international undergraduate and graduate students an opportunity to work with USTC professors, […]",
+   "link": "https://oyaop.com/opportunity/exchange-programs/fusep-summer-research-program-2027-in-china-fully-funded-summer-research-opportunity/",
+   "date": "2026-12-29",
+   "source": "Oya Opportunities"
+  },
+  {
+   "title": "How Nigerian NGOs Can Find Small Grants for Women’s Rights, Girls’ Education and Economic Empowerment",
+   "excerpt": "Navigating the Landscape: Securing Small Grants for Women’s Rights, Girls’ Education, and Economic Empowerment in Nigeria For Non-Governmental Organizations (NGOs) in Nigeria dedicated to advancing women’s rights, championing girls’ education, and fostering economic empowerment, the pursuit of funding can be a significant undertaking. While large-scale grants often capture headlines, a robust ecos",
+   "link": "https://www2.fundsforngos.org/articles-searching-grants-and-donors/how-nigerian-ngos-can-find-small-grants-for-womens-rights-girls-education-and-economic-empowerment/",
+   "date": "2026-12-29",
+   "source": "fundsforNGOs"
+  },
+  {
+   "title": "How Nigerian NGOs Can Secure Environmental Conservation Grants for Deforestation, Pollution Control and Biodiversity Protection",
+   "excerpt": "Navigating the Landscape of Environmental Grants in Nigeria Nigerian Non-Governmental Organizations (NGOs) play a crucial role in safeguarding the nation’s rich natural heritage and addressing pressing environmental challenges. Securing adequate funding is paramount to the success of these vital conservation efforts. This article delves into the current funding landscape for environmental conserva",
+   "link": "https://www2.fundsforngos.org/articles-searching-grants-and-donors/how-nigerian-ngos-can-secure-environmental-conservation-grants-for-deforestation-pollution-control-and-biodiversity-protection/",
+   "date": "2026-12-29",
+   "source": "fundsforNGOs"
+  },
+  {
+   "title": "How Nigerian NGOs Can Secure Grassroots Human Security Grants for Poverty Reduction and Community Development",
+   "excerpt": "Navigating the Funding Landscape for Grassroots Human Security in Nigeria Securing funding for grassroots human security and community development projects in Nigeria is a critical endeavor for Non-Governmental Organizations (NGOs) working at the forefront of poverty reduction. The landscape of international and local donors, embassies, foundations, and development agencies can appear complex, yet",
+   "link": "https://www2.fundsforngos.org/articles-searching-grants-and-donors/how-nigerian-ngos-can-secure-grassroots-human-security-grants-for-poverty-reduction-and-community-development/",
+   "date": "2026-12-29",
+   "source": "fundsforNGOs"
+  },
+  {
+   "title": "Corporate Funding for Child Education in Kenya: A Practical Guide to Finding Business Partners and Education Grants",
+   "excerpt": "Leveraging Corporate Philanthropy for Child Education in Kenya Kenya’s education sector, while showing progress, continues to grapple with challenges that necessitate supplementary funding. Corporate social responsibility (CSR) initiatives and strategic business partnerships present a significant avenue for addressing these gaps. This guide offers a practical roadmap for NGOs, schools, and educati",
+   "link": "https://www2.fundsforngos.org/articles-searching-grants-and-donors/corporate-funding-for-child-education-in-kenya-a-practical-guide-to-finding-business-partners-and-education-grants/",
+   "date": "2026-12-29",
+   "source": "fundsforNGOs"
+  },
+  {
+   "title": "Environmental Conservation Funding for NGOs in India: International Grants, CSR Opportunities and Government Schemes",
+   "excerpt": "International Grants for Environmental Conservation in India India, with its immense biodiversity and varied ecosystems, presents a compelling landscape for environmental conservation efforts. Non-governmental organizations (NGOs) play a pivotal role in implementing crucial projects on the ground. Securing adequate funding is paramount to their success, and international grants often provide subst",
+   "link": "https://www2.fundsforngos.org/articles-searching-grants-and-donors/environmental-conservation-funding-for-ngos-in-india-international-grants-csr-opportunities-and-government-schemes/",
+   "date": "2026-12-29",
+   "source": "fundsforNGOs"
+  },
+  {
+   "title": "Grassroots Human Security Grants for NGOs in India: Funding Opportunities for Rural Development, Healthcare and Education",
+   "excerpt": "Unlocking Support for India’s Grassroots: A Guide to Human Security Grants for Rural Development, Healthcare, and Education For non-governmental organizations (NGOs) operating at the grassroots level in India, securing funding is often a critical determinant of their ability to enact meaningful change. The pursuit of human security – encompassing freedom from want and freedom from… [Read More]",
+   "link": "https://www2.fundsforngos.org/cat/grassroots-human-security-grants-for-ngos-in-india-funding-opportunities-for-rural-development-healthcare-and-education/",
+   "date": "2026-12-29",
+   "source": "fundsforNGOs"
+  },
+  {
+   "title": "Environmental Conservation Grants for Nonprofits in the USA: Government Funding, Foundations and Corporate Partnerships",
+   "excerpt": "Navigating the Landscape of Environmental Conservation Grants in the USA for Nonprofits The United States offers a robust and diverse funding ecosystem for environmental conservation nonprofits, encompassing significant support from government agencies, a vibrant network of private foundations, and increasingly strategic corporate partnerships. For organizations dedicated to protecting natural res",
+   "link": "https://www2.fundsforngos.org/articles-searching-grants-and-donors/environmental-conservation-grants-for-nonprofits-in-the-usa-government-funding-foundations-and-corporate-partnerships/",
+   "date": "2026-12-29",
+   "source": "fundsforNGOs"
+  },
+  {
+   "title": "How Grassroots NGOs Can Access Small Grants for Community-Led Environmental Conservation",
+   "excerpt": "Identifying Small Grant Opportunities for Community Conservation Grassroots NGOs play a vital role in environmental conservation, often working directly within communities to implement impactful, locally-led projects. Accessing funding, particularly small grants, can be a significant challenge for these organizations. However, numerous avenues exist for them to secure the financial support necessa",
+   "link": "https://www2.fundsforngos.org/articles-searching-grants-and-donors/how-grassroots-ngos-can-access-small-grants-for-community-led-environmental-conservation/",
+   "date": "2026-12-29",
+   "source": "fundsforNGOs"
+  },
+  {
+   "title": "Corporate Funding for Child Education in the USA: Foundations, Business Partnerships and Grant Acquisition Strategies",
+   "excerpt": "Key Corporate Foundations and Their Focus Areas Corporate philanthropy is a vital, yet often complex, landscape for organizations seeking to advance child education in the United States. While direct grants from corporate foundations and structured CSR programs remain significant, understanding emerging models like business partnerships and the nuances of grant acquisition is crucial for success….",
+   "link": "https://www2.fundsforngos.org/articles-searching-grants-and-donors/corporate-funding-for-child-education-in-the-usa-foundations-business-partnerships-and-grant-acquisition-strategies/",
+   "date": "2026-12-29",
+   "source": "fundsforNGOs"
+  },
+  {
+   "title": "How NGOs Can Secure Small Grants for Girls’ Education, Menstrual Health and Economic Empowerment",
+   "excerpt": "Identifying Funding Streams for Girls’ Education, Menstrual Health, and Economic Empowerment Securing small grants for initiatives focused on girls’ education, menstrual health, and economic empowerment requires a strategic approach tailored to the specific needs of grassroots and women-led Non-Governmental Organizations (NGOs). The landscape of international funding, while competitive, offers poc",
+   "link": "https://www2.fundsforngos.org/articles-searching-grants-and-donors/how-ngos-can-secure-small-grants-for-girls-education-menstrual-health-and-economic-empowerment/",
+   "date": "2026-12-29",
+   "source": "fundsforNGOs"
+  },
+  {
+   "title": "How Nigerian NGOs Can Secure International Climate Grants for Community Resilience in 2027",
+   "excerpt": "Navigating International Climate Finance for Nigerian NGOs in 2027 The escalating climate crisis demands robust community resilience strategies, particularly in vulnerable regions like Nigeria. For non-governmental organizations (NGOs) working on the frontlines, securing international climate grants is crucial for implementing effective adaptation and mitigation projects. As we approach 2027, unde",
+   "link": "https://www2.fundsforngos.org/articles-searching-grants-and-donors/how-nigerian-ngos-can-secure-international-climate-grants-for-community-resilience-in-2027/",
+   "date": "2026-12-29",
+   "source": "fundsforNGOs"
+  },
+  {
+   "title": "Call for Entries: Study of the U.S. Institutes for Scholars",
+   "excerpt": "The U.S. Embassy to Madagascar and Comoros invites applications for the Summer 2027 Study of the U.S. Institutes (SUSI) for Scholars, an intensive academic exchange programme designed to deepen participants’ understanding of U.S. society, culture, values and institutions. The programme offers experienced scholars, university faculty and mid-career professionals an opportunity to undertake speciali",
+   "link": "https://www2.fundsforngos.org/fellowships/call-for-entries-study-of-the-u-s-institutes-for-scholars/",
+   "date": "2026-12-29",
+   "source": "fundsforNGOs"
+  },
+  {
+   "title": "AI Grants for African NGOs: International Donors, Emerging Funding Opportunities and Application Strategies",
+   "excerpt": "Navigating the Landscape of AI Funding for African NGOs Artificial Intelligence (AI) is rapidly transforming global development, offering unprecedented opportunities for social impact. For Non-Governmental Organizations (NGOs) operating in Africa, understanding and accessing this burgeoning field of funding is crucial for leveraging AI’s potential to address pressing challenges. This article provi",
+   "link": "https://www2.fundsforngos.org/articles-searching-grants-and-donors/ai-grants-for-african-ngos-international-donors-emerging-funding-opportunities-and-application-strategies/",
+   "date": "2026-12-29",
+   "source": "fundsforNGOs"
+  },
+  {
+   "title": "AI Grants for NGOs in Uganda: Funding Sources for Digital Inclusion and Social Impact",
+   "excerpt": "Navigating the Landscape of AI Grants for Ugandan NGOs: Empowering Digital Inclusion and Social Impact In an era defined by rapid technological advancement, Artificial Intelligence (AI) is emerging as a powerful catalyst for social good. For non-governmental organizations (NGOs) in Uganda, understanding and accessing AI-focused funding opportunities is becoming increasingly critical to enhance dig",
+   "link": "https://www2.fundsforngos.org/articles-searching-grants-and-donors/ai-grants-for-ngos-in-uganda-funding-sources-for-digital-inclusion-and-social-impact/",
+   "date": "2026-12-29",
+   "source": "fundsforNGOs"
+  },
+  {
+   "title": "Digital Civic Space Funding for US Nonprofits: Grants for Civic Technology, Digital Rights and Democratic Participation",
+   "excerpt": "Navigating the Funding Landscape for Digital Civic Engagement in the US The digital realm has become an indispensable arena for civic action, advocacy, and democratic participation. For U.S. nonprofits dedicated to strengthening these areas, securing adequate funding is paramount. This article delves into the current funding landscape, identifying key international donors, foundations, development",
+   "link": "https://www2.fundsforngos.org/articles-searching-grants-and-donors/digital-civic-space-funding-for-us-nonprofits-grants-for-civic-technology-digital-rights-and-democratic-participation/",
+   "date": "2026-12-29",
+   "source": "fundsforNGOs"
+  },
+  {
+   "title": "How Nigerian NGOs Can Access AI Grants for Community Development and Social Innovation",
+   "excerpt": "Leveraging Artificial Intelligence for Enhanced Community Impact in Nigeria Non-governmental organizations (NGOs) in Nigeria are increasingly recognizing the transformative potential of Artificial Intelligence (AI) to amplify their impact on community development and foster social innovation. As AI technologies mature and become more accessible, a growing number of philanthropic foundations, techn",
+   "link": "https://www2.fundsforngos.org/articles-searching-grants-and-donors/how-nigerian-ngos-can-access-ai-grants-for-community-development-and-social-innovation/",
+   "date": "2026-12-29",
+   "source": "fundsforNGOs"
+  },
+  {
+   "title": "Call for Applications: UNESCO International Programme for the Development of Communication Grants (Southern Africa)",
+   "excerpt": "The United Nations Educational, Scientific and Cultural Organization (UNESCO) invites applications for its 2027 International Programme for the Development of Communication (IPDC) grants to support locally driven media development initiatives across Southern Africa. Grants ranging from USD 10,000 to USD 35,000 are available for projects promoting independent journalism, media pluralism, journalist",
+   "link": "https://www2.fundsforngos.org/fellowships/call-for-applications-unesco-international-programme-for-the-development-of-communication-grants-southern-africa/",
+   "date": "2026-12-29",
+   "source": "fundsforNGOs"
+  },
+  {
+   "title": "AI Grants for NGOs in India: Exploring CSR, Government and International Funding Opportunities",
+   "excerpt": "AI Grants for NGOs in India: Exploring CSR, Government and International Funding Opportunities In the context of AI grants for NGOs in India, it is essential to explore various funding opportunities available through corporate social responsibility (CSR), government initiatives, and international support. A related article that delves into funding options for NGOs is the one… [Read More]",
+   "link": "https://www2.fundsforngos.org/articles-searching-grants-and-donors/ai-grants-for-ngos-in-india-exploring-csr-government-and-international-funding-opportunities/",
+   "date": "2026-12-29",
+   "source": "fundsforNGOs"
+  },
+  {
+   "title": "Beyond Scholarships: How NGOs Can Secure Corporate Funding for Digital Learning, Inclusive Education and Teacher Training",
+   "excerpt": "Shifting the Paradigm: Securing Corporate Capital for Transformative Education Initiatives The landscape of corporate social responsibility (CSR) and philanthropic giving is evolving. While scholarships have historically been a cornerstone of corporate support for education, a significant and growing trend indicates a strong interest in funding initiatives that go beyond tuition assistance. Non-go",
+   "link": "https://www2.fundsforngos.org/articles-searching-grants-and-donors/beyond-scholarships-how-ngos-can-secure-corporate-funding-for-digital-learning-inclusive-education-and-teacher-training/",
+   "date": "2026-12-29",
+   "source": "fundsforNGOs"
+  },
+  {
+   "title": "AI Grants for Nonprofits in the USA: Foundations, Technology Companies and Funding Programmes to Explore",
+   "excerpt": "The landscape of artificial intelligence (AI) is rapidly evolving, presenting unprecedented opportunities for social impact. Nonprofits in the USA are increasingly leveraging AI to enhance their operations, expand their reach, and address complex societal challenges more effectively. Recognizing this, a growing number of foundations, technology companies, and government agencies are offering dedic",
+   "link": "https://www2.fundsforngos.org/articles-searching-grants-and-donors/ai-grants-for-nonprofits-in-the-usa-foundations-technology-companies-and-funding-programmes-to-explore/",
+   "date": "2026-12-29",
+   "source": "fundsforNGOs"
+  },
+  {
+   "title": "Call for Applications: Research and Exploratory Residencies in Classical Music",
+   "excerpt": "The Villa Albertine, in partnership with the Societe Generale Foundation and Philharmonie de Paris, invites applications for its 2028 Classical Music Residencies in the United States. This opportunity is open to individuals in the field of classical music and aims to support creative projects through immersive residencies. The deadline for applications is 21 January 2027.",
+   "link": "https://www2.fundsforngos.org/fellowships/call-for-applications-research-and-exploratory-residencies-in-classical-music/",
+   "date": "2026-12-29",
+   "source": "fundsforNGOs"
+  },
+  {
+   "title": "How AI Grants Can Help NGOs Reduce Operational Costs and Improve Financial Sustainability",
+   "excerpt": "Unlocking Efficiency: How AI Grants Pave the Way for NGO Financial Resilience The landscape of non-profit operations is in constant evolution, with a growing emphasis on maximizing impact while adhering to stringent budget constraints. In this dynamic environment, Artificial Intelligence (AI) has emerged as a transformative force, offering unprecedented opportunities for enhancing efficiency and d",
+   "link": "https://www2.fundsforngos.org/articles-searching-grants-and-donors/how-ai-grants-can-help-ngos-reduce-operational-costs-and-improve-financial-sustainability/",
+   "date": "2026-12-29",
+   "source": "fundsforNGOs"
+  },
+  {
+   "title": "How to Approach Technology Companies for AI Grants, Credits and Technical Support",
+   "excerpt": "Understanding the Landscape of AI Support from Technology Companies The rapid advancement and democratization of Artificial Intelligence (AI) have unlocked unprecedented opportunities for non-profits and social enterprises. However, realizing the full potential of AI often requires significant technological infrastructure, specialized expertise, and financial investment. Fortunately, leading techn",
+   "link": "https://www2.fundsforngos.org/articles-searching-grants-and-donors/how-to-approach-technology-companies-for-ai-grants-credits-and-technical-support/",
+   "date": "2026-12-29",
+   "source": "fundsforNGOs"
+  },
+  {
+   "title": "Can NGOs Without Technical Expertise Apply for AI Grants?",
+   "excerpt": "Demystifying AI Funding: Can Your NGO Tap into Artificial Intelligence Grants Without In-House Tech Expertise? The rapid advancement of Artificial Intelligence (AI) presents a transformative opportunity for non-governmental organizations (NGOs) to amplify their impact, from streamlining operations to enhancing program delivery. However, a common apprehension among non-technical NGOs is whether the",
+   "link": "https://www2.fundsforngos.org/articles-searching-grants-and-donors/can-ngos-without-technical-expertise-apply-for-ai-grants/",
+   "date": "2026-12-29",
+   "source": "fundsforNGOs"
+  },
+  {
+   "title": "15 AI Project Ideas That NGOs Can Develop for Grant Applications",
+   "excerpt": "Bridging the Digital Divide: 15 AI Project Ideas for NGO Grant Applications Artificial intelligence (AI) is no longer a futuristic concept; it is a transformative force poised to revolutionize how non-governmental organizations (NGOs) operate and deliver impact. As funding landscapes evolve, a growing number of foundations, technology companies, and government agencies are actively seeking to… [Re",
+   "link": "https://www2.fundsforngos.org/articles-searching-grants-and-donors/15-ai-project-ideas-that-ngos-can-develop-for-grant-applications/",
+   "date": "2026-12-29",
+   "source": "fundsforNGOs"
+  },
+  {
+   "title": "How African NGOs Can Survive the Global Aid Funding Crisis: Donor Diversification, Local Philanthropy and Grant Acquisition Strategies for 2027",
+   "excerpt": "Navigating the Funding Landscape: African NGOs and the 2027 Aid Crisis The year 2027 presents a stark reality for many Non-Governmental Organizations (NGOs) across Africa: a significant global aid funding crisis is unfolding. This is not a hypothetical scenario but an emergent operational condition, driven by a confluence of factors including contracting traditional aid budgets,… [Read More]",
+   "link": "https://www2.fundsforngos.org/articles-searching-grants-and-donors/how-african-ngos-can-survive-the-global-aid-funding-crisis-donor-diversification-local-philanthropy-and-grant-acquisition-strategies-for-2027/",
+   "date": "2026-12-29",
+   "source": "fundsforNGOs"
+  },
+  {
+   "title": "International Climate Grants for African NGOs: Donor Priorities, Funding Opportunities and Application Strategies for 2027",
+   "excerpt": "Navigating the Climate Finance Landscape: Opportunities for African NGOs in 2027 As the global community intensifies its efforts to combat climate change, African non-governmental organisations (NGOs) are at the forefront of implementing critical solutions. Securing international climate grants is paramount to scaling these efforts. This article provides an in-depth look at the funding landscape f",
+   "link": "https://www2.fundsforngos.org/articles-searching-grants-and-donors/international-climate-grants-for-african-ngos-donor-priorities-funding-opportunities-and-application-strategies-for-2027/",
+   "date": "2026-12-29",
+   "source": "fundsforNGOs"
+  },
+  {
+   "title": "Epidemic Preparedness Grants for Kenyan NGOs: Funding Opportunities and Strategies for Strengthening Community Health Systems",
+   "excerpt": "Investing in Vigilance: Grant Opportunities for Kenyan NGOs in Epidemic Preparedness The recent global health landscape has underscored the critical importance of robust epidemic preparedness, a sentiment keenly felt across Africa. Kenya, with its dynamic population and interconnected communities, is at the forefront of strengthening its defenses against potential health emergencies. Non-governmen",
+   "link": "https://www2.fundsforngos.org/articles-searching-grants-and-donors/epidemic-preparedness-grants-for-kenyan-ngos-funding-opportunities-and-strategies-for-strengthening-community-health-systems/",
+   "date": "2026-12-29",
+   "source": "fundsforNGOs"
+  },
+  {
+   "title": "Small Grants for Women’s Empowerment in India: International Donors, CSR Funding and Grassroots Opportunities",
+   "excerpt": "Small Grants for Women’s Empowerment in India: International Donors, CSR Funding and Grassroots Opportunities The landscape of funding for women’s empowerment in India is dynamic, with a growing recognition from both international bodies and domestic corporations that investing in women and girls yields significant societal and economic returns. For small, grassroots, and women-led non-governmenta",
+   "link": "https://www2.fundsforngos.org/cat/small-grants-for-womens-empowerment-in-india-international-donors-csr-funding-and-grassroots-opportunities/",
+   "date": "2026-12-29",
+   "source": "fundsforNGOs"
+  },
+  {
+   "title": "Humanitarian Funding for South African NGOs: Exploring International Grants for Disaster Relief, Food Security and Vulnerable Communities in 2027",
+   "excerpt": "Navigating the Humanitarian Funding Landscape in South Africa for 2027 South African NGOs play a critical role in addressing the nation’s multifaceted humanitarian challenges, from natural disasters and food insecurity to the ongoing needs of vulnerable communities. As the global humanitarian landscape evolves, understanding and accessing international funding remains paramount. This article delve",
+   "link": "https://www2.fundsforngos.org/articles-searching-grants-and-donors/humanitarian-funding-for-south-african-ngos-exploring-international-grants-for-disaster-relief-food-security-and-vulnerable-communities-in-2027/",
+   "date": "2026-12-29",
+   "source": "fundsforNGOs"
+  },
+  {
+   "title": "How Nigerian NGOs Can Secure Corporate Partnerships for Child Education and School Development",
+   "excerpt": "Understanding the Landscape of Corporate Engagement in Nigerian Education Securing corporate partnerships is a pivotal strategy for Nigerian Non-Governmental Organizations (NGOs) aiming to bolster child education and drive school development. In the current philanthropic climate of 2026, companies are increasingly viewing their Corporate Social Responsibility (CSR) and Environmental, Social, and G",
+   "link": "https://www2.fundsforngos.org/articles-searching-grants-and-donors/how-nigerian-ngos-can-secure-corporate-partnerships-for-child-education-and-school-development/",
+   "date": "2026-12-29",
+   "source": "fundsforNGOs"
+  },
+  {
+   "title": "Small Grants for Women and Girls in the USA: Foundations, Corporate Donors and Gender Equality Funding Opportunities",
+   "excerpt": "Navigating the Landscape of Small Grants for Women and Girls in the USA The pursuit of gender equality and the empowerment of women and girls in the United States is a multifaceted endeavor, supported by an evolving ecosystem of funding opportunities. For small, grassroots, and women-led organizations, securing financial resources can be a significant hurdle…. [Read More]",
+   "link": "https://www2.fundsforngos.org/articles-searching-grants-and-donors/small-grants-for-women-and-girls-in-the-usa-foundations-corporate-donors-and-gender-equality-funding-opportunities/",
+   "date": "2026-12-29",
+   "source": "fundsforNGOs"
+  },
+  {
+   "title": "Climate Grants for NGOs in Uganda: Funding Strategies for Agriculture, Conservation and Community Adaptation in 2027",
+   "excerpt": "Navigating Climate Grant Opportunities for Ugandan NGOs in 2027 Uganda, a nation rich in biodiversity and facing significant climate vulnerabilities, presents a fertile ground for non-governmental organizations (NGOs) to secure funding for vital climate action. As the world moves towards more ambitious climate goals, 2027 is shaping up to be a crucial year for channeling… [Read More]",
+   "link": "https://www2.fundsforngos.org/articles-searching-grants-and-donors/climate-grants-for-ngos-in-uganda-funding-strategies-for-agriculture-conservation-and-community-adaptation-in-2027/",
+   "date": "2026-12-29",
+   "source": "fundsforNGOs"
+  },
+  {
+   "title": "Epidemic Preparedness Funding for NGOs in India: International Grants, CSR Opportunities and Public Health Partnerships",
+   "excerpt": "Understanding the Landscape: Epidemic Preparedness Funding for NGOs in India The recent global health crises have underscored the indispensable role of Non-Governmental Organizations (NGOs) in bolstering epidemic preparedness and response efforts worldwide, and India is no exception. As a nation grappling with a vast population and diverse geographical terrains, the need for robust public health… ",
+   "link": "https://www2.fundsforngos.org/articles-searching-grants-and-donors/epidemic-preparedness-funding-for-ngos-in-india-international-grants-csr-opportunities-and-public-health-partnerships/",
+   "date": "2026-12-29",
+   "source": "fundsforNGOs"
+  },
+  {
+   "title": "Grassroots Human Security Funding for US Nonprofits: Grants and Partnerships for Supporting Disadvantaged Communities",
+   "excerpt": "Navigating the Landscape: Funding Avenues for Grassroots Human Security in US Nonprofits US-based nonprofits dedicated to bolstering human security at the grassroots level, particularly those serving disadvantaged communities, face a dynamic funding environment. The intricate interplay of federal programs, state initiatives, private foundations, and community-level philanthropy offers diverse path",
+   "link": "https://www2.fundsforngos.org/articles-searching-grants-and-donors/grassroots-human-security-funding-for-us-nonprofits-grants-and-partnerships-for-supporting-disadvantaged-communities/",
+   "date": "2026-12-29",
+   "source": "fundsforNGOs"
+  },
+  {
+   "title": "How NGOs Can Approach Companies to Fund School Infrastructure, Classrooms and Educational Equipment",
+   "excerpt": "Identifying Corporate Partners Aligned with Educational Infrastructure Needs Securing corporate funding for school infrastructure, classrooms, and educational equipment necessitates a strategic approach focused on identifying potential partners whose corporate social responsibility (CSR) or environmental, social, and governance (ESG) priorities align with an NGO’s specific needs. Companies commonl",
+   "link": "https://www2.fundsforngos.org/articles-searching-grants-and-donors/how-ngos-can-approach-companies-to-fund-school-infrastructure-classrooms-and-educational-equipment/",
+   "date": "2026-12-29",
+   "source": "fundsforNGOs"
+  },
+  {
+   "title": "Small Grants for Women, Girls and Gender Equality: 20 Frequently Asked Questions Answered",
+   "excerpt": "Navigating the Landscape: Small Grants for Women, Girls, and Gender Equality – 20 Frequently Asked Questions Answered Understanding Small Grants for Gender Equality Initiatives 1. What constitutes a “small grant” for women, girls, and gender equality initiatives? The definition of a “small grant” can vary across different funding bodies, but generally, these are grants provided… [Read More]",
+   "link": "https://www2.fundsforngos.org/articles-searching-grants-and-donors/small-grants-for-women-girls-and-gender-equality-20-frequently-asked-questions-answered/",
+   "date": "2026-12-29",
+   "source": "fundsforNGOs"
+  },
+  {
+   "title": "International Humanitarian Grants for African NGOs in 2027: Donor Priorities, Funding Opportunities and Fundraising Strategies",
+   "excerpt": "Understanding the 2027 Humanitarian Funding Landscape in Africa The international humanitarian funding environment for African NGOs in 2027 presents a dynamic yet increasingly targeted landscape. As global crises evolve and donor priorities shift, understanding these trends is paramount for effective fundraising. This article delves into the key donor priorities for 2027, identifies actionable fun",
+   "link": "https://www2.fundsforngos.org/cat/international-humanitarian-grants-for-african-ngos-in-2027-donor-priorities-funding-opportunities-and-fundraising-strategies/",
+   "date": "2026-12-29",
+   "source": "fundsforNGOs"
+  },
+  {
+   "title": "How Grassroots Women-Led NGOs Secured Small Grants: Real-World Case Studies and Lessons",
+   "excerpt": "Navigating the Funding Landscape: Success Stories of Grassroots Women-Led NGOs Securing adequate funding is a perennial challenge for non-governmental organizations, particularly for those operating at the grassroots level and led by women. These organizations often work in close proximity to the communities they serve, addressing complex issues like gender-based violence, economic marginalization",
+   "link": "https://www2.fundsforngos.org/articles-searching-grants-and-donors/how-grassroots-women-led-ngos-secured-small-grants-real-world-case-studies-and-lessons/",
+   "date": "2026-12-29",
+   "source": "fundsforNGOs"
+  },
+  {
+   "title": "Environmental Conservation Grants for NGOs: 20 Frequently Asked Questions Answered",
+   "excerpt": "Understanding Environmental Conservation Grants for NGOs: Your Top 20 Questions Answered Non-governmental organizations (NGOs) are at the forefront of global environmental conservation efforts, tackling critical issues from biodiversity loss to climate change. Securing funding is paramount to their success, yet navigating the landscape of environmental grants can be complex. This comprehensive FAQ",
+   "link": "https://www2.fundsforngos.org/articles-searching-grants-and-donors/environmental-conservation-grants-for-ngos-20-frequently-asked-questions-answered/",
+   "date": "2026-12-29",
+   "source": "fundsforNGOs"
+  },
+  {
+   "title": "Climate Funding Opportunities for Kenyan NGOs: A Practical Guide to Finding and Securing Grants in 2027",
+   "excerpt": "Navigating the Landscape of Climate Finance: A Kenyan NGO’s Roadmap for 2027 Kenya’s vibrant civil society sector plays a critical role in addressing the nation’s pressing climate challenges. From community-led conservation initiatives to youth-driven advocacy for sustainable policies, these organizations are at the forefront of climate action. However, securing the necessary financial resources c",
+   "link": "https://www2.fundsforngos.org/articles-searching-grants-and-donors/climate-funding-opportunities-for-kenyan-ngos-a-practical-guide-to-finding-and-securing-grants-in-2027/",
+   "date": "2026-12-29",
+   "source": "fundsforNGOs"
+  },
+  {
+   "title": "Applications Open: King Center Predoctoral Research Fellowship Program",
+   "excerpt": "The King Center on Global Development at Stanford University offers a two-year, full-time Predoctoral Research Fellows program designed to prepare recent college graduates for careers in academic research on global development and poverty alleviation. The fellowship includes tuition, health insurance, and a living stipend. Applications close on 4 January 2027.",
+   "link": "https://www2.fundsforngos.org/fellowships/applications-open-king-center-predoctoral-research-fellowship-program/",
+   "date": "2026-12-29",
+   "source": "fundsforNGOs"
+  },
+  {
+   "title": "Nominations Open for Study of U.S. Institutes Programme",
+   "excerpt": "The U.S. Consulate General Hong Kong and Macau invites applications for the Summer 2027 Study of the U.S. Institutes (SUSIs) Program. This program offers university scholars and secondary school educators the chance to gain a deeper understanding of American society, history, and institutions. Applications are due by 10 January 2027.",
+   "link": "https://www2.fundsforngos.org/fellowships/nominations-open-for-study-of-u-s-institutes-programme/",
+   "date": "2026-12-29",
+   "source": "fundsforNGOs"
+  },
   {
    "title": "KUT PhD Scholarships in Engineering for International Students",
    "excerpt": "Kochi University of Technology Special Scholarship Program (SSP) is open to international students from all countries. The scholarship covers fees and pays 150,000 yen a month for a three-year PhD at KUT in Japan. Deadlines for April 2028 entry are 9 April 2027 and 15 October 2027. Read more »",
@@ -330,6 +659,69 @@
    "source": "fundsforNGOs"
   },
   {
+   "title": "Public Health Emergency Preparedness, Response and Recovery (PHEPRR) Fellowship Program 2027",
+   "excerpt": "Deadline: January 31, 2027 Applications are open for the Public Health Emergency Preparedness, Response and Recovery (PHEPRR) Fellowship Program 2027. The PHEPRR Fellowship is a 6-month training program funded by the United States Centers for Disease Control and Prevention (US CDC) and supported by the Nigeria Centre for Disease Control and Prevention (NCDC) and the",
+   "link": "https://opportunitydesk.org/2026/12/28/pheprr-fellowship-program-2027/",
+   "date": "2026-12-28",
+   "source": "Opportunity Desk"
+  },
+  {
+   "title": "The Renaissance Africa Energy Internship Programme 2027 for young Nigerian students.",
+   "excerpt": "Application Deadline: 17th January 2027 Applications are now open for the 2027 Renaissance Africa Energy Internship Programme. Renaissance Africa Energy Company Limited, (“Renaissance”) is a leading integrated energy company committed…",
+   "link": "https://www.opportunitiesforafricans.com/the-renaissance-africa-energy-internship-programme-2027/",
+   "date": "2026-12-28",
+   "source": "Opportunities for Africans"
+  },
+  {
+   "title": "European University Institute Policy Leadership Fellowship 2027–28",
+   "excerpt": "Are you looking for European Union programs? European University Institute Policy Leadership Fellowship 2027–28 will open applications in mid-January 2027. The Policy Leader Fellowship (PLF) is a residential program offered by the Florence School of Transnational Governance (STG) as part of the European University Institute. This leadership fellowship is specifically for mid-career professionals w",
+   "link": "https://www.opportunitiescircle.com/european-university-institute-policy-leadership-fellowship/",
+   "date": "2026-12-28",
+   "source": "Opportunities Circle"
+  },
+  {
+   "title": "Physical AI Fellowship 2027 by AWS, NVIDIA and MassRobotics",
+   "excerpt": "Physical AI Fellowship 2027 by AWS, NVIDIA and MassRobotics Applications are open for the Physical AI Fellowship 2027, an eight-week virtual accelerator programme supported by Amazon Web Services (AWS), NVIDIA and MassRobotics. The programme is designed to help innovative startups working at the intersection of robotics, artificial intelligence and physical AI accelerate product development and […",
+   "link": "https://oyaop.com/opportunity/scholarships-and-fellowships/physical-ai-fellowship-2027-by-aws-nvidia-and-massrobotics/",
+   "date": "2026-12-28",
+   "source": "Oya Opportunities"
+  },
+  {
+   "title": "University of Paris-Saclay Sophie Germain Scholarship in France 2027 | Fully Funded",
+   "excerpt": "Applications are open for the 2027 University of Paris-Saclay Sophie Germain Scholarship. The Sophie Germain Scholarship funds about 50 international students to study a Master’s in Mathematics and Applications in France. Winners receive €11,000 a year, help with fees and travel, and an offer of student accommodation. Students of all nationalities can apply in the […]",
+   "link": "https://www.scholarshipregion.com/sophie-germain-scholarship/",
+   "date": "2026-12-28",
+   "source": "Scholarship Region"
+  },
+  {
+   "title": "How to Write a Compelling Climate Change Grant Proposal in 2027",
+   "excerpt": "Navigating the 2027 Climate Funding Landscape The year 2027 presents a dynamic and evolving landscape for climate change grant proposals. As funders increasingly prioritize tangible impacts, measurable outcomes, and equitable solutions, a strategic approach to proposal development is crucial. This guide will equip you with the knowledge and practical strategies to craft a compelling proposal… [Rea",
+   "link": "https://www2.fundsforngos.org/articles-searching-grants-and-donors/how-to-write-a-compelling-climate-change-grant-proposal-in-2027/",
+   "date": "2026-12-28",
+   "source": "fundsforNGOs"
+  },
+  {
+   "title": "The AI Grant Readiness Checklist: Is Your NGO Prepared to Apply?",
+   "excerpt": "Is Your NGO Equipped for the AI Grant Landscape? A Comprehensive Readiness Checklist The burgeoning field of Artificial Intelligence (AI) presents transformative opportunities for non-governmental organizations (NGOs) to amplify their impact, streamline operations, and address complex societal challenges. However, navigating the landscape of AI grants requires more than just a good intention; it d",
+   "link": "https://www2.fundsforngos.org/articles-searching-grants-and-donors/the-ai-grant-readiness-checklist-is-your-ngo-prepared-to-apply/",
+   "date": "2026-12-28",
+   "source": "fundsforNGOs"
+  },
+  {
+   "title": "How NGOs Can Find and Secure Grants for Epidemic Preparedness and Disease Prevention",
+   "excerpt": "Understanding the Global Landscape of Epidemic Preparedness Funding The imperative for robust epidemic preparedness and disease prevention has never been clearer. The COVID-19 pandemic underscored profound vulnerabilities in global health systems, highlighting critical gaps in surveillance, response mechanisms, and community engagement. For non-governmental organizations (NGOs) on the front lines ",
+   "link": "https://www2.fundsforngos.org/articles-searching-grants-and-donors/how-ngos-can-find-and-secure-grants-for-epidemic-preparedness-and-disease-prevention/",
+   "date": "2026-12-28",
+   "source": "fundsforNGOs"
+  },
+  {
+   "title": "How to Write a Winning Humanitarian Grant Proposal in 2027",
+   "excerpt": "Mastering Humanitarian Grant Proposals for 2027: A Strategic Approach The landscape of humanitarian aid is constantly evolving, and in 2027, securing crucial funding requires a nuanced, strategic approach to grant proposal writing. Donors are increasingly sophisticated, demanding clear evidence of need, demonstrated impact, and a deep understanding of operational realities. This guide, drawing on ",
+   "link": "https://www2.fundsforngos.org/articles-searching-grants-and-donors/how-to-write-a-winning-humanitarian-grant-proposal-in-2027/",
+   "date": "2026-12-28",
+   "source": "fundsforNGOs"
+  },
+  {
    "title": "Stipendium Hungaricum Scholarship 2027/2028 for Nigerians in Hungary (Tuition-Free, €120–€495/Month Stipend, Accommodation & Medical Insurance)",
    "excerpt": "The Federal Government of Nigeria has opened applications for the 2027/2028 Stipendium Hungaricum Scholarship Programme, which offers eligible students tuition-free education and monthly stipends of €120 to €495 for undergraduate, master’s, and doctoral degrees at Hungarian universities. Funded by Hungary, the scholarship also covers accommodation and medical insurance. The Department of Scholarsh",
    "link": "https://www.afterschoolafrica.com/124757/stipendium-hungaricum-scholarship-for-nigerians/",
@@ -461,6 +853,13 @@
    "link": "https://andpurpose.world/issbd-2-x-2-grant-2027/",
    "date": "2026-12-26",
    "source": "&Purpose"
+  },
+  {
+   "title": "OECD Internship Programme 2027 in France: Paid Internship Opportunities in Anti-Corruption, Public Integrity and Open Government",
+   "excerpt": "Are you a university student looking to gain international professional experience, strengthen your research and analytical skills, and contribute to policies that promote transparency, accountability and good governance around the world? The Organisation for Economic Co-operation and Development (OECD) is offering an exciting internship opportunity within its Public Governance Directorate (GOV), ",
+   "link": "https://opportunitiesforyouth.org/2026/12/26/oecd-internship-programme-2027-in-france-paid-internship-opportunities-in-anti-corruption-public-integrity-and-open-government/",
+   "date": "2026-12-26",
+   "source": "Opportunities for Youth"
   },
   {
    "title": "FuSEP Summer Exchange Program in China 2027 | Fully Funded",
@@ -6504,7 +6903,7 @@
    "source": "Oya Opportunities"
   },
   {
-   "title": "NL Scholarship 2027-28 | €5,000 for Non-EEA Students to Study in the Netherlands",
+   "title": "NL Scholarship 2027-28 (Holland Scholarship) | €5,000 for Non-EEA Students to Study in the Netherlands",
    "excerpt": "NL Scholarship 2027-28 (formerly the Holland Scholarship): €5,000 in the first year for students from outside the EEA starting a full-time bachelor’s or master’s at a participating Dutch institution. Not a full scholarship. Each university sets its own deadline; Groningen, Utrecht, VU Amsterdam and Maastricht close on 1 February 2027, 23:59 CET (22:59 GMT).",
    "link": "https://opportunitiesnexus.com/nl-scholarship/",
    "date": "2026-12-04",
@@ -10536,8 +10935,8 @@
    "source": "Opportunities Nexus"
   },
   {
-   "title": "Dubai Business Associates 2027 | Fully Funded 9-Month Leadership Programme in Dubai for Graduates",
-   "excerpt": "Dubai Business Associates 2027: a fully funded nine-month leadership and business programme in Dubai for graduates of any nationality with less than three years of experience. Covers accommodation, flight, visa support and a monthly stipend. Early-bird deadline 21 February 2027; regular deadline 1 April 2027.",
+   "title": "Dubai Business Associates Program 2027 | Fully Funded 9-Month Programme in Dubai, Apply by 1 April 2027",
+   "excerpt": "Dubai Business Associates Program 2027: a fully funded nine-month leadership and business programme in Dubai for graduates of any nationality with less than three years of experience. Covers accommodation, flight, visa support and a monthly stipend (amount not published). Early-bird deadline 21 February 2027; last date to apply 1 April 2027 (Dubai time, GMT+4).",
    "link": "https://opportunitiesnexus.com/dubai-business-associates/",
    "date": "2026-11-23",
    "source": "Opportunities Nexus"
@@ -12587,8 +12986,8 @@
    "source": "Opportunities Circle"
   },
   {
-   "title": "Microsoft Student Ambassadors Program 2026 | Join Free with No Application and Get $150/Month Azure Credits",
-   "excerpt": "Microsoft Student Ambassadors Program 2026 – Microsoft’s global student community, now open to all degree fields with no application, no interview and no deadline. Register, complete the activities, then onboard to unlock $150 USD monthly Azure credits, Visual Studio Enterprise and Microsoft 365. Unpaid; FAQ rules include being 18+ and holding an Azure for Students account.",
+   "title": "Microsoft Student Ambassador Program 2026-27 | No Application, No Deadline and $150/Month Azure Credits",
+   "excerpt": "Microsoft Student Ambassador Program 2026-27: Microsoft’s global student community, open to all degree fields with no application, no interview and no deadline. Register in about 5 minutes, complete the activities, then onboard to unlock $150 USD monthly Azure credits, Visual Studio Enterprise and Microsoft 365. Unpaid; you must be 18+ and enrolled at an accredited college or university.",
    "link": "https://opportunitiesnexus.com/microsoft-student-ambassadors-program/",
    "date": "2026-11-15",
    "source": "Opportunities Nexus"
@@ -21988,15 +22387,15 @@
    "source": "Opportunities Circle"
   },
   {
-   "title": "Saudi Government Scholarship 2027 | Fully Funded Scholarships in Saudi Arabia",
-   "excerpt": "Apply for the Saudi Government Scholarship 2027 — fully funded study at 27 Saudi public universities for international students from 200+ countries. Full tuition + monthly stipend + accommodation + health insurance + annual airfare. Apply at studyinsaudi.sa/en.",
+   "title": "Saudi Government Scholarship 2027 | When Study in Saudi Opens and How to Apply",
+   "excerpt": "Saudi Government Scholarship 2027 (Study in Saudi): fully funded, partially funded and self-funded places at Saudi public universities. The 2027 window is not yet announced; in 2026 applications ran from 20 to 31 May. See benefits, eligibility and how to apply at studyinsaudi.sa.",
    "link": "https://opportunitiesnexus.com/saudi-government-scholarship-2027/",
    "date": "2026-09-11",
    "source": "Opportunities Nexus"
   },
   {
-   "title": "KAUST Scholarship 2027 | Fully Funded | $70,000–$80,000/Year | Apply Now",
-   "excerpt": "Apply for the KAUST Scholarship 2027 (KAUST Fellowship) — fully funded MS and PhD at King Abdullah University of Science and Technology, Saudi Arabia. USD 70,000–80,000/year total value. Living allowance + full tuition + housing + medical. Spring 2027 deadline: 27 September 2026. Fall 2027 deadline: 3 January 2027. Apply FREE at apply.kaust.edu.sa.",
+   "title": "KAUST Scholarship 2027 | Fellowship Worth USD 70,000-80,000/Year",
+   "excerpt": "KAUST Scholarship 2027 (KAUST Fellowship) for MS and PhD study in Saudi Arabia: full tuition, a living allowance of USD 20,000-30,000 a year, housing and health insurance. Fall 2027 Round 2 closes 3 January 2027; Round 3 runs 4 January to 21 March 2027.",
    "link": "https://opportunitiesnexus.com/kaust-scholarship-2027/",
    "date": "2026-09-11",
    "source": "Opportunities Nexus"
@@ -22483,20 +22882,6 @@
    "link": "https://opportunitydesk.org/2026/08/31/mercor-research-fellowship-2026/",
    "date": "2026-08-31",
    "source": "Opportunity Desk"
-  },
-  {
-   "title": "Healthcare Graduate Programs 2027 | Career Pathways Beyond Traditional Clinical Practice",
-   "excerpt": "Healthcare Graduate Program careers are expanding beyond traditional patient care roles, creating opportunities for professionals who…",
-   "link": "https://opportunitiesfeed.com/2026/08/30/healthcare-graduate-program/",
-   "date": "2026-08-30",
-   "source": "Opportunities Feed"
-  },
-  {
-   "title": "Cornell University Free Online Courses 2027",
-   "excerpt": "Polish your skills with online courses! Cornell University Free Online Courses 2027 are an excellent opportunity for learners from around the world to grow their skills and learn from experts. These courses offer a unique opportunity for everyone to learn from their home, without the need to travel. Cornell university offers courses in various subjects, […]",
-   "link": "https://www.opportunitiescircle.com/cornell-university-free-online-courses/",
-   "date": "2026-08-30",
-   "source": "Opportunities Circle"
   }
  ]
 }
