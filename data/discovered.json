@@ -1,26 +1,110 @@
 {
- "generated": "2026-12-31T12:26:20+00:00",
+ "generated": "2027-01-01T12:55:18+00:00",
  "sources": {
-  "Opportunity Desk": "ok (+111)",
-  "Opportunities for Africans": "ok (+55)",
+  "Opportunity Desk": "ok (+110)",
+  "Opportunities for Africans": "ok (+57)",
   "Scholars4Dev": "ok (+5)",
-  "Opportunities Corners": "ok (+28)",
-  "ProFellow": "ok (+58)",
-  "Opportunities for Youth": "ok (+8)",
-  "After School Africa": "ok (+18)",
-  "Opportunities Feed": "ok (+29)",
+  "Opportunities Corners": "ok (+27)",
+  "ProFellow": "ok (+57)",
+  "Opportunities for Youth": "ok (+23)",
+  "After School Africa": "ok (+15)",
+  "Opportunities Feed": "ok (+18)",
   "Opportunities Radar": "ok (+21)",
-  "Opportunities Circle": "ok (+17)",
-  "Opportunities Nexus": "ok (+29)",
-  "Oya Opportunities": "ok (+31)",
+  "Opportunities Circle": "ok (+18)",
+  "Opportunities Nexus": "ok (+30)",
+  "Oya Opportunities": "ok (+36)",
   "Persmind": "ok (+2)",
   "Mladiinfo": "ok (+116)",
-  "Scholarship Region": "ok (+11)",
+  "Scholarship Region": "ok (+14)",
   "Greatyop": "ok (+93)",
-  "fundsforNGOs": "ok (+32)",
+  "fundsforNGOs": "ok (+7)",
   "&Purpose": "ok (+51)"
  },
  "items": [
+  {
+   "title": "Remote Paid Internship 2027 — UNICEF-Hosted Education Cannot Wait Offers Six Months in Grants Management",
+   "excerpt": "Apply by 10 January 2027 at 23:55 CET for remote work on grant records and reporting dates. Pay depends on location.",
+   "link": "https://opportunitiesfeed.com/2027/01/01/ecw-grants-internship/",
+   "date": "2027-01-01",
+   "source": "Opportunities Feed"
+  },
+  {
+   "title": "Google Student Researcher Programme 2027 — EMEA Applications Closed for the Listed AI and Data Science Intake",
+   "excerpt": "The listed EMEA application deadline was 13 December 2026. This guide covers the closed call and preparation for future roles.",
+   "link": "https://opportunitiesfeed.com/2027/01/01/google-student-researcher-4/",
+   "date": "2027-01-01",
+   "source": "Opportunities Feed"
+  },
+  {
+   "title": "World Bank Pioneers Internship Programme 2027 — International Development Opportunities for University Students",
+   "excerpt": "The usual application windows are January–February and July–August. A dated vacancy is needed to confirm a 2027 opening.",
+   "link": "https://opportunitiesfeed.com/2027/01/01/wbg-pioneers/",
+   "date": "2027-01-01",
+   "source": "Opportunities Feed"
+  },
+  {
+   "title": "World Food Programme Internships 2027 — Paid Humanitarian Career Opportunities for Students and Graduates",
+   "excerpt": "WFP sets internship conditions by location. Check current vacancies for a 2027 start, eligible dates and duty station.",
+   "link": "https://opportunitiesfeed.com/2027/01/01/wfp-internships/",
+   "date": "2027-01-01",
+   "source": "Opportunities Feed"
+  },
+  {
+   "title": "Free UNDP Climate and Energy Finance Course — Learn About Carbon Markets, Green Bonds and Sustainable Investment",
+   "excerpt": "UNDP offers a free English course with a certificate option. Follow the course link to check current access and completion rules.",
+   "link": "https://opportunitiesfeed.com/2027/01/01/undp-climate-finance/",
+   "date": "2027-01-01",
+   "source": "Opportunities Feed"
+  },
+  {
+   "title": "Novartis Two-Year Clinical Trial Operations Programme — Build a Career in the Pharmaceutical Industry",
+   "excerpt": "Novartis outlines two years of clinical trial operations training in its US early careers directory. A new intake is unconfirmed.",
+   "link": "https://opportunitiesfeed.com/2027/01/01/novartis-clinical-trials/",
+   "date": "2027-01-01",
+   "source": "Opportunities Feed"
+  },
+  {
+   "title": "United Nations Graduate Study Programme 2027 in Switzerland",
+   "excerpt": "Call for applications for the 65th United Nations Graduate Study Programme 2027 in Switzerland. A 2-week immersive study program organized by the United Nations Office at Geneva is designed for young graduate students aged 22 to 32 from different academic backgrounds to spend two weeks at the United Nations Office in Geneva, Switzerland. The summer program will […]",
+   "link": "https://opportunitiesradar.com/united-nations-graduate-study-programme-2027/",
+   "date": "2027-01-01",
+   "source": "Opportunities Radar"
+  },
+  {
+   "title": "CERN Administrative Student Programme 2027 in Switzerland",
+   "excerpt": "The CERN Administrative Student Programme 2027 offers university students an opportunity to gain practical work experience at the European Organization for Nuclear Research (CERN) in Geneva, Switzerland. This programme is designed for students pursuing degrees in administration, business, communication, finance, human resources, law, logistics, procurement, and related fields. Selected students wi",
+   "link": "https://www.opportunitiescircle.com/cern-administrative-student-programme/",
+   "date": "2027-01-01",
+   "source": "Opportunities Circle"
+  },
+  {
+   "title": "OECD Internship Programme 2027 in France | International Internship Opportunity",
+   "excerpt": "OECD Internship Programme 2027 in France | International Internship Opportunity Applications are invited for the Organisation for Economic Co-operation and Development (OECD) Internship Programme 2027, offering university students an opportunity to gain professional experience at one of the world’s leading international policy organisations. Based primarily at the OECD headquarters in Paris, Franc",
+   "link": "https://oyaop.com/opportunity/internships/oecd-internship-programme-2027-in-france-international-internship-opportunity/",
+   "date": "2027-01-01",
+   "source": "Oya Opportunities"
+  },
+  {
+   "title": "GREAT Scholarships 2027–2028 in the UK | £10,000+ Scholarships for International Students",
+   "excerpt": "GREAT Scholarships 2027–2028 in the UK | £10,000+ Scholarships for International Students The GREAT Scholarships 2027–2028 programme offers international students the opportunity to pursue a one-year taught postgraduate degree at leading universities across the United Kingdom. Funded jointly by the UK Government’s GREAT Britain Campaign, the British Council and participating UK universities, the p",
+   "link": "https://oyaop.com/opportunity/scholarships-and-fellowships/great-scholarships-2027-2028-in-the-uk-10000-scholarships-for-international-students/",
+   "date": "2027-01-01",
+   "source": "Oya Opportunities"
+  },
+  {
+   "title": "Top 20 Master’s Scholarships in the USA for 2027 (Fully Funded & Partial Scholarships)",
+   "excerpt": "Top 20 Master’s Scholarships in the USA for 2027 (Fully Funded & Partial Scholarships) The United States is one of the world’s most popular destinations for international students pursuing postgraduate education. With globally recognised universities, advanced research facilities and diverse academic programmes, the USA offers excellent opportunities for students seeking master’s degrees. For the ",
+   "link": "https://oyaop.com/opportunity/scholarships-and-fellowships/top-20-masters-scholarships-in-the-usa-for-2027-fully-funded-partial-scholarships/",
+   "date": "2027-01-01",
+   "source": "Oya Opportunities"
+  },
+  {
+   "title": "University of St Andrews Global Fellowship 2027–2028 in the UK | Fully Funded Research Fellowship",
+   "excerpt": "University of St Andrews Global Fellowship 2027–2028 in the UK | Fully Funded Research Fellowship Applications are now open for the 2027–2028 Global Fellowship Scheme at the University of St Andrews. The programme invites outstanding emerging and established researchers from around the world to undertake an international academic fellowship in Scotland. The fellowship provides an […]",
+   "link": "https://oyaop.com/opportunity/scholarships-and-fellowships/university-of-st-andrews-global-fellowship-2027-2028-in-the-uk-fully-funded-research-fellowship/",
+   "date": "2027-01-01",
+   "source": "Oya Opportunities"
+  },
   {
    "title": "Masakhane Research Foundation Principal Investigator (PI) Fellowship 2027 (up to $10,000)",
    "excerpt": "Deadline: January 18, 2027 Applications are open for the Masakhane Research Foundation Principal Investigator (PI) Fellowship 2027. The Fellowship is a paid research fellowship for 10 early-career African researchers who are already working on natural language processing (NLP) for African languages. Each fellow leads their own research project for eight months, from January to August",
@@ -330,6 +414,97 @@
    "source": "fundsforNGOs"
   },
   {
+   "title": "Petroleum Technology Development Fund (PTDF) 2027/2028 Overseas Postgraduate (Masters & PhD) Scholarship Scheme for study in the United Kingdom, Germany, France and Malaysia (Fully Funded)",
+   "excerpt": "Application Deadline: 10th February 2027 Applications are now open for the 2027/2028 Petroleum Technology Development Fund (PTDF) Overseas Postgraduate (Masters & PhD) Scholarship Scheme. The Petroleum Technology Development Fund (PTDF),…",
+   "link": "https://www.opportunitiesforafricans.com/petroleum-technology-development-fund-ptdf-2027-2028-overseas-postgraduate-masters-phd-scholarship-scheme/",
+   "date": "2026-12-31",
+   "source": "Opportunities for Africans"
+  },
+  {
+   "title": "The Masakhane Research Foundation paid research fellowship 2027 for early-career African researchers ($10,000 stipend)",
+   "excerpt": "Application Deadline: 18th January 2027 Applications are now open for the 2027 Masakhane Research Foundation paid research fellowship. The Fellowship is a paid research fellowship for 10 early-career African researchers…",
+   "link": "https://www.opportunitiesforafricans.com/the-masakhane-research-foundation-paid-research-fellowship-2027/",
+   "date": "2026-12-31",
+   "source": "Opportunities for Africans"
+  },
+  {
+   "title": "Hungary Government Scholarships for Ghanaian Students 2027/2028: Fully Detailed Application Guide for Undergraduate, Master’s and PhD Studies",
+   "excerpt": "Introduction The Government of Hungary is offering scholarships to qualified Ghanaian citizens to pursue undergraduate, master’s and doctoral degree programmes in Hungary for the 2027/2028 academic year. The scholarship opportunity is being announced through the Ghana Scholarships Authority under the Educational Exchange Programme between Ghana and Hungary. The programme provides an opportunity fo",
+   "link": "https://opportunitiesforyouth.org/2026/12/31/hungary-government-scholarships-for-ghanaian-students-2027-2028-fully-detailed-application-guide-for-undergraduate-masters-and-phd-studies/",
+   "date": "2026-12-31",
+   "source": "Opportunities for Youth"
+  },
+  {
+   "title": "University of Suffolk & Unicaf Online Degree Scholarships 2026/2027 (£1 Million Scholarship Fund & Partial Tuition Reductions for Global Learners)",
+   "excerpt": "Applying for a scholarship at the University of Suffolk offers various online degree programmes through the Unicaf Online Degree Scholarships in areas such as Education, Business, and Health. Duration and study modes vary by programme. Partial scholarships are available for qualified applicants. Application Deadline & Key Dates: Application Window: Rolling / Open year-round (monthly admissions … R",
+   "link": "https://www.afterschoolafrica.com/125051/university-of-suffolk-unicaf-online-degree-scholarships-2026-2027-1-million-scholarship-fund-partial-tuition-reductions-for-global-learners/",
+   "date": "2026-12-31",
+   "source": "After School Africa"
+  },
+  {
+   "title": "ILSPSD Erasmus Mundus Scholarships 2027–2029 in International Law (€1,400 Monthly Stipend)",
+   "excerpt": "Apply for the Erasmus Mundus Joint Master in International Law of Security, Peace and Sustainable Development. Scholarships cover tuition and provide €1,400 per month for 24 months. Apply free by January 4, 2027, at 23:59 CET (WAT).",
+   "link": "https://www.afterschoolafrica.com/125085/ilspsd-erasmus-mundus-scholarships-in-international-law-e1400-monthly-stipend/",
+   "date": "2026-12-31",
+   "source": "After School Africa"
+  },
+  {
+   "title": "NIMS Internship Program 2027 in Japan | Paid Internship",
+   "excerpt": "Applications are now open for the NIMS Internship Program 2027. The NIMS internship program is a paid internship in Japan for research enthusiasts. The Japan internship program is open to international researchers from all over the world. NIMS stands for the National Institute for Materials Science, the only national research institute in Japan focusing on […]",
+   "link": "https://www.opportunitiescircle.com/nims-internship-program/",
+   "date": "2026-12-31",
+   "source": "Opportunities Circle"
+  },
+  {
+   "title": "Society of Women Engineers Scholarship 2027 in USA",
+   "excerpt": "Are you a woman pursuing a degree in engineering, engineering technology, or computer science? Then here’s an excellent opportunity for you! Applications are open for the Society of Women Engineers (SWE) Scholarship 2027, an international scholarship program that provides financial assistance to students pursuing careers in engineering and technology. These scholarships in USA are available […]",
+   "link": "https://www.opportunitiescircle.com/society-of-women-engineers-scholarship/",
+   "date": "2026-12-31",
+   "source": "Opportunities Circle"
+  },
+  {
+   "title": "Dubai Government Free AI Course 2027 | Free Certificate",
+   "excerpt": "Dubai government free AI course: One Million Prompters by Dubai Future Foundation teaches AI and prompt writing in four self-paced online modules, in English or Arabic. Open worldwide to people aged 18 or over, with no course fee. Finish all four modules to be eligible for a certificate from Dubai Future Foundation. No closing date is published.",
+   "link": "https://opportunitiesnexus.com/dubai-government-free-ai-course/",
+   "date": "2026-12-31",
+   "source": "Opportunities Nexus"
+  },
+  {
+   "title": "Hyundai Motor Group Scholarship 2027–2028 at SOAS University of London, UK | Fully Funded Master’s and PhD Scholarships",
+   "excerpt": "Hyundai Motor Group Scholarship 2027–2028 at SOAS University of London, UK | Fully Funded Master’s and PhD Scholarships Applications are open for the Hyundai Motor Group Scholarship 2027–2028 at the SOAS University of London. Supported by Hyundai Motor Group, this scholarship programme aims to nurture talented African students and develop future experts who can contribute […]",
+   "link": "https://oyaop.com/opportunity/scholarships-and-fellowships/hyundai-motor-group-scholarship-2027-2028-at-soas-university-of-london-uk-fully-funded-masters-and-phd-scholarships/",
+   "date": "2026-12-31",
+   "source": "Oya Opportunities"
+  },
+  {
+   "title": "Wesleyan African Scholars Undergraduate Scholarship USA 2027 | How To Apply",
+   "excerpt": "Applications are open for the 2027 Wesleyan African Scholars Program. The Wesleyan African Scholars Program gives exceptionally promising African students a full scholarship for a four-year bachelor’s degree in the USA. About 10 students win the award every year, and they also get mentorship, internship grants and access to a strong alumni network. English test […]",
+   "link": "https://www.scholarshipregion.com/wesleyan-african-scholars-program/",
+   "date": "2026-12-31",
+   "source": "Scholarship Region"
+  },
+  {
+   "title": "ReSound Erasmus Mundus Scholarship 2027 | Fully Funded",
+   "excerpt": "Applications are open for the 2027 ReSound Erasmus Mundus Scholarship. The ReSound Erasmus Mundus Scholarship fully funds a two-year joint master’s in sound studies across Ireland, Portugal and Lithuania. Scholarship holders pay no tuition and receive an Erasmus Mundus allowance, and students from every country can apply. Below you will find the requirements, benefits, documents […]",
+   "link": "https://www.scholarshipregion.com/resound-erasmus-mundus-scholarship/",
+   "date": "2026-12-31",
+   "source": "Scholarship Region"
+  },
+  {
+   "title": "Hyundai Motor Group Scholarship SOAS University of London 2027 | Fully Funded",
+   "excerpt": "Applications are open for the 2027 Hyundai Motor Group Scholarship at SOAS University of London. The Hyundai Motor Group Scholarship gives African students a £30,000 master’s award or a funded PhD with tuition and an annual stipend. Six awards are available for 2027/28, and scholars also join Hyundai’s networking events and alumni community. Here is […]",
+   "link": "https://www.scholarshipregion.com/hyundai-motor-group-scholarship/",
+   "date": "2026-12-31",
+   "source": "Scholarship Region"
+  },
+  {
+   "title": "European Youth Summit Scholarship in Madrid 2027 | Fully Funded",
+   "excerpt": "Applications are open for the 2027 European Youth Summit Scholarship. The European Youth Summit Scholarship offers 300 places at a four-day diplomacy and leadership summit in Madrid, Spain, including 50 fully funded seats with flights and accommodation. It is open to young people and professionals aged 18 to 50 from every country, and no experience […]",
+   "link": "https://www.scholarshipregion.com/european-youth-summit-scholarship-madrid/",
+   "date": "2026-12-31",
+   "source": "Scholarship Region"
+  },
+  {
    "title": "University of St Andrews Global Fellowship 2027, UK (Fully Funded)",
    "excerpt": "Applications are now open for the fully-funded University of St Andrews Global Fellowship 2027 in the United Kingdom. This prestigious international fellowship offers outstanding researchers and academics worldwide the opportunity to spend up to four weeks at the University of St Andrews in Scotland, UK. The fellowship supports international research collaboration, academic exchange, and the […]",
    "link": "https://opportunitiescorners.com/university-of-st-andrews-global-fellowship-2027/",
@@ -608,6 +783,111 @@
    "link": "https://www2.fundsforngos.org/articles-searching-grants-and-donors/24-how-ngos-can-approach-family-foundations-for-small-and-flexible-grants/",
    "date": "2026-12-30",
    "source": "fundsforNGOs"
+  },
+  {
+   "title": "New Futures Fellowship 2027 at Data & Society: $10,000 Stipend for AI Policy Researchers in the United States",
+   "excerpt": "The New Futures Fellowship 2027, offered by Data & Society Research Institute, is an opportunity for policy professionals, researchers and scholars interested in shaping the future of artificial intelligence (AI), technology governance and US industrial policy. The programme will bring together up to six part-time Fellows to develop bold policy ideas addressing how the United […]",
+   "link": "https://opportunitiesforyouth.org/2026/12/30/new-futures-fellowship-2027-at-data-society-10000-stipend-for-ai-policy-researchers-in-the-united-states/",
+   "date": "2026-12-30",
+   "source": "Opportunities for Youth"
+  },
+  {
+   "title": "FutureHouse Fellowship 2027: Fully Funded AI and Scientific Research Fellowship for PhD and MD Graduates – Apply by 19 February 2027",
+   "excerpt": "The FutureHouse Fellowship 2027 is an opportunity for researchers and scientists interested in combining artificial intelligence (AI), machine learning (ML) and biological research to develop new approaches to scientific discovery. The Fellowship is designed for individuals with strong expertise in biology, neuroscience, bioengineering, biochemistry or related disciplines, as well as researchers w",
+   "link": "https://opportunitiesforyouth.org/2026/12/30/futurehouse-fellowship-2027-fully-funded-ai-and-scientific-research-fellowship-for-phd-and-md-graduates-apply-by-19-february-2027/",
+   "date": "2026-12-30",
+   "source": "Opportunities for Youth"
+  },
+  {
+   "title": "Masakhane Research Foundation Principal Investigator Fellowship 2027: Earn $10,000 to Lead Your Own African Languages AI Research Project",
+   "excerpt": "Early-career African researchers working in Natural Language Processing (NLP) and African language technologies have an exciting opportunity to access research funding, mentorship and computing resources through the Masakhane Research Foundation Principal Investigator (PI) Fellowship 2027. The Masakhane Research Foundation is inviting applications from qualified early-career African researchers wh",
+   "link": "https://opportunitiesforyouth.org/2026/12/30/masakhane-research-foundation-principal-investigator-fellowship-2027-earn-10000-to-lead-your-own-african-languages-ai-research-project/",
+   "date": "2026-12-30",
+   "source": "Opportunities for Youth"
+  },
+  {
+   "title": "FULLY FUNDED PHD STUDENTSHIP AT UNIVERSITY COLLEGE LONDON (UCL) 2027: RECEIVE £23,805 ANNUAL STIPEND AND FULL TUITION FUNDING TO RESEARCH WOMEN-LED URBAN FOOD PRODUCTION IN INDIA",
+   "excerpt": "Are you an aspiring researcher, economist, public health professional or development specialist interested in food security, nutrition, urbanisation, women’s empowerment and sustainable development? The Chellaram PhD Studentship 2027 at University College London (UCL) offers an exciting opportunity to pursue a fully funded, four-year doctoral research programme investigating how community-led urba",
+   "link": "https://opportunitiesforyouth.org/2026/12/30/fully-funded-phd-studentship-at-university-college-london-ucl-2027-receive-23805-annual-stipend-and-full-tuition-funding-to-research-women-led-urban-food-production-in-india/",
+   "date": "2026-12-30",
+   "source": "Opportunities for Youth"
+  },
+  {
+   "title": "UN Women Is Recruiting a Junior Professional Officer (JPO) Programme Analyst in Peace and Security & Humanitarian Action in Cairo, Egypt – Exclusive Opportunity for Dutch Nationals | 2027",
+   "excerpt": "Are you passionate about gender equality, women’s rights, international development, humanitarian action, peacebuilding, and the protection of women and girls in conflict-affected regions? Are you looking to build an international career with the United Nations while contributing to programmes that promote women’s meaningful participation in peace processes and humanitarian responses? The United N",
+   "link": "https://opportunitiesforyouth.org/2026/12/30/un-women-is-recruiting-a-junior-professional-officer-jpo-programme-analyst-in-peace-and-security-humanitarian-action-in-cairo-egypt-exclusive-opportunity-for-dutch-nationals-2027/",
+   "date": "2026-12-30",
+   "source": "Opportunities for Youth"
+  },
+  {
+   "title": "Fully Funded Policy Fellowship 2027 in Germany: CHA and NHF Open Applications for Pre-Doctoral and Postdoctoral Researchers in Berlin",
+   "excerpt": "The Centre for Humanitarian Action (CHA), in collaboration with the Network Humanitarian Research (NHF), has officially announced a call for applications for its 2027 Policy Fellowship Programme in Berlin, Germany. Funded by the Gerda Henkel Foundation, this prestigious two-month visiting fellowship offers an exciting opportunity for emerging researchers, PhD candidates, and postdoctoral scholars ",
+   "link": "https://opportunitiesforyouth.org/2026/12/30/fully-funded-policy-fellowship-2027-in-germany-cha-and-nhf-open-applications-for-pre-doctoral-and-postdoctoral-researchers-in-berlin/",
+   "date": "2026-12-30",
+   "source": "Opportunities for Youth"
+  },
+  {
+   "title": "2027 Health Justice Fellowship in California, USA: Fully Stipend-Supported Opportunity for College Students Interested in Public Health, Healthcare Policy and Community Leadership",
+   "excerpt": "The 2027 Health Justice Fellowship (HJF), organised by the Latino Coalition for a Healthy California (LCHC), presents an opportunity for eligible college and pre-med students to develop leadership skills, gain practical knowledge of public health and healthcare policy, and contribute to meaningful social change within their communities. This year-long fellowship is designed to prepare young […]",
+   "link": "https://opportunitiesforyouth.org/2026/12/30/2027-health-justice-fellowship-in-california-usa-fully-stipend-supported-opportunity-for-college-students-interested-in-public-health-healthcare-policy-and-community-leadership/",
+   "date": "2026-12-30",
+   "source": "Opportunities for Youth"
+  },
+  {
+   "title": "KISSINGER SUMMER ACADEMY 2027 IN ENGLAND: FULLY FUNDED ONE-WEEK INTERNATIONAL PROGRAMME ON NUCLEAR WEAPONS, GLOBAL SECURITY AND GRAND STRATEGY AT JOHNS HOPKINS UNIVERSITY",
+   "excerpt": "The Kissinger Summer Academy 2027 – Nuclear Weapons and Grand Strategy is an exciting international academic opportunity for exceptional undergraduate students, recent university graduates and individuals pursuing advanced degree programmes who are interested in international relations, nuclear security, global affairs, international politics, military strategy and foreign policy. Organised by the",
+   "link": "https://opportunitiesforyouth.org/2026/12/30/kissinger-summer-academy-2027-in-england-fully-funded-one-week-international-programme-on-nuclear-weapons-global-security-and-grand-strategy-at-johns-hopkins-university/",
+   "date": "2026-12-30",
+   "source": "Opportunities for Youth"
+  },
+  {
+   "title": "FAO–GEF Small Grants Programme 2027: Apply for Up to $75,000 to Fund Community-Led Environmental and Sustainable Development Projects in Uganda",
+   "excerpt": "The Food and Agriculture Organization of the United Nations (FAO), in collaboration with the Global Environment Facility (GEF) and the Government of Uganda, has announced a new funding opportunity under the Eighth Operational Phase of the GEF Small Grants Programme (SGP OP8 – Tranche II). This funding opportunity is designed to support civil society organizations, […]",
+   "link": "https://opportunitiesforyouth.org/2026/12/30/fao-gef-small-grants-programme-2027-apply-for-up-to-75000-to-fund-community-led-environmental-and-sustainable-development-projects-in-uganda/",
+   "date": "2026-12-30",
+   "source": "Opportunities for Youth"
+  },
+  {
+   "title": "SRCD U.S. Policy Fellowship 2027–2028 in the United States: Apply for State, Congressional and Nonprofit Policy Placements in Child Development",
+   "excerpt": "The Society for Research in Child Development (SRCD) U.S. Policy Fellowship 2027–2028 is an opportunity for doctoral-level researchers and developmental science professionals interested in connecting academic research with public policy. The programme provides fellows with the opportunity to explore policy-related career pathways, contribute scientific evidence to policymaking and gain practical e",
+   "link": "https://opportunitiesforyouth.org/2026/12/30/srcd-u-s-policy-fellowship-2027-2028-in-the-united-states-apply-for-state-congressional-and-nonprofit-policy-placements-in-child-development/",
+   "date": "2026-12-30",
+   "source": "Opportunities for Youth"
+  },
+  {
+   "title": "PHEPRR Fellowship 2027 in West Africa: Apply for a Six-Month Public Health Emergency Preparedness, Response and Recovery Training Programme in Nigeria",
+   "excerpt": "Are you a mid-career public health professional interested in strengthening your ability to prepare for and respond to public health emergencies? The Public Health Emergency Preparedness, Response and Recovery (PHEPRR) Fellowship Programme 2027 is inviting applications from qualified professionals across eligible West African countries for a six-month training and professional development programm",
+   "link": "https://opportunitiesforyouth.org/2026/12/30/pheprr-fellowship-2027-in-west-africa-apply-for-a-six-month-public-health-emergency-preparedness-response-and-recovery-training-programme-in-nigeria/",
+   "date": "2026-12-30",
+   "source": "Opportunities for Youth"
+  },
+  {
+   "title": "James Marshall Public Policy Postdoctoral Fellowship 2027–2028 in the United States: $60,000 Annual Stipend for Social Scientists and Researchers",
+   "excerpt": "The James Marshall Public Policy Postdoctoral Fellowship 2027–2028, offered by the Society for the Psychological Study of Social Issues (SPSSI), is an opportunity for early-career scientists to bring scientific research and social science expertise directly into the federal policymaking process in the United States. The one-year fellowship places a postdoctoral-level fellow in a congressional offi",
+   "link": "https://opportunitiesforyouth.org/2026/12/30/james-marshall-public-policy-postdoctoral-fellowship-2027-2028-in-the-united-states-60000-annual-stipend-for-social-scientists-and-researchers/",
+   "date": "2026-12-30",
+   "source": "Opportunities for Youth"
+  },
+  {
+   "title": "Philanthropy Solutions Group (PSG): Join an Exclusive Global Philanthropy Network for Nonprofit Leaders, Fundraising Professionals, Consultants and Grantmaking Experts",
+   "excerpt": "The Philanthropy Solutions Group (PSG) is a professional philanthropy network and global consulting practice dedicated to strengthening nonprofit organizations by connecting the professionals, leaders, advisors, fundraisers and institutions responsible for advancing the philanthropic and nonprofit sectors. Founded in 2024, Philanthropy Solutions Group provides a professional community for individu",
+   "link": "https://opportunitiesforyouth.org/2026/12/30/philanthropy-solutions-group-psg-join-an-exclusive-global-philanthropy-network-for-nonprofit-leaders-fundraising-professionals-consultants-and-grantmaking-experts/",
+   "date": "2026-12-30",
+   "source": "Opportunities for Youth"
+  },
+  {
+   "title": "Thomas R. Pickering Foreign Affairs Graduate Fellowship 2027: U.S. Department of State Graduate Funding, Internships and a Pathway to a Foreign Service Career",
+   "excerpt": "Introduction The Thomas R. Pickering Foreign Affairs Graduate Fellowship Program 2027 is inviting applications from qualified college seniors and college graduates who are committed to pursuing a career in the United States Foreign Service. Funded by the U.S. Department of State, the programme is designed to prepare principled and capable future diplomatic professionals through graduate […]",
+   "link": "https://opportunitiesforyouth.org/2026/12/30/thomas-r-pickering-foreign-affairs-graduate-fellowship-2027-u-s-department-of-state-graduate-funding-internships-and-a-pathway-to-a-foreign-service-career/",
+   "date": "2026-12-30",
+   "source": "Opportunities for Youth"
+  },
+  {
+   "title": "United Nations Italian Fellowships Programme 2026–2027: Apply for 42 International Fellowship Positions with Opportunities to Gain Professional Experience in UN Offices",
+   "excerpt": "Are you a young graduate looking for an opportunity to gain international professional experience, develop your professional skills, and contribute to the work of the United Nations? The United Nations Italian Fellowships Programme 2026–2027 is inviting eligible candidates to apply for its latest fellowship opportunities, offering young professionals the chance to gain practical work experience […",
+   "link": "https://opportunitiesforyouth.org/2026/12/30/united-nations-italian-fellowships-programme-2026-2027-apply-for-42-international-fellowship-positions-with-opportunities-to-gain-professional-experience-in-un-offices/",
+   "date": "2026-12-30",
+   "source": "Opportunities for Youth"
   },
   {
    "title": "La Trobe University Baker Department PhD Scholarship 2027 in Melbourne, Australia (A$36,800/Year Stipend + Tuition Coverage)",
@@ -1089,6 +1369,13 @@
    "title": "Eisenhower Fellowships 2027–2028: Apply for International Leadership, Entrepreneurship and Global Scholars Programmes in the USA and Europe",
    "excerpt": "Applications are now open for three prestigious programmes offered by Eisenhower Fellowships (EF) for 2027 and 2028. The programmes provide opportunities for emerging and established leaders, innovative entrepreneurs and outstanding university graduates to develop their professional capabilities, strengthen international relationships and contribute to positive change in their communities and acro",
    "link": "https://opportunitiesforyouth.org/2026/12/29/eisenhower-fellowships-2027-2028-apply-for-international-leadership-entrepreneurship-and-global-scholars-programmes-in-the-usa-and-europe/",
+   "date": "2026-12-29",
+   "source": "Opportunities for Youth"
+  },
+  {
+   "title": "Hoffmann Leaders for Planetary Futures: Global Leadership Programme for Climate and Nature Leaders",
+   "excerpt": "The Hoffmann Leaders for Planetary Futures programme is inviting applications for its inaugural cohort, bringing together experienced leaders from different sectors to strengthen their ability to translate scientific evidence into decisions and practical solutions addressing climate change, biodiversity loss, and wider planetary challenges. The initiative is designed for established professionals ",
+   "link": "https://opportunitiesforyouth.org/2026/12/29/hoffmann-leaders-for-planetary-futures-global-leadership-programme-for-climate-and-nature-leaders/",
    "date": "2026-12-29",
    "source": "Opportunities for Youth"
   },
@@ -23554,34 +23841,6 @@
    "link": "https://opportunitydesk.org/2026/09/03/ntu-ai-for-x-postdoctoral-fellowship-2026/",
    "date": "2026-09-03",
    "source": "Opportunity Desk"
-  },
-  {
-   "title": "Iliad Fellowships in Applied Mathematics for AI Safety – Fall 2026 (up to $6,000)",
-   "excerpt": "Deadline: September 21, 2026 Applications are open for the Iliad Fellowships Fall 2026. Iliad is running three iterations of the Fellowship this fall. Iliad Fellows will explore mathematical approaches to AI alignment, in collaboration with established mentors with proven track records of connecting deep mathematics with empirical machine learning. Iliad Fellows will, by default, spend",
-   "link": "https://opportunitydesk.org/2026/09/02/iliad-fellowships-fall-2026/",
-   "date": "2026-09-02",
-   "source": "Opportunity Desk"
-  },
-  {
-   "title": "Doha Institute for Graduate Studies Scholarship 2027 (Fully Funded)",
-   "excerpt": "Study in Qatar on a Fully Funded Scholarship. Doha Institute for Graduate Studies is a higher education institution in Doha, Qatar. Each year, the institute offers Fully Funded Scholarships for Qatari and international students. Applications are now open for the Doha Institute for Graduate Studies Scholarship for the 2027 intake. The Institute offers Master’s and Doctoral […]",
-   "link": "https://opportunitiescorners.com/doha-institute-for-graduate-studies-scholarship-2027/",
-   "date": "2026-09-02",
-   "source": "Opportunities Corners"
-  },
-  {
-   "title": "Free Public Health Courses 2026–2027: Online Training in Health Data, Research and Public Health",
-   "excerpt": "Reviewed 27 December 2026. The Global Health Network and HDR UK offer different ways to study…",
-   "link": "https://opportunitiesfeed.com/2026/09/02/online-training-2/",
-   "date": "2026-09-02",
-   "source": "Opportunities Feed"
-  },
-  {
-   "title": "Doha Institute for Graduate Studies Scholarship 2027 (Fully Funded)",
-   "excerpt": "Want to pursue your graduate studies at one of the leading institutes in the Middle East while receiving financial support? Today at Opportunities Radar, we are excited to share an opportunity from one of Qatar’s leading higher education institutions that is meant for you! Applications are open for the Doha Institute for Graduate Studies Scholarship 2027. […]",
-   "link": "https://opportunitiesradar.com/doha-institute-for-graduate-studies-scholarship-2027/",
-   "date": "2026-09-02",
-   "source": "Opportunities Radar"
   }
  ]
 }
