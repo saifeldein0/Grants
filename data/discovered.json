@@ -1,24 +1,24 @@
 {
- "generated": "2027-01-01T12:55:18+00:00",
+ "generated": "2027-01-02T11:34:46+00:00",
  "sources": {
   "Opportunity Desk": "ok (+110)",
-  "Opportunities for Africans": "ok (+57)",
+  "Opportunities for Africans": "ok (+55)",
   "Scholars4Dev": "ok (+5)",
-  "Opportunities Corners": "ok (+27)",
-  "ProFellow": "ok (+57)",
-  "Opportunities for Youth": "ok (+23)",
-  "After School Africa": "ok (+15)",
-  "Opportunities Feed": "ok (+18)",
-  "Opportunities Radar": "ok (+21)",
-  "Opportunities Circle": "ok (+18)",
-  "Opportunities Nexus": "ok (+30)",
-  "Oya Opportunities": "ok (+36)",
+  "Opportunities Corners": "ok (+28)",
+  "ProFellow": "failed: HTTPError",
+  "Opportunities for Youth": "ok (+15)",
+  "After School Africa": "ok (+14)",
+  "Opportunities Feed": "failed: HTTPError",
+  "Opportunities Radar": "failed: HTTPError",
+  "Opportunities Circle": "failed: HTTPError",
+  "Opportunities Nexus": "failed: URLError",
+  "Oya Opportunities": "ok (+31)",
   "Persmind": "ok (+2)",
   "Mladiinfo": "ok (+116)",
-  "Scholarship Region": "ok (+14)",
-  "Greatyop": "ok (+93)",
-  "fundsforNGOs": "ok (+7)",
-  "&Purpose": "ok (+51)"
+  "Scholarship Region": "failed: JSONDecodeError",
+  "Greatyop": "failed: HTTPError",
+  "fundsforNGOs": "failed: HTTPError",
+  "&Purpose": "failed: URLError"
  },
  "items": [
   {
@@ -104,6 +104,41 @@
    "link": "https://oyaop.com/opportunity/scholarships-and-fellowships/university-of-st-andrews-global-fellowship-2027-2028-in-the-uk-fully-funded-research-fellowship/",
    "date": "2027-01-01",
    "source": "Oya Opportunities"
+  },
+  {
+   "title": "MBZUAI Research Internship 2027 in UAE (Fully Funded)",
+   "excerpt": "One of the highest-paid internships in the UAE has been announced. Applications are now open for the MBZUAI Research Internship 2027. The MBZUAI Internship is a fantastic opportunity to take your career to the next level. The four-week summer research internship program at the Mohamed bin Zayed University of Artificial Intelligence, Abu Dhabi campus, invites students […]",
+   "link": "https://opportunitiescorners.com/mbzuai-research-internship-2027/",
+   "date": "2027-01-01",
+   "source": "Opportunities Corners"
+  },
+  {
+   "title": "AWS Student Builder Group Leaders Program 2027: Applications Open for Students to Lead Campus Tech Communities, Build Cloud and AI Skills, and Connect with AWS Professionals",
+   "excerpt": "Are you a university or college student passionate about technology, cloud computing, artificial intelligence, innovation, and community leadership? The AWS Student Builder Group Leaders Program offers an exciting opportunity to take your passion beyond the classroom, build a community of technology enthusiasts on your campus, and develop practical leadership and technical skills with support from",
+   "link": "https://opportunitiesforyouth.org/2027/01/01/aws-student-builder-group-leaders-program-2027-applications-open-for-students-to-lead-campus-tech-communities-build-cloud-and-ai-skills-and-connect-with-aws-professionals/",
+   "date": "2027-01-01",
+   "source": "Opportunities for Youth"
+  },
+  {
+   "title": "Baldy Center Fellowship 2027–2028 in the USA: Earn $2,200 Monthly Research Funding at the University at Buffalo – International Scholars Eligible",
+   "excerpt": "The Baldy Center Fellowship 2027–2028 at the University at Buffalo, New York, USA, presents an excellent academic research opportunity for established mid-career and senior scholars interested in law, legal institutions, public policy, and social sciences. Organised by the Baldy Center for Law and Social Policy at the University at Buffalo School of Law, this prestigious […]",
+   "link": "https://opportunitiesforyouth.org/2027/01/01/baldy-center-fellowship-2027-2028-in-the-usa-earn-2200-monthly-research-funding-at-the-university-at-buffalo-international-scholars-eligible/",
+   "date": "2027-01-01",
+   "source": "Opportunities for Youth"
+  },
+  {
+   "title": "The New York Community Trust 2027 Paid Philanthropy Fellowships: Earn $25 Per Hour Through a One-Year Fellowship in New York, USA",
+   "excerpt": "Are you a graduate student interested in philanthropy, public policy, community development, social impact, nonprofit management, marketing and communications, or legal research? The New York Community Trust (NYCT) is offering exciting one-year paid fellowship opportunities for graduate students seeking practical experience in the philanthropic and nonprofit sectors. The New York Community Trust h",
+   "link": "https://opportunitiesforyouth.org/2027/01/01/the-new-york-community-trust-2027-paid-philanthropy-fellowships-earn-25-per-hour-through-a-one-year-fellowship-in-new-york-usa/",
+   "date": "2027-01-01",
+   "source": "Opportunities for Youth"
+  },
+  {
+   "title": "Türkiye Scholarships (Türkiye Bursları) 2027 in Türkiye for International Students (Fully Funded Bachelor’s, Master’s & PhD)",
+   "excerpt": "Türkiye has once again opened its doors to outstanding international students already studying at Turkish universities through the Başarı Burs Programı (Merit Scholarship Program). This exciting announcement from the Türkiye Scholarships (YTB) marks a valuable opportunity for high-performing students to earn financial recognition for their academic excellence during their ongoing studies in Türkiy",
+   "link": "https://www.afterschoolafrica.com/100427/basari-burs-program/",
+   "date": "2027-01-01",
+   "source": "After School Africa"
   },
   {
    "title": "Masakhane Research Foundation Principal Investigator (PI) Fellowship 2027 (up to $10,000)",
@@ -503,6 +538,48 @@
    "link": "https://www.scholarshipregion.com/european-youth-summit-scholarship-madrid/",
    "date": "2026-12-31",
    "source": "Scholarship Region"
+  },
+  {
+   "title": "One Family Foundation Regional Engagement Fellowship 2027 in Europe: Full-Time Opportunity for Policy, International Development and Social Innovation Professionals",
+   "excerpt": "Are you a graduate with experience in public policy, international relations, government affairs, political science or international development? Are you passionate about social innovation, sustainable development, government engagement and building partnerships that create meaningful change in communities? The One Family Foundation Regional Engagement Fellowship – Europe is an exciting opportunit",
+   "link": "https://opportunitiesforyouth.org/2026/12/31/one-family-foundation-regional-engagement-fellowship-2027-in-europe-full-time-opportunity-for-policy-international-development-and-social-innovation-professionals/",
+   "date": "2026-12-31",
+   "source": "Opportunities for Youth"
+  },
+  {
+   "title": "Harvard Berkman Klein Center 2027–2028 Fellowship Program: Apply for a Research Fellowship in Artificial Intelligence, Youth Safety and AI Transparency with Funding of Up to $75,000",
+   "excerpt": "The Berkman Klein Center for Internet & Society at Harvard University is inviting applications for its prestigious 2027–2028 Fellowship Program, an opportunity designed for researchers, professionals, practitioners and other qualified individuals interested in exploring the relationship between artificial intelligence (AI), technology, society and the future of the digital world. As artificial int",
+   "link": "https://opportunitiesforyouth.org/2026/12/31/harvard-berkman-klein-center-2027-2028-fellowship-program-apply-for-a-research-fellowship-in-artificial-intelligence-youth-safety-and-ai-transparency-with-funding-of-up-to-75000/",
+   "date": "2026-12-31",
+   "source": "Opportunities for Youth"
+  },
+  {
+   "title": "Smithsonian-Mason School of Conservation Summer 2027 Research Opportunity: Fully Funded 10-Week Conservation Research Programme Offering $7,000 Stipend, Travel Support, Accommodation and Meals",
+   "excerpt": "Students interested in conservation biology, wildlife research, biodiversity protection, ecological studies and environmental sustainability have an opportunity to gain practical research experience through the Smithsonian-Mason School of Conservation (SMSC) Summer 2027 Research Experiences for Undergraduates (REU) programme. The Smithsonian-Mason School of Conservation, in collaboration with Geor",
+   "link": "https://opportunitiesforyouth.org/2026/12/31/smithsonian-mason-school-of-conservation-summer-2027-research-opportunity-fully-funded-10-week-conservation-research-programme-offering-7000-stipend-travel-support-accommodation-and-meals/",
+   "date": "2026-12-31",
+   "source": "Opportunities for Youth"
+  },
+  {
+   "title": "White House Fellowship 2027–2028: Paid Leadership and Public Service Opportunity in Washington, D.C. for U.S. Citizens",
+   "excerpt": "The White House Fellows Program is accepting applications for its 2027–2028 class, offering an opportunity for outstanding individuals to gain first-hand experience in the United States federal government while working alongside senior government leaders. Established in 1964, the programme is one of the United States’ longstanding initiatives for developing leadership and encouraging public servic",
+   "link": "https://opportunitiesforyouth.org/2026/12/31/white-house-fellowship-2027-2028-paid-leadership-and-public-service-opportunity-in-washington-d-c-for-u-s-citizens/",
+   "date": "2026-12-31",
+   "source": "Opportunities for Youth"
+  },
+  {
+   "title": "IESE Business School: Explore World-Class MBA, Master’s, PhD and Executive Education Programmes Across Five Global Campuses",
+   "excerpt": "Are you looking to advance your career, develop your leadership capabilities, strengthen your business knowledge or pursue postgraduate education at an internationally recognised business school? IESE Business School offers a wide range of management education programmes designed to equip professionals, graduates and business leaders with the knowledge, skills and global perspectives needed to suc",
+   "link": "https://opportunitiesforyouth.org/2026/12/31/iese-business-school-explore-world-class-mba-masters-phd-and-executive-education-programmes-across-five-global-campuses/",
+   "date": "2026-12-31",
+   "source": "Opportunities for Youth"
+  },
+  {
+   "title": "Émile Boutmy Scholarship 2027 at Sciences Po, France: Financial Support for International Undergraduate and Master’s Students",
+   "excerpt": "International students looking to study in France may be eligible for the Émile Boutmy Scholarship at Sciences Po, a merit-based scholarship created to attract outstanding students from outside the European Union. Named after Sciences Po’s founder, the scholarship supports academically excellent international applicants seeking admission to undergraduate and master’s programmes. It is intended to ",
+   "link": "https://opportunitiesforyouth.org/2026/12/31/emile-boutmy-scholarship-2027-at-sciences-po-france-financial-support-for-international-undergraduate-and-masters-students/",
+   "date": "2026-12-31",
+   "source": "Opportunities for Youth"
   },
   {
    "title": "University of St Andrews Global Fellowship 2027, UK (Fully Funded)",
@@ -23784,62 +23861,6 @@
    "excerpt": "Deadline: November 1, 2026 Applications are open for the Southeast Asia Research Group (SEAREG) Postdoctoral Fellowship Program 2027. The Southeast Asia Research Group (SEAREG) is launching a Postdoctoral Fellowship program that will begin in the summer of 2027 with one Fellow holding a 12-month position at one of four partner institutions located in Southeast Asia.",
    "link": "https://opportunitydesk.org/2026/09/04/seareg-postdoctoral-fellowship-program-2027/",
    "date": "2026-09-04",
-   "source": "Opportunity Desk"
-  },
-  {
-   "title": "The Claude Campus Ambassador Program 2026 for students and researchers worldwide ($3,600 Stipend, Get API Credits & Lead AI Initiatives on Campus)",
-   "excerpt": "Application Deadline: September 12, 2026 Applications are now open for the 2026 Claude Campus Ambassador Program. The programme supports student-led AI initiatives at universities and invites undergraduate students, graduate students, PhD…",
-   "link": "https://www.opportunitiesforafricans.com/the-claude-anthropic-campus-ambassador-program-2026/",
-   "date": "2026-09-03",
-   "source": "Opportunities for Africans"
-  },
-  {
-   "title": "Postdoctoral Fellowship at Stellenbosch University 2026: Tax-Free Stipend, Up to 3 Years, Pathogen Genomics and Climate Research",
-   "excerpt": "Stellenbosch University in South Africa is inviting applications for an exciting Postdoctoral Research Fellowship focused on One Health, pathogen genomics, climate, environmental data and infectious disease modelling across Africa. The fellowship is hosted by the Centre for Epidemic Response and Innovation (CERI) at Stellenbosch University and provides an opportunity for an experienced early-caree",
-   "link": "https://opportunitiesforyouth.org/2026/09/03/apply-now-stellenbosch-university-rectors-postdoctoral-fellowship-programme-2026/",
-   "date": "2026-09-03",
-   "source": "Opportunities for Youth"
-  },
-  {
-   "title": "UNITAR and Empower School of Health Digital Health Diploma 2026–2027 — 12-Month Online Training in AI, Telemedicine and Health Technology",
-   "excerpt": "Healthcare professionals, graduates and professionals interested in the rapidly expanding digital health sector can explore the…",
-   "link": "https://opportunitiesfeed.com/2026/09/03/unitar-and-empower/",
-   "date": "2026-09-03",
-   "source": "Opportunities Feed"
-  },
-  {
-   "title": "SMART Scholarship 2027 in USA",
-   "excerpt": "The SMART Scholarship 2027 in USA offers an excellent opportunity for students pursuing degrees in science, technology, engineering, and mathematics (STEM). The Science, Mathematics, and Research for Transformation (SMART) Scholarship-for-Service Program provides merit-based scholarships to bachelor’s, master’s, and doctoral students who want to advance their education and build careers in STEM fi",
-   "link": "https://www.opportunitiescircle.com/smart-scholarship-in-usa/",
-   "date": "2026-09-03",
-   "source": "Opportunities Circle"
-  },
-  {
-   "title": "ETH Zurich Excellence Scholarship 2027 | ESOP | CHF 13,500/Semester + Tuition Waiver",
-   "excerpt": "Apply for the ETH Zurich Excellence Scholarship 2027 (ESOP) — CHF 13,500/semester + full tuition waiver for Master’s students at one of the world’s top universities. ~60 scholarships available. Application window: 1–30 November 2026. Apply via eApply at ethz.ch.",
-   "link": "https://opportunitiesnexus.com/eth-zurich-excellence-scholarship-2027/",
-   "date": "2026-09-03",
-   "source": "Opportunities Nexus"
-  },
-  {
-   "title": "Schlumberger Foundation Faculty for the Future Fellowship 2027–2028",
-   "excerpt": "Schlumberger Foundation Faculty for the Future Fellowship 2027–2028 The Schlumberger Foundation Faculty for the Future Fellowship 2027–2028 is an international funding opportunity for talented women scientists and engineers from eligible low- and middle-income countries. The program supports women pursuing PhD and postdoctoral research in Science, Technology, Engineering and Mathematics (STEM) at ",
-   "link": "https://oyaop.com/opportunity/scholarships-and-fellowships/schlumberger-foundation-faculty-for-the-future-fellowship-2027-2028/",
-   "date": "2026-09-03",
-   "source": "Oya Opportunities"
-  },
-  {
-   "title": "Hong Kong PhD Fellowship Scheme 2027-2028 | Fully Funded",
-   "excerpt": "Opportunities Circle is here with another amazing opportunity, the Hong Kong PhD Fellowship Scheme 2027-2028, to study at top universities in Hong Kong. Fully funded scholarships in Hong Kong aim to recognize academically talented, brilliant, and motivated students who exhibit leadership qualities. People worldwide are welcome to apply for the fully funded fellowship regardless of nationality, eth",
-   "link": "https://www.opportunitiescircle.com/hong-kong-phd-fellowship-scheme/",
-   "date": "2026-09-03",
-   "source": "Opportunities Circle"
-  },
-  {
-   "title": "NTU AI-for-X Postdoctoral Fellowship 2026 (SGD 250,000 research grant)",
-   "excerpt": "Deadline: October 30, 2026 Applications are open for the NTU AI-for-X Postdoctoral Fellowship 2026. The NTU AI-for-X Postdoctoral Fellowship (AI4X-PDF), jointly supported by Nanyang Technological University (NTU) and Singapore’s National Research Foundation (NRF), is a prestigious programme designed to attract and empower the world’s brightest early-career researchers. This fellowship supports out",
-   "link": "https://opportunitydesk.org/2026/09/03/ntu-ai-for-x-postdoctoral-fellowship-2026/",
-   "date": "2026-09-03",
    "source": "Opportunity Desk"
   }
  ]
